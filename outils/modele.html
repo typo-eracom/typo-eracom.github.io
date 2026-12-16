@@ -191,6 +191,7 @@ const SYNONYMES = {"é_Cla_Hst_6_Expressives": "display",
   "é_Cou_700_Bold": "gras", "é_Cou_800_ExtraBold": "ultrabold extra gras extra bold", "é_Cou_900_Black": "heavy noir ultra",
   "é_Sty_Italique": "italic oblique kursiv", "é_Sty_Condensé": "condensed compressed narrow étroit", "é_Sty_Étendu": "extended expanded wide large"};
 const STYLES = [["Italique", /italic|oblique|kursiv|ita\b|-it\b|it$/i], ["Condensé", /cond|compress|narrow|\bcon\b|smcon/i], ["Étendu", /extended|expanded|wide|\bext\b/i]];
+const dd = s => s.replace(/(.)\1+/g, "$1"), debut = (w, q) => w.startsWith(q) || dd(w).startsWith(dd(q));
 const camel = c => c.replace(/([a-z])([A-Z])/g, "$1 $2");
 const alias = t => [groupe(t) === "é_OT" ? (OT[valeur(t)] || []).join(" ") : "", SYNONYMES[t] || ""].join(" ");
 const PARENTS = {"2": "Scriptes", "3": "Sérifs", "4": "Slab-Sérifs", "5": "Sans-Sérifs"};
@@ -205,7 +206,7 @@ function trouve(f) {
   const v = norm(document.getElementById("recherche").value.trim());
   if (!v || norm(f.nom).includes(v)) return true;
   const m = index(f);
-  return v.split(/[\s\-]+/).filter(Boolean).every(q => m.some(w => w.startsWith(q)));
+  return v.split(/[\s\-]+/).filter(Boolean).every(q => m.some(w => debut(w, q)));
 }
 // pointillés « à la Illustrator » : un tiret plié dans chaque angle, blancs répartis sur chaque côté
 const TIRET = 6, BLANC = 3;
@@ -231,7 +232,7 @@ function construire() {
     const el = document.createElement("div"); el.className = "famille"; el.id = f.slug;
     const ordre = t => GROUPES.findIndex(([g]) => g === groupe(t));
     const tg = f.tags.filter(groupe).sort((a, b) => ordre(a) - ordre(b) || a.localeCompare(b, "fr", {numeric: true}));
-    const lignes = GROUPES.map(([g, titre]) => { const ts = tg.filter(t => groupe(t) === g); if (!ts.length || g === "é_Cou" || g === "é_Sty" || g === "é_Nom") return "";
+    const lignes = GROUPES.map(([g, titre]) => { const ts = tg.filter(t => groupe(t) === g); if (!ts.length || g === "é_Cou" || g === "é_Sty" || g === "é_Nom" || g === "é_Des") return "";
       return `<span class="g">${titre}&#8239;: ${ts.map(t => `<button data-tag="${t}" title="${t}">${valeur(t)}</button>`).join(", ")}</span>`; }).join("");
     el.innerHTML = `<div class="entete"><img loading="lazy" draggable="false" src="typotheque/svg/${f.svgnom}" alt="${f.nom}"><span class="meta">${f.coupes.length} style${f.coupes.length > 1 ? "s" : ""}</span></div>
       <div class="aa">${f.aa.map(a => `<svg viewBox="${a.vb.join(" ")}" role="img" aria-label="${a.style}" data-svg="${a.svg}" data-fichier="${a.fichier}"><title>${a.style}</title><use/></svg>`).join("")}</div>
@@ -289,7 +290,7 @@ const sansAccent = c => c.normalize("NFD")[0].toLowerCase();
 const norm = t => [...t].map(sansAccent).join("");
 function reconnus() {
   const v = document.getElementById("recherche").value, n = norm(v), res = [];
-  const tags = [...new Set(familles.flatMap(f => f.tags))].filter(t => groupe(t) && groupe(t) !== "é_Nom");
+  const tags = [...new Set(familles.flatMap(f => f.tags))].filter(t => groupe(t) && !["é_Nom", "é_Des"].includes(groupe(t)));
   const cands = tags.map(t => [t, norm(camel(valeur(t)))]).sort((a, b) => b[1].replace(/[\s-]/g, "").length - a[1].replace(/[\s-]/g, "").length);
   const pris = new Array(n.length).fill(false);
   for (const [t, w] of cands) {
@@ -329,7 +330,7 @@ function proposer() {
     const q = toks.slice(-k).join(""); if (q.length < 2) continue;
     choix = lesEntrees()
       .filter(e => !e.tags.every(t => etat.has(t)))
-      .map(e => [e, e.mots.some(w => w.startsWith(q)) ? 0 : e.titre.some(w => w.startsWith(q)) ? 1 : 9])
+      .map(e => [e, e.mots.some(w => debut(w, q)) ? 0 : e.titre.some(w => w.startsWith(q)) ? 1 : 9])
       .filter(([, r]) => r < 9 - (k > 1) * 8).sort((a, b) => a[1] - b[1] || b[0].n - a[0].n).map(([e]) => e);
     nDerniers = k;
   }
@@ -386,7 +387,7 @@ function route() {
 }
 addEventListener("hashchange", route); route();
 
-fetch("typotheque/familles.json?v={{VERSION}}").then(r => r.json()).then(d => { familles = d.map((f, i) => (f.rang = i, f.tags = [...f.tags, ...(f.graisses || []).map(w => "é_Cou_" + w + "_" + COUPES[w]), ...STYLES.filter(([, re]) => f.coupes.some(c => re.test(c))).map(([n]) => "é_Sty_" + n), ...(f.styles || []).map(s => "é_Nom_" + s)], f)); construire(); classer(); });
+fetch("typotheque/familles.json?v={{VERSION}}").then(r => r.json()).then(d => { familles = d.map((f, i) => (f.rang = i, f.tags = [...f.tags, ...(f.graisses || []).map(w => "é_Cou_" + w + "_" + COUPES[w]), ...STYLES.filter(([, re]) => f.coupes.some(c => re.test(c))).map(([n]) => "é_Sty_" + n), ...(f.styles || []).map(s => "é_Nom_" + s), ...(f.designers || []).map(s => "é_Des_" + s)], f)); construire(); classer(); });
 document.addEventListener("dragstart", e => { if (e.target.closest && e.target.closest(".entete, .aa")) e.preventDefault(); });
 document.addEventListener("contextmenu", e => { if (e.target.closest && e.target.closest(".entete, .aa")) e.preventDefault(); });
 </script>

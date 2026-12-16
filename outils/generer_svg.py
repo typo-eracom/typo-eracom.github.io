@@ -122,6 +122,25 @@ def styles(path):
     if sub: s.add(propre(sub))
     return s
 
+def designers(path):
+    # noms de designers (name ID 9) tels que livrés dans les fichiers ; proposés dans la recherche, jamais affichés
+    def noms(v):
+        v = v.replace("Luc(as)", "Lucas").replace("Luc[as]", "Lucas").replace("\u2019", "'")
+        v = re.sub(r"https?://\S+|\(www\.[^)]*\)|\([^)]*\)", "", v)
+        v = re.sub(r"\b(Latin|Greek|Cyrillic) by\b|designed by|Libre Franklin", ",", v)
+        v = v.replace("The Public Sans project authors", "").replace("Village Type and Design", "Village Type & Design").replace("Altiplano Typefaces", "Altiplano")
+        out = []
+        for p in re.split(r",|\.\s(?=Greek|Cyrillic|Libre)|\.$| and | with | after |/|\|", v):
+            p = " ".join(p.split()).strip(" .")
+            if p and p != "Hessen" and len(p) > 2: out.append(p)
+        return out
+    s = set()
+    for r in TTFont(path, lazy=True)["name"].names:
+        if r.nameID == 9:
+            try: s.update(noms(r.toUnicode()))
+            except Exception: pass
+    return s
+
 def info(path):
     t = TTFont(path, lazy=True)
     n = t["name"]; os2 = t["OS/2"] if "OS/2" in t else None
@@ -196,6 +215,6 @@ for fam in families:
             f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{bx[0]:.1f} {top:.1f} {bx[2] - bx[0]:.1f} {bot - top:.1f}"><path id="g" d="{dd}"/></svg>')
         aa.append({"style": style, "svg": fn, "fichier": fichier, "vb": [round(bx[0], 1), round(top, 1), round(bx[2] - bx[0], 1), round(bot - top, 1)]})
     data.append({"nom": name, "slug": s, "svgnom": svgnom, "chemin": fam, "tags": sorted(set(t for t in ftags if not t.startswith("é_Typo")) | ot),
-                 "cadre": dict(EXT), "aa": aa, "coupes": [c["style"] for c in cuts], "graisses": sorted(set().union(*(graisses(p) for p in files))), "styles": sorted(set().union(*(styles(p) for p in files))), "regular": reg["style"], "texte": text})
+                 "cadre": dict(EXT), "aa": aa, "coupes": [c["style"] for c in cuts], "graisses": sorted(set().union(*(graisses(p) for p in files))), "styles": sorted(set().union(*(styles(p) for p in files))), "designers": sorted(set().union(*(designers(p) for p in files))), "regular": reg["style"], "texte": text})
     print("ok", name, len(cuts), flush=True)
 json.dump(data, open(os.path.join(OUT, "familles.json"), "w"), ensure_ascii=False, indent=1)

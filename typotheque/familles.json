@@ -347,6 +347,9 @@
    "Regular",
    "Semi Bold",
    "Semi Bold Italic"
+  ],
+  "designers": [
+   "Gerard Unger"
   ]
  },
  {
@@ -397,6 +400,9 @@
   ],
   "styles": [
    "Roman"
+  ],
+  "designers": [
+   "Adrian Frutiger"
   ]
  },
  {
@@ -496,6 +502,9 @@
    "Bold",
    "Italic",
    "Regular"
+  ],
+  "designers": [
+   "Sandrine Nugue"
   ]
  },
  {
@@ -609,6 +618,9 @@
    "Extra Light",
    "Light",
    "Regular"
+  ],
+  "designers": [
+   "Carol Twombly"
   ]
  },
  {
@@ -660,6 +672,9 @@
   ],
   "styles": [
    "Regular"
+  ],
+  "designers": [
+   "Hans Eduard Meier"
   ]
  },
  {
@@ -746,6 +761,11 @@
    "Bold",
    "Concept",
    "Regular"
+  ],
+  "designers": [
+   "Carol Twombly",
+   "Robert Slimbach",
+   "Sérgio Martins"
   ]
  },
  {
@@ -810,6 +830,9 @@
   ],
   "styles": [
    "Regular"
+  ],
+  "designers": [
+   "Hellmut G. Bomm"
   ]
  },
  {
@@ -860,6 +883,9 @@
   ],
   "styles": [
    "Roman"
+  ],
+  "designers": [
+   "Karlgeorg Hoefer"
   ]
  },
  {
@@ -909,6 +935,9 @@
   ],
   "styles": [
    "Regular"
+  ],
+  "designers": [
+   "Robert Pfeffer"
   ]
  },
  {
@@ -959,6 +988,9 @@
   ],
   "styles": [
    "Roman"
+  ],
+  "designers": [
+   "Adrian Frutiger"
   ]
  },
  {
@@ -1012,7 +1044,8 @@
   ],
   "styles": [
    "Regular"
-  ]
+  ],
+  "designers": []
  },
  {
   "nom": "Goudy Text",
@@ -1063,6 +1096,9 @@
   ],
   "styles": [
    "Regular"
+  ],
+  "designers": [
+   "Frederic W. Goudy"
   ]
  },
  {
@@ -1139,6 +1175,9 @@
    "Bold",
    "Regular",
    "Semi Bold"
+  ],
+  "designers": [
+   "Robert Pfeffer"
   ]
  },
  {
@@ -1192,7 +1231,8 @@
   ],
   "styles": [
    "Regular"
-  ]
+  ],
+  "designers": []
  },
  {
   "nom": "Weiss Rundgotisch D",
@@ -1243,7 +1283,8 @@
   ],
   "styles": [
    "Regular"
-  ]
+  ],
+  "designers": []
  },
  {
   "nom": "Caflisch Script",
@@ -1342,6 +1383,9 @@
    "Light",
    "Regular",
    "Semi Bold"
+  ],
+  "designers": [
+   "Robert Slimbach"
   ]
  },
  {
@@ -1425,7 +1469,8 @@
   ],
   "styles": [
    "Regular"
-  ]
+  ],
+  "designers": []
  },
  {
   "nom": "Millionaire",
@@ -1509,6 +1554,10 @@
    "Italic",
    "Roman",
    "Script"
+  ],
+  "designers": [
+   "Altiplano",
+   "Raphaël Verona"
   ]
  },
  {
@@ -1562,6 +1611,10 @@
   ],
   "styles": [
    "Script"
+  ],
+  "designers": [
+   "Altiplano",
+   "Raphaël Verona"
   ]
  },
  {
@@ -1641,6 +1694,9 @@
    "Black Script",
    "Bold Script",
    "Script"
+  ],
+  "designers": [
+   "Matthew Carter"
   ]
  },
  {
@@ -1708,6 +1764,9 @@
   ],
   "styles": [
    "Regular"
+  ],
+  "designers": [
+   "Hermann Zapf"
   ]
  },
  {
@@ -2177,6 +2236,9 @@
    "Semi Bold Subhead",
    "Sm Text",
    "Subhead"
+  ],
+  "designers": [
+   "Robert Slimbach"
   ]
  },
  {
@@ -2277,6 +2339,10 @@
    "Bold Italic",
    "Italic",
    "Regular"
+  ],
+  "designers": [
+   "Bruce Rogers",
+   "Frederic Warde"
   ]
  },
  {
@@ -2746,6 +2812,9 @@
    "Semi Bold Italic Subhead",
    "Semi Bold Subhead",
    "Subhead"
+  ],
+  "designers": [
+   "Robert Slimbach"
   ]
  },
  {
@@ -2815,6 +2884,9 @@
   "styles": [
    "Italic",
    "Regular"
+  ],
+  "designers": [
+   "RMU"
   ]
  },
  {
@@ -5118,6 +5190,9 @@
    "Ultra Expanded Semi Bold Contrast",
    "Ultra Expanded Thin",
    "Ultra Expanded Thin Contrast"
+  ],
+  "designers": [
+   "Ian Party"
   ]
  },
  {
@@ -5212,6 +5287,9 @@
    "Bold Italic",
    "Italic",
    "Roman"
+  ],
+  "designers": [
+   "Matthew Carter"
   ]
  },
  {
@@ -5367,6 +5445,9 @@
    "Medium",
    "Medium Italic",
    "Regular"
+  ],
+  "designers": [
+   "Stijn Cremers"
   ]
  },
  {
@@ -5723,6 +5804,9 @@
    "Medium Italic",
    "Regular",
    "Semi Bold"
+  ],
+  "designers": [
+   "Peter Biľak"
   ]
  },
  {
@@ -6219,6 +6303,9 @@
    "Semi Bold Italic Subhead",
    "Semi Bold Subhead",
    "Subhead"
+  ],
+  "designers": [
+   "Robert Slimbach"
   ]
  },
  {
@@ -6418,6 +6505,9 @@
    "Medium Italic",
    "Regular",
    "Regular Italic"
+  ],
+  "designers": [
+   "Kris Sowersby"
   ]
  },
  {
@@ -6674,6 +6764,9 @@
    "Light",
    "Light Italic",
    "Regular"
+  ],
+  "designers": [
+   "François Rappo"
   ]
  },
  {
@@ -7018,6 +7111,9 @@
    "Regular",
    "Semi Bold",
    "Semi Bold Italic"
+  ],
+  "designers": [
+   "Tim Ahrens"
   ]
  },
  {
@@ -7902,6 +7998,9 @@
    "Semi Bold Italic Subhead",
    "Semi Bold Subhead",
    "Subhead"
+  ],
+  "designers": [
+   "Robert Slimbach"
   ]
  },
  {
@@ -8469,6 +8568,9 @@
    "Regular",
    "Semi Bold",
    "Semi Bold Italic"
+  ],
+  "designers": [
+   "Hugues Gentile"
   ]
  },
  {
@@ -8648,6 +8750,9 @@
    "Medium",
    "Medium Italic",
    "Roman"
+  ],
+  "designers": [
+   "Hermann Zapf"
   ]
  },
  {
@@ -8859,6 +8964,9 @@
    "Regular",
    "Semi Bold",
    "Semi Bold Italic"
+  ],
+  "designers": [
+   "François Rappo"
   ]
  },
  {
@@ -9095,6 +9203,9 @@
    "W 8 Extra Bold Italic",
    "W 9 Black",
    "W 9 Black Italic"
+  ],
+  "designers": [
+   "Lucas de Groot"
   ]
  },
  {
@@ -9279,6 +9390,9 @@
    "Normal Italic",
    "Semi Bold",
    "Semi Bold Italic"
+  ],
+  "designers": [
+   "Valentin Brustaux"
   ]
  },
  {
@@ -9583,6 +9697,9 @@
    "Normal Italic",
    "Semi Bold",
    "Semi Bold Italic"
+  ],
+  "designers": [
+   "Fred Smeijers"
   ]
  },
  {
@@ -9768,6 +9885,10 @@
    "Regular",
    "Semi Bold",
    "Semi Bold Italic"
+  ],
+  "designers": [
+   "Altiplano",
+   "Raphaël Verona"
   ]
  },
  {
@@ -10171,6 +10292,9 @@
    "Medium",
    "Medium Italic",
    "Regular"
+  ],
+  "designers": [
+   "Laurenz Brunner"
   ]
  },
  {
@@ -10319,6 +10443,9 @@
    "Book Italic",
    "Medium",
    "Medium Italic"
+  ],
+  "designers": [
+   "Ed Benguiat"
   ]
  },
  {
@@ -10447,6 +10574,9 @@
    "Bold Italic",
    "Italic",
    "Regular"
+  ],
+  "designers": [
+   "Matthew Carter"
   ]
  },
  {
@@ -10648,6 +10778,9 @@
    "Normal Italic",
    "Semi Bold",
    "Semi Bold Italic"
+  ],
+  "designers": [
+   "Fred Smeijers"
   ]
  },
  {
@@ -11000,6 +11133,10 @@
    "Medium",
    "Medium Italic",
    "Regular"
+  ],
+  "designers": [
+   "Erhard Kaiser",
+   "Johann Michael Fleischmann"
   ]
  },
  {
@@ -11115,6 +11252,9 @@
    "Italic",
    "Medium",
    "Regular"
+  ],
+  "designers": [
+   "Jean-Claude Siegrist"
   ]
  },
  {
@@ -11241,6 +11381,9 @@
    "Regular",
    "Semi Bold",
    "Semi Bold Italic"
+  ],
+  "designers": [
+   "Jose Maria Ribagorda & Octavio Pardo"
   ]
  },
  {
@@ -11925,6 +12068,12 @@
    "Text Regular",
    "Text Semi Bold",
    "Text Semi Bold Italic"
+  ],
+  "designers": [
+   "Irene Vlachou",
+   "Jose Scaglione",
+   "Vera Evstafieva",
+   "Veronika Burian"
   ]
  },
  {
@@ -12080,6 +12229,9 @@
    "Medium",
    "Medium Italic",
    "Regular"
+  ],
+  "designers": [
+   "Team'77"
   ]
  },
  {
@@ -12232,6 +12384,9 @@
    "Roman",
    "Sm Bd",
    "Sm Bd It"
+  ],
+  "designers": [
+   "George W. Jones"
   ]
  },
  {
@@ -12356,6 +12511,10 @@
    "Roman",
    "Semi Bold",
    "Semi Bold Italic"
+  ],
+  "designers": [
+   "Christian Schwartz",
+   "Paul Barnes"
   ]
  },
  {
@@ -12593,6 +12752,9 @@
    "Regular",
    "Semi Bold",
    "Semi Bold Italic"
+  ],
+  "designers": [
+   "Jean-Baptiste Levee"
   ]
  },
  {
@@ -12726,6 +12888,11 @@
    "Condensed Italic",
    "Italic",
    "Regular"
+  ],
+  "designers": [
+   "Stanley Morison",
+   "Starling Burgess",
+   "Victor Lardent"
   ]
  },
  {
@@ -13012,6 +13179,9 @@
    "Semi Bold Contrast",
    "Thin",
    "Thin Contrast"
+  ],
+  "designers": [
+   "Ian Party"
   ]
  },
  {
@@ -14235,6 +14405,9 @@
    "Ultra Expanded Semi Bold Contrast",
    "Ultra Expanded Thin",
    "Ultra Expanded Thin Contrast"
+  ],
+  "designers": [
+   "Ian Party"
   ]
  },
  {
@@ -14368,6 +14541,9 @@
    "Book Italic",
    "Italic",
    "Roman"
+  ],
+  "designers": [
+   "Morris Fuller Benton"
   ]
  },
  {
@@ -14484,6 +14660,10 @@
    "Ornaments",
    "Regular",
    "Roman"
+  ],
+  "designers": [
+   "Adrian Frutiger",
+   "Linotype Design Studio"
   ]
  },
  {
@@ -14624,6 +14804,9 @@
    "Book Italic",
    "Italic",
    "Regular"
+  ],
+  "designers": [
+   "François Rappo"
   ]
  },
  {
@@ -14805,6 +14988,9 @@
    "Medium",
    "Medium Italic",
    "Regular"
+  ],
+  "designers": [
+   "Arnaud Chemin"
   ]
  },
  {
@@ -15448,6 +15634,10 @@
    "Regular Italic",
    "Thin",
    "Thin Italic"
+  ],
+  "designers": [
+   "Jonathan Pierini",
+   "Riccardo Olocco"
   ]
  },
  {
@@ -15591,6 +15781,9 @@
    "Bold Italic",
    "Italic",
    "Roman"
+  ],
+  "designers": [
+   "Justus Erich Walbaum"
   ]
  },
  {
@@ -16059,6 +16252,9 @@
    "Semi Bold Italic Subhead",
    "Semi Bold Subhead",
    "Subhead"
+  ],
+  "designers": [
+   "Carol Twombly"
   ]
  },
  {
@@ -16376,6 +16572,9 @@
    "Ultra Light Italic",
    "Ultrathin",
    "Ultrathin Italic"
+  ],
+  "designers": [
+   "François Rappo"
   ]
  },
  {
@@ -16471,6 +16670,9 @@
    "56 Italic",
    "65 Bold",
    "75 Black"
+  ],
+  "designers": [
+   "Adrian Frutiger"
   ]
  },
  {
@@ -16646,6 +16848,9 @@
    "65 Bold Oblique",
    "75 Black",
    "75 Black Oblique"
+  ],
+  "designers": [
+   "Adrian Frutiger"
   ]
  },
  {
@@ -16938,6 +17143,9 @@
    "Regular Italic",
    "Thin",
    "Thin Italic"
+  ],
+  "designers": [
+   "Peter Biľak"
   ]
  },
  {
@@ -17060,6 +17268,9 @@
    "56 Italic",
    "65 Bold",
    "75 Black"
+  ],
+  "designers": [
+   "Adrian Frutiger"
   ]
  },
  {
@@ -17325,6 +17536,9 @@
    "Semi Bold Italic",
    "Semi Light",
    "Semi Light Italic"
+  ],
+  "designers": [
+   "Lucas de Groot"
   ]
  },
  {
@@ -17436,6 +17650,9 @@
    "Light",
    "Regular",
    "Thin"
+  ],
+  "designers": [
+   "Ian Party"
   ]
  },
  {
@@ -18053,6 +18270,9 @@
    "Ultra Expanded Regular",
    "Ultra Expanded Semi Bold",
    "Ultra Expanded Thin"
+  ],
+  "designers": [
+   "Ian Party"
   ]
  },
  {
@@ -18144,6 +18364,9 @@
    "Bold Oblique",
    "Medium",
    "Medium Oblique"
+  ],
+  "designers": [
+   "Howard Kettler"
   ]
  },
  {
@@ -18316,6 +18539,9 @@
    "Light Italic",
    "Medium",
    "Medium Italic"
+  ],
+  "designers": [
+   "Peter Biľak"
   ]
  },
  {
@@ -18391,7 +18617,8 @@
   "styles": [
    "Bold",
    "Regular"
-  ]
+  ],
+  "designers": []
  },
  {
   "nom": "Space Mono",
@@ -18486,6 +18713,10 @@
    "Bold Italic",
    "Italic",
    "Regular"
+  ],
+  "designers": [
+   "Benjamin Critton",
+   "Colophon Foundry"
   ]
  },
  {
@@ -18746,6 +18977,9 @@
    "W 8Extra Bold Italic",
    "W 9Black",
    "W 9Black Italic"
+  ],
+  "designers": [
+   "Lucas de Groot"
   ]
  },
  {
@@ -18966,6 +19200,10 @@
    "Medium",
    "Medium Italic",
    "Regular"
+  ],
+  "designers": [
+   "Bernd Moellenstaedt",
+   "Dieter Hofrichter"
   ]
  },
  {
@@ -19195,6 +19433,9 @@
    "Semi Bold Italic",
    "Thin",
    "Thin Italic"
+  ],
+  "designers": [
+   "Village Type & Design LLC"
   ]
  },
  {
@@ -20962,6 +21203,9 @@
    "Ultra Expanded Semi Bold Italic",
    "Ultra Expanded Thin",
    "Ultra Expanded Thin Italic"
+  ],
+  "designers": [
+   "Ian Party"
   ]
  },
  {
@@ -21259,6 +21503,9 @@
    "Regular Italic",
    "Semi Bold",
    "Semi Bold Italic"
+  ],
+  "designers": [
+   "Kris Sowersby"
   ]
  },
  {
@@ -21436,6 +21683,9 @@
    "Extra Condensed",
    "No. 2 Roman",
    "Regular"
+  ],
+  "designers": [
+   "Morris Fuller Benton"
   ]
  },
  {
@@ -22322,6 +22572,9 @@
    "Semi Bold Italic",
    "Thin",
    "Thin Italic"
+  ],
+  "designers": [
+   "Fred Smeijers"
   ]
  },
  {
@@ -22558,6 +22811,9 @@
    "Regular",
    "Semi Bold",
    "Semi Bold Italic"
+  ],
+  "designers": [
+   "Jost Hochuli"
   ]
  },
  {
@@ -22712,6 +22968,9 @@
    "Light Italic",
    "Regular",
    "Regular Italic"
+  ],
+  "designers": [
+   "Evert Bloemsma"
   ]
  },
  {
@@ -22892,6 +23151,9 @@
    "Regular",
    "Thin",
    "Thin Condensed"
+  ],
+  "designers": [
+   "Dalton Maag Ltd"
   ]
  },
  {
@@ -23259,6 +23521,10 @@
    "Thin",
    "Thin Compressed",
    "Thin Condensed"
+  ],
+  "designers": [
+   "Peter Biľak",
+   "Pieter van Rosmalen"
   ]
  },
  {
@@ -24153,6 +24419,9 @@
    "Ultra Italic",
    "Ultra Light",
    "Ultra Light Italic"
+  ],
+  "designers": [
+   "Carrois Corporate & Edenspiekermann AG"
   ]
  },
  {
@@ -24445,6 +24714,9 @@
    "87 Extra Black Condensed",
    "88 Extra Black Condensed Italic",
    "95 Ultra Black"
+  ],
+  "designers": [
+   "Adrian Frutiger"
   ]
  },
  {
@@ -24803,6 +25075,9 @@
    "Regular",
    "Ultra Bold",
    "Ultra Bold Cond"
+  ],
+  "designers": [
+   "Eric Gill"
   ]
  },
  {
@@ -24929,6 +25204,10 @@
    "Light Italic",
    "Medium",
    "Medium Italic"
+  ],
+  "designers": [
+   "Dave Farey",
+   "Richard Dawson"
   ]
  },
  {
@@ -25328,6 +25607,9 @@
    "Medium",
    "Medium Italic",
    "Regular"
+  ],
+  "designers": [
+   "Robert Huber"
   ]
  },
  {
@@ -25622,6 +25904,9 @@
    "Regular Italic",
    "Thin",
    "Thin Italic"
+  ],
+  "designers": [
+   "Peter Biľak"
   ]
  },
  {
@@ -25934,6 +26219,9 @@
    "Regular",
    "Semi Bold",
    "Semi Bold Italic"
+  ],
+  "designers": [
+   "Monotype Design Team"
   ]
  },
  {
@@ -26443,6 +26731,9 @@
    "Regular Italic",
    "Thin",
    "Thin Italic"
+  ],
+  "designers": [
+   "Peter Biľak"
   ]
  },
  {
@@ -26708,6 +26999,9 @@
    "Semi Bold Italic",
    "Semi Light",
    "Semi Light Italic"
+  ],
+  "designers": [
+   "Lucas de Groot"
   ]
  },
  {
@@ -29621,6 +29915,9 @@
    "Ultra Expanded Thin Contrast",
    "Ultra Expanded Thin Italic",
    "Ultra Expanded Thin Italic Contrast"
+  ],
+  "designers": [
+   "Ian Party"
   ]
  },
  {
@@ -29830,6 +30127,9 @@
    "Superbold Italic",
    "Thin",
    "Thin Italic"
+  ],
+  "designers": [
+   "François Rappo"
   ]
  },
  {
@@ -30760,6 +31060,9 @@
    "Medium",
    "Medium Italic",
    "Regular"
+  ],
+  "designers": [
+   "Valentin Brustaux"
   ]
  },
  {
@@ -31065,6 +31368,12 @@
    "Medium Condensed",
    "Medium Condensed Oblique",
    "Medium Oblique"
+  ],
+  "designers": [
+   "Adobe Type Staff",
+   "Ed Benguiat",
+   "Herb Lubalin",
+   "Tom Carnase"
   ]
  },
  {
@@ -31427,6 +31736,10 @@
    "Ultra Light Condensed",
    "Ultra Light Condensed Italic",
    "Ultra Light Italic"
+  ],
+  "designers": [
+   "Adrian Frutiger",
+   "Akira Kobayashi"
   ]
  },
  {
@@ -31719,6 +32032,9 @@
    "Medium Condensed",
    "Medium Condensed Oblique",
    "Medium Oblique"
+  ],
+  "designers": [
+   "Paul Renner"
   ]
  },
  {
@@ -31918,6 +32234,9 @@
    "Regular Italic",
    "Thin",
    "Thin Italic"
+  ],
+  "designers": [
+   "Kris Sowersby"
   ]
  },
  {
@@ -32117,6 +32436,9 @@
    "Light",
    "Light Italic",
    "Regular"
+  ],
+  "designers": [
+   "Gavillet & Rust"
   ]
  },
  {
@@ -32569,6 +32891,10 @@
    "Regular",
    "Thin",
    "Thin Italic"
+  ],
+  "designers": [
+   "Arve Baatevik",
+   "Lineto"
   ]
  },
  {
@@ -36053,6 +36379,9 @@
    "Ultra Expanded Thin Contrast",
    "Ultra Expanded Thin Italic",
    "Ultra Expanded Thin Italic Contrast"
+  ],
+  "designers": [
+   "Ian Party"
   ]
  },
  {
@@ -36289,6 +36618,9 @@
    "Semi Bold Italic",
    "Thin",
    "Thin Italic"
+  ],
+  "designers": [
+   "François Rappo"
   ]
  },
  {
@@ -36496,6 +36828,11 @@
    "Regular Italic",
    "Thin",
    "Thin Italic"
+  ],
+  "designers": [
+   "Christian Schwartz",
+   "Kai Bernau",
+   "Susana Carvalho"
   ]
  },
  {
@@ -38263,6 +38600,9 @@
    "Ultra Expanded Semi Bold Italic",
    "Ultra Expanded Thin",
    "Ultra Expanded Thin Italic"
+  ],
+  "designers": [
+   "Ian Party"
   ]
  },
  {
@@ -38975,6 +39315,9 @@
    "96 Black Italic",
    "97 Black Condensed",
    "97 Black Condensed Oblique"
+  ],
+  "designers": [
+   "Linotype Design Studio"
   ]
  },
  {
@@ -39342,6 +39685,9 @@
    "Ultra Light Italic",
    "Ultrathin",
    "Ultrathin Italic"
+  ],
+  "designers": [
+   "François Rappo"
   ]
  },
  {
@@ -39631,6 +39977,10 @@
    "Semi Bold Italic",
    "Thin",
    "Thin Italic"
+  ],
+  "designers": [
+   "Pablo Impallari",
+   "Rodrigo Fuenzalida"
   ]
  },
  {
@@ -40031,6 +40381,10 @@
    "Regular",
    "Thin",
    "Thin Italic"
+  ],
+  "designers": [
+   "Christian Mengelt",
+   "Team'77"
   ]
  },
  {
@@ -40413,6 +40767,9 @@
    "85 Extra Black Oblique",
    "93 Extra Black Extended",
    "93 Extra Black Extended Oblique"
+  ],
+  "designers": [
+   "Adrian Frutiger"
   ]
  },
  {
@@ -40490,6 +40847,9 @@
    "Cliff",
    "Dryland",
    "Rainfall"
+  ],
+  "designers": [
+   "Ian Party"
   ]
  },
  {
@@ -40541,6 +40901,9 @@
   ],
   "styles": [
    "Black Ultra Condensed"
+  ],
+  "designers": [
+   "Ian Party"
   ]
  },
  {
@@ -40639,6 +41002,9 @@
    "Extra Black",
    "Medium",
    "Regular"
+  ],
+  "designers": [
+   "Ian Party"
   ]
  },
  {
@@ -40829,6 +41195,9 @@
    "Regular",
    "Semi Bold",
    "Thin"
+  ],
+  "designers": [
+   "Ian Party"
   ]
  },
  {
@@ -40906,6 +41275,9 @@
    "Headline",
    "Kingsize",
    "Text"
+  ],
+  "designers": [
+   "Ian Party"
   ]
  },
  {
@@ -40965,6 +41337,10 @@
   ],
   "styles": [
    "Alpha"
+  ],
+  "designers": [
+   "Altiplano",
+   "Raphaël Verona"
   ]
  },
  {
@@ -42319,7 +42695,8 @@
    "Semi Bold Italic",
    "Thin",
    "Thin Italic"
-  ]
+  ],
+  "designers": []
  },
  {
   "nom": "Oddity",
@@ -44083,6 +44460,9 @@
    "Ultra Expanded Semi Bold Italic",
    "Ultra Expanded Thin",
    "Ultra Expanded Thin Italic"
+  ],
+  "designers": [
+   "Ian Party"
   ]
  },
  {
@@ -44160,6 +44540,12 @@
    "Tall 500 Low",
    "Tall 900",
    "Tall 900 Low"
+  ],
+  "designers": [
+   "Anatole Couteau",
+   "Arve Baatevik",
+   "Hans-Christian Pulver",
+   "Lineto"
   ]
  },
  {
@@ -45924,6 +46310,9 @@
    "Ultra Expanded Semi Bold Italic",
    "Ultra Expanded Thin",
    "Ultra Expanded Thin Italic"
+  ],
+  "designers": [
+   "Ian Party"
   ]
  },
  {
@@ -46709,6 +47098,10 @@
    "Thin",
    "Thin Compressed",
    "Thin Condensed"
+  ],
+  "designers": [
+   "Peter Biľak",
+   "Pieter van Rosmalen"
   ]
  },
  {
@@ -47541,6 +47934,11 @@
    "Text Italic",
    "Thin",
    "Thin Italic"
+  ],
+  "designers": [
+   "Mike Abbink",
+   "Paul van der Laan",
+   "Pieter van Rosmalen"
   ]
  },
  {
@@ -48055,6 +48453,9 @@
    "Regular Italic",
    "Thin",
    "Thin Italic"
+  ],
+  "designers": [
+   "Peter Biľak"
   ]
  },
  {
@@ -48424,6 +48825,10 @@
    "Medium",
    "Medium Italic",
    "Regular"
+  ],
+  "designers": [
+   "MCKL",
+   "Pentagram"
   ]
  },
  {
@@ -48874,6 +49279,12 @@
    "Semi Bold Italic",
    "Thin",
    "Thin Italic"
+  ],
+  "designers": [
+   "Berlow",
+   "Google",
+   "Greg Gazdowicz",
+   "Robertson"
   ]
  },
  {
@@ -50026,6 +50437,11 @@
    "Subhead Light Italic",
    "Subhead Semi Bold",
    "Subhead Semi Bold Italic"
+  ],
+  "designers": [
+   "Frank Grießhammer",
+   "Paul D. Hunt",
+   "Teo Tuominen"
   ]
  },
  {
@@ -51072,6 +51488,9 @@
    "W 9 Black Italic",
    "W 9Black",
    "W 9Black Italic"
+  ],
+  "designers": [
+   "Lucas de Groot"
   ]
  },
  {
@@ -51157,6 +51576,9 @@
    "2",
    "3",
    "4"
+  ],
+  "designers": [
+   "Linotype Staff"
   ]
  },
  {
@@ -51203,6 +51625,9 @@
   ],
   "styles": [
    "Regular"
+  ],
+  "designers": [
+   "Linotype Design Studio"
   ]
  },
  {
@@ -51249,6 +51674,9 @@
   ],
   "styles": [
    "Medium"
+  ],
+  "designers": [
+   "Hermann Zapf"
   ]
  }
 ]
