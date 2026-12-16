@@ -698,7 +698,7 @@ const STYLES = [["Italique", /italic|oblique|kursiv|ita\b|-it\b|it$/i], ["Conden
 const camel = c => c.replace(/([a-z])([A-Z])/g, "$1 $2");
 const alias = t => [groupe(t) === "é_OT" ? (OT[valeur(t)] || []).join(" ") : "", SYNONYMES[t] || ""].join(" ");
 const PARENTS = {"2": "Scriptes", "3": "Sérifs", "4": "Slab-Sérifs", "5": "Sans-Sérifs"};
-const mots = t => { const m = norm(t).split(/[\s_\/.,:()]+/).filter(Boolean); return m.length > 1 ? [...m, m.join("")] : m; };
+const mots = t => { const m = norm(t).split(/[\s_\/.,:()\-]+/).filter(Boolean); return m.length > 1 ? [...m, ...m.slice(0, -1).map((_, i) => m.slice(i).join(""))] : m; };
 const parent = t => groupe(t) === "é_Cla_Hst" ? PARENTS[(t.match(/^é_Cla_Hst_(\d)\./) || [])[1]] : null;
 function index(f) {
   if (f.mots) return f.mots;
@@ -709,7 +709,7 @@ function trouve(f) {
   const v = norm(document.getElementById("recherche").value.trim());
   if (!v || norm(f.nom).includes(v)) return true;
   const m = index(f);
-  return v.split(/\s+/).every(q => m.some(w => w.startsWith(q)));
+  return v.split(/[\s\-]+/).filter(Boolean).every(q => m.some(w => w.startsWith(q)));
 }
 // pointillés « à la Illustrator » : un tiret plié dans chaque angle, blancs répartis sur chaque côté
 const TIRET = 6, BLANC = 3;
@@ -794,11 +794,11 @@ const norm = t => [...t].map(sansAccent).join("");
 function reconnus() {
   const v = document.getElementById("recherche").value, n = norm(v), res = [];
   const tags = [...new Set(familles.flatMap(f => f.tags))].filter(t => groupe(t) && groupe(t) !== "é_Nom");
-  const cands = tags.map(t => [t, norm(valeur(t))]).sort((a, b) => b[1].length - a[1].length);
+  const cands = tags.map(t => [t, norm(camel(valeur(t)))]).sort((a, b) => b[1].replace(/[\s-]/g, "").length - a[1].replace(/[\s-]/g, "").length);
   const pris = new Array(n.length).fill(false);
   for (const [t, w] of cands) {
     if (w.length < 3) continue;
-    const re = new RegExp("(^|[^a-z0-9])(" + w.replace(/s$/, "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "s?)(?=$|[^a-z0-9])", "g");
+    const re = new RegExp("(^|[^a-z0-9])(" + w.replace(/s$/, "").split(/[\s-]+/).map(x => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("[\\s\\-]?") + "s?)(?=$|[^a-z0-9])", "g");
     let m; while ((m = re.exec(n))) { const d = m.index + m[1].length, f = d + m[2].length;
       if (pris.slice(d, f).some(Boolean)) continue; pris.fill(true, d, f); res.push({t, d, f}); }
   }
@@ -814,7 +814,7 @@ function calque() {
   c.append(v.slice(i)); c.scrollLeft = document.getElementById("recherche").scrollLeft; c.querySelectorAll("span").forEach(pointilles);
 }
 const champ = document.getElementById("recherche"), props = document.getElementById("propositions");
-let entrees = null, choix = [], sel = -1;
+let entrees = null, choix = [], sel = -1, nDerniers = 1;
 function lesEntrees() {
   if (entrees) return entrees;
   const tags = [...new Set(familles.flatMap(f => f.tags))].filter(groupe), titre = t => (GROUPES.find(([g]) => g === groupe(t)) || [,""])[1];
@@ -827,11 +827,16 @@ function lesEntrees() {
   return entrees;
 }
 function proposer() {
-  const q = norm(champ.value).split(/\s+/).pop() || "";
-  choix = q.length < 2 ? [] : lesEntrees()
-    .filter(e => !e.tags.every(t => etat.has(t)))
-    .map(e => [e, e.mots.some(w => w.startsWith(q)) ? 0 : e.titre.some(w => w.startsWith(q)) ? 1 : 9])
-    .filter(([, r]) => r < 9).sort((a, b) => a[1] - b[1] || b[0].n - a[0].n).map(([e]) => e);
+  // essaie les 3, 2 puis 1 derniers mots collés (« extra-bold », « extra bold » → extrabold)
+  const toks = norm(champ.value).split(/[\s\-]+/).filter(Boolean); choix = []; nDerniers = 1;
+  for (let k = Math.min(3, toks.length); k >= 1 && !choix.length; k--) {
+    const q = toks.slice(-k).join(""); if (q.length < 2) continue;
+    choix = lesEntrees()
+      .filter(e => !e.tags.every(t => etat.has(t)))
+      .map(e => [e, e.mots.some(w => w.startsWith(q)) ? 0 : e.titre.some(w => w.startsWith(q)) ? 1 : 9])
+      .filter(([, r]) => r < 9 - (k > 1) * 8).sort((a, b) => a[1] - b[1] || b[0].n - a[0].n).map(([e]) => e);
+    nDerniers = k;
+  }
   sel = -1; props.innerHTML = "";
   choix.forEach((e, i) => { const li = document.createElement("li"); li.setAttribute("role", "option");
     li.innerHTML = `<span></span><span class="n">${e.n}</span>`; li.firstChild.textContent = e.label;
@@ -841,7 +846,7 @@ function proposer() {
 function choisir(i) {
   const e = choix[i]; if (!e) return;
   e.tags.forEach(t => etat.add(t));
-  champ.value = champ.value.replace(/\S*$/, "").replace(/\s+$/, "");
+  champ.value = champ.value.replace(new RegExp("(?:[^\\s\\-]+[\\s\\-]*){" + nDerniers + "}$"), "").replace(/[\s\-]+$/, "");
   calque(); filtrer(); proposer();
 }
 function surligner() { [...props.children].forEach((li, i) => { li.classList.toggle("sel", i === sel); if (i === sel) li.scrollIntoView({block: "nearest"}); }); }
