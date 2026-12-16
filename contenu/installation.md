@@ -1,8 +1,9 @@
 ### Télécharger
 
-1. Un lien *onedrive* vers les fichiers de la typothèque est transmis à tous les étudiants en début d'année
-2. Télécharger et décompresser le dossier
+1. [Télécharger](https://eduvaud-my.sharepoint.com/:f:/r/personal/pp33fwh_eduvaud_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fpp33fwh%5Feduvaud%5Fch%2FDocuments%2FEracom%20Typoth%C3%A8que&share=cgonsUyPG0PhRoac6u0dBOR2EgUDk35aV6ROCjLNz4VNKZNYag) la typothèque
+2. Décompresser le dossier
 3. Placer le dossier à la racine de votre dossier Eracom
+4. Supprimer le fichier zip
 
 ### Créer le dossier Fonts de Adobe
 
