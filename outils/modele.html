@@ -184,7 +184,8 @@ const OT = {
   onum: ["Chiffres elzéviriens", "Oldstyle figures old style"], ordn: ["Ordinaux", "Ordinals"], pnum: ["Chiffres proportionnels", "Proportional figures"],
   smcp: ["Petites capitales", "Small capitals caps"], subs: ["Indices", "Subscript"], sups: ["Exposants", "Superscript"],
   tnum: ["Chiffres tabulaires", "Tabular figures"], zero: ["Zéro barré", "Slashed zero"]};
-const alias = t => groupe(t) === "é_OT" ? (OT[valeur(t)] || []).join(" ") : "";
+const SYNONYMES = {"é_Cla_Hst_6_Expressives": "display"};
+const alias = t => [groupe(t) === "é_OT" ? (OT[valeur(t)] || []).join(" ") : "", SYNONYMES[t] || ""].join(" ");
 const PARENTS = {"2": "Scriptes", "3": "Sérifs", "4": "Slab-Sérifs", "5": "Sans-Sérifs"};
 const mots = t => { const m = norm(t).split(/[\s_\/.,:()]+/).filter(Boolean); return m.length > 1 ? [...m, m.join("")] : m; };
 const parent = t => groupe(t) === "é_Cla_Hst" ? PARENTS[(t.match(/^é_Cla_Hst_(\d)\./) || [])[1]] : null;
