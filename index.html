@@ -17,11 +17,16 @@ header nav a{text-decoration:none}
 header nav a.actif{font-style:italic}
 main{padding:0 24px 16px}
 /* Typothèque */
-#filtres{position:sticky;top:49px;z-index:5;background:#fff;margin:0 -24px;padding:12px 24px;border-bottom:1px solid #000;display:grid;grid-template-columns:minmax(max-content,1fr) minmax(200px,480px) minmax(max-content,1fr);gap:12px;align-items:center}
-#filtres .champ{position:relative;width:min(480px,100%);justify-self:center}
+#filtres{position:sticky;top:49px;z-index:5;background:#fff;margin:0 -24px;padding:12px 24px;border-bottom:1px solid #000;display:grid;grid-template-columns:minmax(max-content,1fr) minmax(200px,720px) minmax(max-content,1fr);gap:12px;align-items:center}
+#filtres .champ{position:relative;width:min(720px,100%);justify-self:center}
 #filtres input[type=search]{font:inherit;border:1px solid #000;border-radius:0;padding:4px 8px;width:100%;background:#fff;outline:none;-webkit-appearance:none;appearance:none}
 #filtres input[type=search]:focus{outline:none;box-shadow:none}
 #calque{position:absolute;inset:0;border:1px solid transparent;padding:4px 8px;font:inherit;white-space:pre;overflow:hidden;color:transparent;pointer-events:none}
+#propositions{position:absolute;left:0;right:0;top:100%;z-index:6;background:#fff;border:1px solid #000;border-top:0;margin:0;padding:0;list-style:none}
+#propositions[hidden]{display:none}
+#propositions li{display:flex;gap:12px;padding:4px 8px;cursor:pointer}
+#propositions li .n{margin-left:auto}
+#propositions li:hover,#propositions li.sel{background:#c8c8c8}
 #calque span{outline:1px dashed #000;outline-offset:0;padding:0 2px;margin:0 -2px}
 #filtres .boutons{display:flex;gap:12px;white-space:nowrap}
 #filtres button{font:inherit;background:#fff;border:1px solid #000;padding:4px 10px;cursor:pointer;color:#000}
@@ -111,7 +116,7 @@ body{overflow-x:clip}
       <button id="bouton-filtres" aria-expanded="false" aria-controls="panneau">Filtres</button>
       <button id="ordre" data-mode="alpha">Ordre&#8239;: alphabétique</button>
     </div>
-    <div class="champ"><input type="search" id="recherche" placeholder="Rechercher une famille ou un filtre" aria-label="Rechercher une famille ou un filtre" autocomplete="off" spellcheck="false"><div id="calque" aria-hidden="true"></div></div>
+    <div class="champ"><input type="search" id="recherche" placeholder="Rechercher une famille, une classification, une fonderie…" aria-label="Rechercher une famille, une classification, une fonderie" autocomplete="off" spellcheck="false"><div id="calque" aria-hidden="true"></div><ul id="propositions" role="listbox" hidden></ul></div>
     <span id="compte"></span>
     <div id="actifs"></div>
   </div>
@@ -635,8 +640,7 @@ const valeur = t => { const v = t.slice(groupe(t).length + 1).replace(/^[0-9.]+_
   return groupe(t) === "é_Fdr" ? v.replace(/([a-z])([A-Z])/g, "$1 $2") : v.replace(/_/g, " "); };
 
 function correspond(f, exclure) {
-  const q = texteLibre().trim().toLowerCase();
-  if (q && !f.nom.toLowerCase().includes(q)) return false;
+  if (!trouve(f)) return false;
   for (const [g] of GROUPES) {
     if (g === exclure) continue;
     const sel = [...etat].filter(t => groupe(t) === g);
@@ -672,6 +676,20 @@ function copier(texte) {
   const secours = () => { const z = document.createElement("textarea"); z.value = texte; z.style.position = "fixed"; z.style.opacity = "0";
     document.body.append(z); z.select(); try { document.execCommand("copy"); } catch (e) {} z.remove(); ok(); };
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(texte).then(ok, secours); else secours();
+}
+const PARENTS = {"2": "Scriptes", "3": "Sérifs", "4": "Slab-Sérifs", "5": "Sans-Sérifs"};
+const mots = t => { const m = norm(t).split(/[\s_\/.,:()]+/).filter(Boolean); return m.length > 1 ? [...m, m.join("")] : m; };
+const parent = t => groupe(t) === "é_Cla_Hst" ? PARENTS[(t.match(/^é_Cla_Hst_(\d)\./) || [])[1]] : null;
+function index(f) {
+  if (f.mots) return f.mots;
+  const txt = [f.nom, f.chemin, ...f.tags.filter(groupe).map(valeur), ...f.tags.map(parent).filter(Boolean)];
+  return f.mots = [...new Set(txt.flatMap(mots))];
+}
+function trouve(f) {
+  const v = norm(document.getElementById("recherche").value.trim());
+  if (!v || norm(f.nom).includes(v)) return true;
+  const m = index(f);
+  return v.split(/\s+/).every(q => m.some(w => w.startsWith(q)));
 }
 function basculer(t) { etat.has(t) ? etat.delete(t) : etat.add(t); filtrer(); }
 
@@ -761,12 +779,52 @@ function calque() {
   let i = 0; for (const r of reconnus()) { c.append(v.slice(i, r.d)); const s = document.createElement("span"); s.textContent = v.slice(r.d, r.f); c.append(s); i = r.f; }
   c.append(v.slice(i)); c.scrollLeft = document.getElementById("recherche").scrollLeft;
 }
-const champ = document.getElementById("recherche");
-champ.oninput = () => { calque(); filtrer(); };
+const champ = document.getElementById("recherche"), props = document.getElementById("propositions");
+let entrees = null, choix = [], sel = -1;
+function lesEntrees() {
+  if (entrees) return entrees;
+  const tags = [...new Set(familles.flatMap(f => f.tags))].filter(groupe), titre = t => (GROUPES.find(([g]) => g === groupe(t)) || [,""])[1];
+  entrees = tags.map(t => ({label: titre(t) + "\u202f: " + valeur(t), mots: mots(valeur(t)), titre: mots(titre(t)), tags: [t]}));
+  for (const [n, nom] of Object.entries(PARENTS)) {
+    const ts = tags.filter(t => t.startsWith("é_Cla_Hst_" + n + "."));
+    if (ts.length) entrees.push({label: "Classification historique\u202f: " + nom, mots: mots(nom), titre: [], tags: ts});
+  }
+  for (const e of entrees) e.n = familles.filter(f => e.tags.some(t => f.tags.includes(t))).length;
+  return entrees;
+}
+function proposer() {
+  const q = norm(champ.value).split(/\s+/).pop() || "";
+  choix = q.length < 2 ? [] : lesEntrees()
+    .filter(e => !e.tags.every(t => etat.has(t)))
+    .map(e => [e, e.mots.some(w => w.startsWith(q)) ? 0 : e.titre.some(w => w.startsWith(q)) ? 1 : 9])
+    .filter(([, r]) => r < 9).sort((a, b) => a[1] - b[1] || b[0].n - a[0].n).slice(0, 8).map(([e]) => e);
+  sel = -1; props.innerHTML = "";
+  choix.forEach((e, i) => { const li = document.createElement("li"); li.setAttribute("role", "option");
+    li.innerHTML = `<span></span><span class="n">${e.n}</span>`; li.firstChild.textContent = e.label;
+    li.onmousedown = ev => { ev.preventDefault(); choisir(i); }; props.append(li); });
+  props.hidden = !choix.length;
+}
+function choisir(i) {
+  const e = choix[i]; if (!e) return;
+  e.tags.forEach(t => etat.add(t));
+  champ.value = champ.value.replace(/\S*$/, "").replace(/\s+$/, "");
+  calque(); filtrer(); proposer();
+}
+function surligner() { [...props.children].forEach((li, i) => li.classList.toggle("sel", i === sel)); }
+champ.oninput = () => { calque(); filtrer(); proposer(); };
+champ.onfocus = proposer;
+champ.onblur = () => { props.hidden = true; };
 champ.onscroll = calque;
-champ.onkeydown = e => { if (e.key !== "Enter") return; const r = reconnus(); if (!r.length) return;
+champ.onkeydown = e => {
+  if (!props.hidden && (e.key === "ArrowDown" || e.key === "ArrowUp")) { e.preventDefault();
+    if (e.key === "ArrowDown") sel = sel + 1 >= choix.length ? -1 : sel + 1; else sel = sel - 1 < -1 ? choix.length - 1 : sel - 1;
+    surligner(); return; }
+  if (e.key === "Escape") { props.hidden = true; return; }
+  if (e.key !== "Enter") return;
+  if (sel >= 0) { e.preventDefault(); choisir(sel); return; }
+  const r = reconnus(); if (!r.length) return;
   e.preventDefault(); r.forEach(x => etat.add(x.t)); champ.value = texteLibre().replace(/\s+/g, " ").trim(); calque(); filtrer(); };
-function toutEffacer() { etat.clear(); document.getElementById("recherche").value = ""; calque(); filtrer(); }
+function toutEffacer() { etat.clear(); document.getElementById("recherche").value = ""; calque(); filtrer(); props.hidden = true; }
 // le panneau des filtres suit toujours le bas de la barre, même quand elle change de hauteur
 const barre = document.getElementById("filtres");
 const caler = () => document.documentElement.style.setProperty("--haut", barre.getBoundingClientRect().bottom + "px");
