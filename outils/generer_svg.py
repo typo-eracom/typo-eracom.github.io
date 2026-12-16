@@ -107,6 +107,21 @@ def graisses(path):
     if w < 10: w *= 100
     return {min(900, max(100, round(w / 100) * 100))}
 
+def propre(s):
+    s = re.sub(r"([a-z])([A-Z])", r"\1 \2", s); s = re.sub(r"([A-Za-z])(\d)|(\d)([A-Za-z])", lambda m: (m[1] or m[3]) + " " + (m[2] or m[4]), s); s = re.sub(r"[-_]+", " ", s)
+    s = re.sub(r"(?i)\b(extra|ultra|semi|demi)(bold|light|black|condensed|expanded)\b", r"\1 \2", s)
+    return " ".join(w[:1].upper() + w[1:] for w in s.split())
+def styles(path):
+    # noms de styles propres (sous-famille, instances des variables) : proposés dans la recherche, jamais affichés
+    t = TTFont(path, lazy=True); n = t["name"]; s = set()
+    if "fvar" in t:
+        for inst in t["fvar"].instances:
+            nm = n.getDebugName(inst.subfamilyNameID)
+            if nm: s.add(propre(nm))
+    sub = (n.getDebugName(17) or n.getDebugName(2) or "").strip()
+    if sub: s.add(propre(sub))
+    return s
+
 def info(path):
     t = TTFont(path, lazy=True)
     n = t["name"]; os2 = t["OS/2"] if "OS/2" in t else None
@@ -181,6 +196,6 @@ for fam in families:
             f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{bx[0]:.1f} {top:.1f} {bx[2] - bx[0]:.1f} {bot - top:.1f}"><path id="g" d="{dd}"/></svg>')
         aa.append({"style": style, "svg": fn, "fichier": fichier, "vb": [round(bx[0], 1), round(top, 1), round(bx[2] - bx[0], 1), round(bot - top, 1)]})
     data.append({"nom": name, "slug": s, "svgnom": svgnom, "chemin": fam, "tags": sorted(set(t for t in ftags if not t.startswith("é_Typo")) | ot),
-                 "cadre": dict(EXT), "aa": aa, "coupes": [c["style"] for c in cuts], "graisses": sorted(set().union(*(graisses(p) for p in files))), "regular": reg["style"], "texte": text})
+                 "cadre": dict(EXT), "aa": aa, "coupes": [c["style"] for c in cuts], "graisses": sorted(set().union(*(graisses(p) for p in files))), "styles": sorted(set().union(*(styles(p) for p in files))), "regular": reg["style"], "texte": text})
     print("ok", name, len(cuts), flush=True)
 json.dump(data, open(os.path.join(OUT, "familles.json"), "w"), ensure_ascii=False, indent=1)

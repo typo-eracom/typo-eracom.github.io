@@ -333,6 +333,20 @@
    600,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Italic"
   ]
  },
  {
@@ -380,6 +394,9 @@
   "texte": "Herculanum",
   "graisses": [
    400
+  ],
+  "styles": [
+   "Roman"
   ]
  },
  {
@@ -474,6 +491,11 @@
   "graisses": [
    400,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Italic",
+   "Regular"
   ]
  },
  {
@@ -580,6 +602,13 @@
    400,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Bold",
+   "Extra Light",
+   "Light",
+   "Regular"
   ]
  },
  {
@@ -628,6 +657,9 @@
   "texte": "Syntax Lapidar",
   "graisses": [
    400
+  ],
+  "styles": [
+   "Regular"
   ]
  },
  {
@@ -709,6 +741,11 @@
   "graisses": [
    400,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Concept",
+   "Regular"
   ]
  },
  {
@@ -770,6 +807,9 @@
   "texte": "Humanistika",
   "graisses": [
    400
+  ],
+  "styles": [
+   "Regular"
   ]
  },
  {
@@ -817,6 +857,9 @@
   "texte": "Omnia",
   "graisses": [
    400
+  ],
+  "styles": [
+   "Roman"
   ]
  },
  {
@@ -863,6 +906,9 @@
   "texte": "Pfeffer Mediaeval",
   "graisses": [
    400
+  ],
+  "styles": [
+   "Regular"
   ]
  },
  {
@@ -910,6 +956,9 @@
   "texte": "Pompeijana",
   "graisses": [
    400
+  ],
+  "styles": [
+   "Roman"
   ]
  },
  {
@@ -960,6 +1009,9 @@
   "texte": "Alte Schwabacher D",
   "graisses": [
    400
+  ],
+  "styles": [
+   "Regular"
   ]
  },
  {
@@ -1008,6 +1060,9 @@
   "texte": "Goudy Text",
   "graisses": [
    400
+  ],
+  "styles": [
+   "Regular"
   ]
  },
  {
@@ -1079,6 +1134,11 @@
    400,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Regular",
+   "Semi Bold"
   ]
  },
  {
@@ -1129,6 +1189,9 @@
   "texte": "Walbaum Fraktur",
   "graisses": [
    400
+  ],
+  "styles": [
+   "Regular"
   ]
  },
  {
@@ -1177,6 +1240,9 @@
   "texte": "Weiss Rundgotisch D",
   "graisses": [
    400
+  ],
+  "styles": [
+   "Regular"
   ]
  },
  {
@@ -1270,6 +1336,12 @@
    400,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Light",
+   "Regular",
+   "Semi Bold"
   ]
  },
  {
@@ -1350,6 +1422,9 @@
   "texte": "English 111",
   "graisses": [
    400
+  ],
+  "styles": [
+   "Regular"
   ]
  },
  {
@@ -1429,6 +1504,11 @@
   "texte": "Millionaire",
   "graisses": [
    400
+  ],
+  "styles": [
+   "Italic",
+   "Roman",
+   "Script"
   ]
  },
  {
@@ -1479,6 +1559,9 @@
   "texte": "Monaako",
   "graisses": [
    700
+  ],
+  "styles": [
+   "Script"
   ]
  },
  {
@@ -1553,6 +1636,11 @@
    400,
    700,
    900
+  ],
+  "styles": [
+   "Black Script",
+   "Bold Script",
+   "Script"
   ]
  },
  {
@@ -1617,6 +1705,9 @@
   "texte": "Zapfino Extra",
   "graisses": [
    400
+  ],
+  "styles": [
+   "Regular"
   ]
  },
  {
@@ -2052,6 +2143,40 @@
    400,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Caption",
+   "Bold Display",
+   "Bold Italic",
+   "Bold Italic Caption",
+   "Bold Italic Display",
+   "Bold Italic Sm Text",
+   "Bold Italic Subhead",
+   "Bold Sm Text",
+   "Bold Subhead",
+   "Caption",
+   "Display",
+   "Italic",
+   "Italic Caption",
+   "Italic Display",
+   "Italic Sm Text",
+   "Italic Subhead",
+   "Light Display",
+   "Light Italic Display",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Caption",
+   "Semi Bold Display",
+   "Semi Bold Italic",
+   "Semi Bold Italic Caption",
+   "Semi Bold Italic Display",
+   "Semi Bold Italic Sm Text",
+   "Semi Bold Italic Subhead",
+   "Semi Bold Sm Text",
+   "Semi Bold Subhead",
+   "Sm Text",
+   "Subhead"
   ]
  },
  {
@@ -2146,6 +2271,12 @@
   "graisses": [
    400,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Regular"
   ]
  },
  {
@@ -2581,6 +2712,40 @@
    400,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Caption",
+   "Bold Display",
+   "Bold Italic",
+   "Bold Italic Caption",
+   "Bold Italic Display",
+   "Bold Italic Subhead",
+   "Bold Subhead",
+   "Caption",
+   "Display",
+   "Italic",
+   "Italic Caption",
+   "Italic Display",
+   "Italic Subhead",
+   "Light",
+   "Light Caption",
+   "Light Display",
+   "Light Italic",
+   "Light Italic Caption",
+   "Light Italic Display",
+   "Light Italic Subhead",
+   "Light Subhead",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Caption",
+   "Semi Bold Display",
+   "Semi Bold Italic",
+   "Semi Bold Italic Caption",
+   "Semi Bold Italic Display",
+   "Semi Bold Italic Subhead",
+   "Semi Bold Subhead",
+   "Subhead"
   ]
  },
  {
@@ -2646,6 +2811,10 @@
   "texte": "Lutetia Nova",
   "graisses": [
    400
+  ],
+  "styles": [
+   "Italic",
+   "Regular"
   ]
  },
  {
@@ -4857,6 +5026,98 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Contrast",
+   "Bold",
+   "Bold Contrast",
+   "Condensed Black",
+   "Condensed Black Contrast",
+   "Condensed Bold",
+   "Condensed Bold Contrast",
+   "Condensed Extra Bold",
+   "Condensed Extra Bold Contrast",
+   "Condensed Extra Light",
+   "Condensed Extra Light Contrast",
+   "Condensed Light",
+   "Condensed Light Contrast",
+   "Condensed Medium",
+   "Condensed Medium Contrast",
+   "Condensed Regular",
+   "Condensed Regular Contrast",
+   "Condensed Semi Bold",
+   "Condensed Semi Bold Contrast",
+   "Condensed Thin",
+   "Condensed Thin Contrast",
+   "Expanded Black",
+   "Expanded Black Contrast",
+   "Expanded Bold",
+   "Expanded Bold Contrast",
+   "Expanded Extra Bold",
+   "Expanded Extra Bold Contrast",
+   "Expanded Extra Light",
+   "Expanded Extra Light Contrast",
+   "Expanded Light",
+   "Expanded Light Contrast",
+   "Expanded Medium",
+   "Expanded Medium Contrast",
+   "Expanded Regular",
+   "Expanded Regular Contrast",
+   "Expanded Semi Bold",
+   "Expanded Semi Bold Contrast",
+   "Expanded Thin",
+   "Expanded Thin Contrast",
+   "Extra Bold",
+   "Extra Bold Contrast",
+   "Extra Condensed Black",
+   "Extra Condensed Black Contrast",
+   "Extra Condensed Bold",
+   "Extra Condensed Bold Contrast",
+   "Extra Condensed Extra Bold",
+   "Extra Condensed Extra Bold Contrast",
+   "Extra Condensed Extra Light",
+   "Extra Condensed Extra Light Contrast",
+   "Extra Condensed Light",
+   "Extra Condensed Light Contrast",
+   "Extra Condensed Medium",
+   "Extra Condensed Medium Contrast",
+   "Extra Condensed Regular",
+   "Extra Condensed Regular Contrast",
+   "Extra Condensed Semi Bold",
+   "Extra Condensed Semi Bold Contrast",
+   "Extra Condensed Thin",
+   "Extra Condensed Thin Contrast",
+   "Extra Light",
+   "Extra Light Contrast",
+   "Light",
+   "Light Contrast",
+   "Medium",
+   "Medium Contrast",
+   "Regular",
+   "Regular Contrast",
+   "Semi Bold",
+   "Semi Bold Contrast",
+   "Thin",
+   "Thin Contrast",
+   "Ultra Expanded Black",
+   "Ultra Expanded Black Contrast",
+   "Ultra Expanded Bold",
+   "Ultra Expanded Bold Contrast",
+   "Ultra Expanded Extra Bold",
+   "Ultra Expanded Extra Bold Contrast",
+   "Ultra Expanded Extra Light",
+   "Ultra Expanded Extra Light Contrast",
+   "Ultra Expanded Light",
+   "Ultra Expanded Light Contrast",
+   "Ultra Expanded Medium",
+   "Ultra Expanded Medium Contrast",
+   "Ultra Expanded Regular",
+   "Ultra Expanded Regular Contrast",
+   "Ultra Expanded Semi Bold",
+   "Ultra Expanded Semi Bold Contrast",
+   "Ultra Expanded Thin",
+   "Ultra Expanded Thin Contrast"
   ]
  },
  {
@@ -4945,6 +5206,12 @@
   "graisses": [
    400,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Roman"
   ]
  },
  {
@@ -5090,6 +5357,16 @@
    500,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular"
   ]
  },
  {
@@ -5430,6 +5707,22 @@
    500,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Condensed Bold",
+   "Condensed Medium",
+   "Condensed Regular",
+   "Condensed Semi Bold",
+   "Demi",
+   "Demi Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Semi Bold"
   ]
  },
  {
@@ -5890,6 +6183,42 @@
    500,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Caption",
+   "Bold Display",
+   "Bold Italic",
+   "Bold Italic Caption",
+   "Bold Italic Display",
+   "Bold Italic Subhead",
+   "Bold Subhead",
+   "Caption",
+   "Display",
+   "Italic",
+   "Italic Caption",
+   "Italic Display",
+   "Italic Subhead",
+   "Light Display",
+   "Light Italic Display",
+   "Medium",
+   "Medium Caption",
+   "Medium Display",
+   "Medium Italic",
+   "Medium Italic Caption",
+   "Medium Italic Display",
+   "Medium Italic Subhead",
+   "Medium Subhead",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Caption",
+   "Semi Bold Display",
+   "Semi Bold Italic",
+   "Semi Bold Italic Caption",
+   "Semi Bold Italic Display",
+   "Semi Bold Italic Subhead",
+   "Semi Bold Subhead",
+   "Subhead"
   ]
  },
  {
@@ -6081,6 +6410,14 @@
    400,
    500,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Regular Italic"
   ]
  },
  {
@@ -6325,6 +6662,18 @@
    400,
    700,
    800
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Regular"
   ]
  },
  {
@@ -6661,6 +7010,14 @@
    400,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Italic"
   ]
  },
  {
@@ -7479,6 +7836,72 @@
    500,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Caption",
+   "Bold Cond",
+   "Bold Cond Caption",
+   "Bold Cond Display",
+   "Bold Cond Italic",
+   "Bold Cond Italic Caption",
+   "Bold Cond Italic Display",
+   "Bold Cond Italic Subhead",
+   "Bold Cond Subhead",
+   "Bold Display",
+   "Bold Italic",
+   "Bold Italic Caption",
+   "Bold Italic Display",
+   "Bold Italic Subhead",
+   "Bold Subhead",
+   "Caption",
+   "Cond",
+   "Cond Caption",
+   "Cond Display",
+   "Cond Italic",
+   "Cond Italic Caption",
+   "Cond Italic Display",
+   "Cond Italic Subhead",
+   "Cond Subhead",
+   "Display",
+   "Italic",
+   "Italic Caption",
+   "Italic Display",
+   "Italic Subhead",
+   "Medium",
+   "Medium Caption",
+   "Medium Cond",
+   "Medium Cond Caption",
+   "Medium Cond Display",
+   "Medium Cond Italic",
+   "Medium Cond Italic Caption",
+   "Medium Cond Italic Display",
+   "Medium Cond Italic Subhead",
+   "Medium Cond Subhead",
+   "Medium Display",
+   "Medium Italic",
+   "Medium Italic Caption",
+   "Medium Italic Display",
+   "Medium Italic Subhead",
+   "Medium Subhead",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Caption",
+   "Semi Bold Cond",
+   "Semi Bold Cond Caption",
+   "Semi Bold Cond Display",
+   "Semi Bold Cond Italic",
+   "Semi Bold Cond Italic Caption",
+   "Semi Bold Cond Italic Display",
+   "Semi Bold Cond Italic Subhead",
+   "Semi Bold Cond Subhead",
+   "Semi Bold Display",
+   "Semi Bold Italic",
+   "Semi Bold Italic Caption",
+   "Semi Bold Italic Display",
+   "Semi Bold Italic Subhead",
+   "Semi Bold Subhead",
+   "Subhead"
   ]
  },
  {
@@ -8030,6 +8453,22 @@
    600,
    700,
    800
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Italic"
   ]
  },
  {
@@ -8197,6 +8636,18 @@
    500,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Roman"
   ]
  },
  {
@@ -8394,6 +8845,20 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Italic",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Italic"
   ]
  },
  {
@@ -8614,6 +9079,22 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "W 3 Light",
+   "W 3 Light Italic",
+   "W 4 Semi Light",
+   "W 4 Semi Light Italic",
+   "W 5 Plain",
+   "W 5 Plain Italic",
+   "W 6 Semi Bold",
+   "W 6 Semi Bold Italic",
+   "W 7 Bold",
+   "W 7 Bold Italic",
+   "W 8 Extra Bold",
+   "W 8 Extra Bold Italic",
+   "W 9 Black",
+   "W 9 Black Italic"
   ]
  },
  {
@@ -8786,6 +9267,18 @@
    500,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Normal",
+   "Normal Italic",
+   "Semi Bold",
+   "Semi Bold Italic"
   ]
  },
  {
@@ -9078,6 +9571,18 @@
    600,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Blond",
+   "Blond Italic",
+   "Bold",
+   "Bold Italic",
+   "Normal",
+   "Normal Italic",
+   "Semi Bold",
+   "Semi Bold Italic"
   ]
  },
  {
@@ -9251,6 +9756,18 @@
    500,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Italic"
   ]
  },
  {
@@ -9638,6 +10155,22 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular"
   ]
  },
  {
@@ -9776,6 +10309,16 @@
    500,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Medium",
+   "Medium Italic"
   ]
  },
  {
@@ -9896,6 +10439,14 @@
    400,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Regular"
   ]
  },
  {
@@ -10089,6 +10640,14 @@
    400,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Normal",
+   "Normal Italic",
+   "Semi Bold",
+   "Semi Bold Italic"
   ]
  },
  {
@@ -10433,6 +10992,14 @@
    400,
    500,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular"
   ]
  },
  {
@@ -10541,6 +11108,13 @@
    500,
    700,
    800
+  ],
+  "styles": [
+   "Bold",
+   "Extra Bold",
+   "Italic",
+   "Medium",
+   "Regular"
   ]
  },
  {
@@ -10659,6 +11233,14 @@
    500,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Italic"
   ]
  },
  {
@@ -11291,6 +11873,58 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Caption Bold",
+   "Caption Bold Italic",
+   "Caption Italic",
+   "Caption Medium",
+   "Caption Medium Italic",
+   "Caption Regular",
+   "Caption Semi Bold",
+   "Caption Semi Bold Italic",
+   "Display Black",
+   "Display Black Italic",
+   "Display Bold",
+   "Display Bold Italic",
+   "Display Extra Bold",
+   "Display Extra Bold Italic",
+   "Display Extra Light",
+   "Display Extra Light Italic",
+   "Display Italic",
+   "Display Light",
+   "Display Light Italic",
+   "Display Medium",
+   "Display Medium Italic",
+   "Display Regular",
+   "Display Semi Bold",
+   "Display Semi Bold Italic",
+   "Italic",
+   "Regular",
+   "Subhead Bold",
+   "Subhead Bold Italic",
+   "Subhead Extra Bold",
+   "Subhead Extra Bold Italic",
+   "Subhead Italic",
+   "Subhead Light",
+   "Subhead Light Italic",
+   "Subhead Medium",
+   "Subhead Medium Italic",
+   "Subhead Regular",
+   "Subhead Semi Bold",
+   "Subhead Semi Bold Italic",
+   "Text Bold",
+   "Text Bold Italic",
+   "Text Extra Bold",
+   "Text Extra Bold Italic",
+   "Text Italic",
+   "Text Light",
+   "Text Light Italic",
+   "Text Medium",
+   "Text Medium Italic",
+   "Text Regular",
+   "Text Semi Bold",
+   "Text Semi Bold Italic"
   ]
  },
  {
@@ -11436,6 +12070,16 @@
    400,
    500,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular"
   ]
  },
  {
@@ -11578,6 +12222,16 @@
    600,
    700,
    900
+  ],
+  "styles": [
+   "Blk",
+   "Blk Ita",
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Roman",
+   "Sm Bd",
+   "Sm Bd It"
   ]
  },
  {
@@ -11694,6 +12348,14 @@
    400,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Roman",
+   "Semi Bold",
+   "Semi Bold Italic"
   ]
  },
  {
@@ -11915,6 +12577,22 @@
    600,
    700,
    800
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Italic"
   ]
  },
  {
@@ -12039,6 +12717,15 @@
   "graisses": [
    400,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Condensed",
+   "Bold Italic",
+   "Condensed",
+   "Condensed Italic",
+   "Italic",
+   "Regular"
   ]
  },
  {
@@ -12305,6 +12992,26 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Contrast",
+   "Bold",
+   "Bold Contrast",
+   "Extra Bold",
+   "Extra Bold Contrast",
+   "Extra Light",
+   "Extra Light Contrast",
+   "Light",
+   "Light Contrast",
+   "Medium",
+   "Medium Contrast",
+   "Regular",
+   "Regular Contrast",
+   "Semi Bold",
+   "Semi Bold Contrast",
+   "Thin",
+   "Thin Contrast"
   ]
  },
  {
@@ -13436,6 +14143,98 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Contrast",
+   "Bold",
+   "Bold Contrast",
+   "Condensed Black",
+   "Condensed Black Contrast",
+   "Condensed Bold",
+   "Condensed Bold Contrast",
+   "Condensed Extra Bold",
+   "Condensed Extra Bold Contrast",
+   "Condensed Extra Light",
+   "Condensed Extra Light Contrast",
+   "Condensed Light",
+   "Condensed Light Contrast",
+   "Condensed Medium",
+   "Condensed Medium Contrast",
+   "Condensed Regular",
+   "Condensed Regular Contrast",
+   "Condensed Semi Bold",
+   "Condensed Semi Bold Contrast",
+   "Condensed Thin",
+   "Condensed Thin Contrast",
+   "Expanded Black",
+   "Expanded Black Contrast",
+   "Expanded Bold",
+   "Expanded Bold Contrast",
+   "Expanded Extra Bold",
+   "Expanded Extra Bold Contrast",
+   "Expanded Extra Light",
+   "Expanded Extra Light Contrast",
+   "Expanded Light",
+   "Expanded Light Contrast",
+   "Expanded Medium",
+   "Expanded Medium Contrast",
+   "Expanded Regular",
+   "Expanded Regular Contrast",
+   "Expanded Semi Bold",
+   "Expanded Semi Bold Contrast",
+   "Expanded Thin",
+   "Expanded Thin Contrast",
+   "Extra Bold",
+   "Extra Bold Contrast",
+   "Extra Condensed Black",
+   "Extra Condensed Black Contrast",
+   "Extra Condensed Bold",
+   "Extra Condensed Bold Contrast",
+   "Extra Condensed Extra Bold",
+   "Extra Condensed Extra Bold Contrast",
+   "Extra Condensed Extra Light",
+   "Extra Condensed Extra Light Contrast",
+   "Extra Condensed Light",
+   "Extra Condensed Light Contrast",
+   "Extra Condensed Medium",
+   "Extra Condensed Medium Contrast",
+   "Extra Condensed Regular",
+   "Extra Condensed Regular Contrast",
+   "Extra Condensed Semi Bold",
+   "Extra Condensed Semi Bold Contrast",
+   "Extra Condensed Thin",
+   "Extra Condensed Thin Contrast",
+   "Extra Light",
+   "Extra Light Contrast",
+   "Light",
+   "Light Contrast",
+   "Medium",
+   "Medium Contrast",
+   "Regular",
+   "Regular Contrast",
+   "Semi Bold",
+   "Semi Bold Contrast",
+   "Thin",
+   "Thin Contrast",
+   "Ultra Expanded Black",
+   "Ultra Expanded Black Contrast",
+   "Ultra Expanded Bold",
+   "Ultra Expanded Bold Contrast",
+   "Ultra Expanded Extra Bold",
+   "Ultra Expanded Extra Bold Contrast",
+   "Ultra Expanded Extra Light",
+   "Ultra Expanded Extra Light Contrast",
+   "Ultra Expanded Light",
+   "Ultra Expanded Light Contrast",
+   "Ultra Expanded Medium",
+   "Ultra Expanded Medium Contrast",
+   "Ultra Expanded Regular",
+   "Ultra Expanded Regular Contrast",
+   "Ultra Expanded Semi Bold",
+   "Ultra Expanded Semi Bold Contrast",
+   "Ultra Expanded Thin",
+   "Ultra Expanded Thin Contrast"
   ]
  },
  {
@@ -13560,6 +14359,15 @@
   "graisses": [
    400,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Condensed",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Italic",
+   "Roman"
   ]
  },
  {
@@ -13668,6 +14476,14 @@
   "graisses": [
    400,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Headline",
+   "Italic",
+   "Ornaments",
+   "Regular",
+   "Roman"
   ]
  },
  {
@@ -13800,6 +14616,14 @@
   "graisses": [
    400,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Italic",
+   "Regular"
   ]
  },
  {
@@ -13969,6 +14793,18 @@
    500,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular"
   ]
  },
  {
@@ -14598,6 +15434,20 @@
    500,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Regular Italic",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -14735,6 +15585,12 @@
   "graisses": [
    400,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Roman"
   ]
  },
  {
@@ -15169,6 +16025,40 @@
    400,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Caption",
+   "Bold Display",
+   "Bold Italic",
+   "Bold Italic Caption",
+   "Bold Italic Display",
+   "Bold Italic Subhead",
+   "Bold Subhead",
+   "Caption",
+   "Display",
+   "Italic",
+   "Italic Caption",
+   "Italic Display",
+   "Italic Subhead",
+   "Light",
+   "Light Caption",
+   "Light Display",
+   "Light Italic",
+   "Light Italic Caption",
+   "Light Italic Display",
+   "Light Italic Subhead",
+   "Light Subhead",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Caption",
+   "Semi Bold Display",
+   "Semi Bold Italic",
+   "Semi Bold Italic Caption",
+   "Semi Bold Italic Display",
+   "Semi Bold Italic Subhead",
+   "Semi Bold Subhead",
+   "Subhead"
   ]
  },
  {
@@ -15464,6 +16354,28 @@
    600,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Hairline",
+   "Hairline Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Regular Italic",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Thin",
+   "Thin Italic",
+   "Ultra Light",
+   "Ultra Light Italic",
+   "Ultrathin",
+   "Ultrathin Italic"
   ]
  },
  {
@@ -15553,6 +16465,12 @@
    400,
    700,
    900
+  ],
+  "styles": [
+   "55 Roman",
+   "56 Italic",
+   "65 Bold",
+   "75 Black"
   ]
  },
  {
@@ -15716,6 +16634,18 @@
    400,
    700,
    900
+  ],
+  "styles": [
+   "35 Thin",
+   "35 Thin Oblique",
+   "45 Light",
+   "45 Light Oblique",
+   "55 Oblique",
+   "55 Roman",
+   "65 Bold",
+   "65 Bold Oblique",
+   "75 Black",
+   "75 Black Oblique"
   ]
  },
  {
@@ -15988,6 +16918,26 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Hairline",
+   "Hairline Italic",
+   "Heavy",
+   "Heavy Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Regular Italic",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -16102,6 +17052,14 @@
    400,
    700,
    900
+  ],
+  "styles": [
+   "45 Light",
+   "46 Light Italic",
+   "55 Roman",
+   "56 Italic",
+   "65 Bold",
+   "75 Black"
   ]
  },
  {
@@ -16349,6 +17307,24 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Light",
+   "Light Italic",
+   "Plain",
+   "Plain Italic",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Semi Light",
+   "Semi Light Italic"
   ]
  },
  {
@@ -16453,6 +17429,13 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Bold",
+   "Light",
+   "Regular",
+   "Thin"
   ]
  },
  {
@@ -17024,6 +18007,52 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Bold",
+   "Condensed Black",
+   "Condensed Bold",
+   "Condensed Extra Black",
+   "Condensed Extra Bold",
+   "Condensed Extra Light",
+   "Condensed Hairline",
+   "Condensed Light",
+   "Condensed Medium",
+   "Condensed Regular",
+   "Condensed Semi Bold",
+   "Condensed Thin",
+   "Expanded Black",
+   "Expanded Bold",
+   "Expanded Extra Black",
+   "Expanded Extra Bold",
+   "Expanded Extra Light",
+   "Expanded Hairline",
+   "Expanded Light",
+   "Expanded Medium",
+   "Expanded Regular",
+   "Expanded Semi Bold",
+   "Expanded Thin",
+   "Extra Black",
+   "Extra Bold",
+   "Extra Light",
+   "Hairline",
+   "Light",
+   "Medium",
+   "Regular",
+   "Semi Bold",
+   "Thin",
+   "Ultra Expanded Black",
+   "Ultra Expanded Bold",
+   "Ultra Expanded Extra Black",
+   "Ultra Expanded Extra Bold",
+   "Ultra Expanded Extra Light",
+   "Ultra Expanded Hairline",
+   "Ultra Expanded Light",
+   "Ultra Expanded Medium",
+   "Ultra Expanded Regular",
+   "Ultra Expanded Semi Bold",
+   "Ultra Expanded Thin"
   ]
  },
  {
@@ -17109,6 +18138,12 @@
   "graisses": [
    500,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Oblique",
+   "Medium",
+   "Medium Oblique"
   ]
  },
  {
@@ -17269,6 +18304,18 @@
    400,
    500,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Demi",
+   "Demi Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic"
   ]
  },
  {
@@ -17340,6 +18387,10 @@
    300,
    400,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Regular"
   ]
  },
  {
@@ -17429,6 +18480,12 @@
   "graisses": [
    400,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Regular"
   ]
  },
  {
@@ -17671,6 +18728,24 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "W 2Extra Light",
+   "W 2Extra Light Italic",
+   "W 3Light",
+   "W 3Light Italic",
+   "W 4Semi Light",
+   "W 4Semi Light Italic",
+   "W 5Regular",
+   "W 5Regular Italic",
+   "W 6Semi Bold",
+   "W 6Semi Bold Italic",
+   "W 7Bold",
+   "W 7Bold Italic",
+   "W 8Extra Bold",
+   "W 8Extra Bold Italic",
+   "W 9Black",
+   "W 9Black Italic"
   ]
  },
  {
@@ -17876,6 +18951,21 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular"
   ]
  },
  {
@@ -18089,6 +19179,22 @@
    600,
    700,
    800
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Heavy",
+   "Heavy Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -19722,6 +20828,140 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Condensed Black",
+   "Condensed Black Italic",
+   "Condensed Bold",
+   "Condensed Bold Italic",
+   "Condensed Extra Black",
+   "Condensed Extra Black Italic",
+   "Condensed Extra Bold",
+   "Condensed Extra Bold Italic",
+   "Condensed Extra Light",
+   "Condensed Extra Light Italic",
+   "Condensed Hairline",
+   "Condensed Hairline Italic",
+   "Condensed Light",
+   "Condensed Light Italic",
+   "Condensed Medium",
+   "Condensed Medium Italic",
+   "Condensed Regular",
+   "Condensed Regular Italic",
+   "Condensed Semi Bold",
+   "Condensed Semi Bold Italic",
+   "Condensed Thin",
+   "Condensed Thin Italic",
+   "Expanded Black",
+   "Expanded Black Italic",
+   "Expanded Bold",
+   "Expanded Bold Italic",
+   "Expanded Extra Black",
+   "Expanded Extra Black Italic",
+   "Expanded Extra Bold",
+   "Expanded Extra Bold Italic",
+   "Expanded Extra Light",
+   "Expanded Extra Light Italic",
+   "Expanded Hairline",
+   "Expanded Hairline Italic",
+   "Expanded Light",
+   "Expanded Light Italic",
+   "Expanded Medium",
+   "Expanded Medium Italic",
+   "Expanded Regular",
+   "Expanded Regular Italic",
+   "Expanded Semi Bold",
+   "Expanded Semi Bold Italic",
+   "Expanded Thin",
+   "Expanded Thin Italic",
+   "Extra Black",
+   "Extra Black Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Extra Condensed Black",
+   "Extra Condensed Black Italic",
+   "Extra Condensed Bold",
+   "Extra Condensed Bold Italic",
+   "Extra Condensed Extra Black",
+   "Extra Condensed Extra Black Italic",
+   "Extra Condensed Extra Bold",
+   "Extra Condensed Extra Bold Italic",
+   "Extra Condensed Extra Light",
+   "Extra Condensed Extra Light Italic",
+   "Extra Condensed Hairline",
+   "Extra Condensed Hairline Italic",
+   "Extra Condensed Light",
+   "Extra Condensed Light Italic",
+   "Extra Condensed Medium",
+   "Extra Condensed Medium Italic",
+   "Extra Condensed Regular",
+   "Extra Condensed Regular Italic",
+   "Extra Condensed Semi Bold",
+   "Extra Condensed Semi Bold Italic",
+   "Extra Condensed Thin",
+   "Extra Condensed Thin Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Hairline",
+   "Hairline Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Regular Italic",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Thin",
+   "Thin Italic",
+   "Ultra Condensed Black",
+   "Ultra Condensed Black Italic",
+   "Ultra Condensed Bold",
+   "Ultra Condensed Bold Italic",
+   "Ultra Condensed Extra Black",
+   "Ultra Condensed Extra Black Italic",
+   "Ultra Condensed Extra Bold",
+   "Ultra Condensed Extra Bold Italic",
+   "Ultra Condensed Extra Light",
+   "Ultra Condensed Extra Light Italic",
+   "Ultra Condensed Hairline",
+   "Ultra Condensed Hairline Italic",
+   "Ultra Condensed Light",
+   "Ultra Condensed Light Italic",
+   "Ultra Condensed Medium",
+   "Ultra Condensed Medium Italic",
+   "Ultra Condensed Regular",
+   "Ultra Condensed Regular Italic",
+   "Ultra Condensed Semi Bold",
+   "Ultra Condensed Semi Bold Italic",
+   "Ultra Condensed Thin",
+   "Ultra Condensed Thin Italic",
+   "Ultra Expanded Black",
+   "Ultra Expanded Black Italic",
+   "Ultra Expanded Bold",
+   "Ultra Expanded Bold Italic",
+   "Ultra Expanded Extra Black",
+   "Ultra Expanded Extra Black Italic",
+   "Ultra Expanded Extra Bold",
+   "Ultra Expanded Extra Bold Italic",
+   "Ultra Expanded Extra Light",
+   "Ultra Expanded Extra Light Italic",
+   "Ultra Expanded Hairline",
+   "Ultra Expanded Hairline Italic",
+   "Ultra Expanded Light",
+   "Ultra Expanded Light Italic",
+   "Ultra Expanded Medium",
+   "Ultra Expanded Medium Italic",
+   "Ultra Expanded Regular",
+   "Ultra Expanded Regular Italic",
+   "Ultra Expanded Semi Bold",
+   "Ultra Expanded Semi Bold Italic",
+   "Ultra Expanded Thin",
+   "Ultra Expanded Thin Italic"
   ]
  },
  {
@@ -20007,6 +21247,18 @@
    500,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Regular Italic",
+   "Semi Bold",
+   "Semi Bold Italic"
   ]
  },
  {
@@ -20178,6 +21430,12 @@
   "texte": "Franklin Gothic",
   "graisses": [
    400
+  ],
+  "styles": [
+   "Condensed",
+   "Extra Condensed",
+   "No. 2 Roman",
+   "Regular"
   ]
  },
  {
@@ -21046,6 +22304,24 @@
    600,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Blond",
+   "Blond Italic",
+   "Bold",
+   "Bold Italic",
+   "Extra Black",
+   "Extra Black Italic",
+   "Light",
+   "Light Italic",
+   "Normal",
+   "Normal Italic",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -21266,6 +22542,22 @@
    600,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Italic"
   ]
  },
  {
@@ -21410,6 +22702,16 @@
    400,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Light",
+   "Light Italic",
+   "Regular",
+   "Regular Italic"
   ]
  },
  {
@@ -21578,6 +22880,18 @@
    400,
    500,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Condensed",
+   "Condensed",
+   "Light",
+   "Light Condensed",
+   "Medium",
+   "Medium Condensed",
+   "Regular",
+   "Thin",
+   "Thin Condensed"
   ]
  },
  {
@@ -21921,6 +23235,30 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Condensed",
+   "Bold",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Demi",
+   "Demi Italic",
+   "Hairline",
+   "Hairline Compressed",
+   "Hairline Condensed",
+   "Heavy",
+   "Heavy Condensed",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Thin",
+   "Thin Compressed",
+   "Thin Condensed"
   ]
  },
  {
@@ -22781,6 +24119,40 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Eight",
+   "Eight Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Four",
+   "Four Italic",
+   "Hair",
+   "Hair Italic",
+   "Heavy",
+   "Heavy Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Thin",
+   "Thin Italic",
+   "Two",
+   "Two Italic",
+   "Ultra",
+   "Ultra Italic",
+   "Ultra Light",
+   "Ultra Light Italic"
   ]
  },
  {
@@ -23052,6 +24424,27 @@
    400,
    700,
    900
+  ],
+  "styles": [
+   "45 Light",
+   "46 Light Italic",
+   "47 Light Condensed",
+   "48 Light Condensed Italic",
+   "55 Roman",
+   "56 Italic",
+   "57 Condensed",
+   "58 Condensed Italic",
+   "65 Bold",
+   "66 Bold Italic",
+   "67 Bold Condensed",
+   "68 Bold Condensed Italic",
+   "75 Black",
+   "76 Black Italic",
+   "77 Black Condensed",
+   "78 Black Condensed Italic",
+   "87 Extra Black Condensed",
+   "88 Extra Black Condensed Italic",
+   "95 Ultra Black"
   ]
  },
  {
@@ -23390,6 +24783,26 @@
    500,
    700,
    800
+  ],
+  "styles": [
+   "Bold",
+   "Bold Condensed",
+   "Bold It",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Condensed",
+   "Extra Bold",
+   "Heavy",
+   "Heavy Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Ultra Bold",
+   "Ultra Bold Cond"
   ]
  },
  {
@@ -23508,6 +24921,14 @@
    300,
    500,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic"
   ]
  },
  {
@@ -23891,6 +25312,22 @@
    500,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Fat",
+   "Fat Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular"
   ]
  },
  {
@@ -24165,6 +25602,26 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Hairline",
+   "Hairline Italic",
+   "Heavy",
+   "Heavy Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Regular Italic",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -24455,6 +25912,28 @@
    600,
    700,
    800
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Condensed Bold",
+   "Condensed Bold Italic",
+   "Condensed Extra Bold",
+   "Condensed Extra Bold Italic",
+   "Condensed Italic",
+   "Condensed Light",
+   "Condensed Light Italic",
+   "Condensed Regular",
+   "Condensed Semi Bold",
+   "Condensed Semi Bold Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Italic"
   ]
  },
  {
@@ -24944,6 +26423,26 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Hairline",
+   "Hairline Italic",
+   "Heavy",
+   "Heavy Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Regular Italic",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -25191,6 +26690,24 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Light",
+   "Light Italic",
+   "Plain",
+   "Plain Italic",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Semi Light",
+   "Semi Light Italic"
   ]
  },
  {
@@ -27882,6 +29399,228 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Contrast",
+   "Black Italic",
+   "Black Italic Contrast",
+   "Bold",
+   "Bold Contrast",
+   "Bold Italic",
+   "Bold Italic Contrast",
+   "Condensed Black",
+   "Condensed Black Contrast",
+   "Condensed Black Italic",
+   "Condensed Black Italic Contrast",
+   "Condensed Bold",
+   "Condensed Bold Contrast",
+   "Condensed Bold Italic",
+   "Condensed Bold Italic Contrast",
+   "Condensed Extra Black",
+   "Condensed Extra Black Contrast",
+   "Condensed Extra Black Italic",
+   "Condensed Extra Black Italic Contrast",
+   "Condensed Extra Bold",
+   "Condensed Extra Bold Contrast",
+   "Condensed Extra Bold Italic",
+   "Condensed Extra Bold Italic Contrast",
+   "Condensed Extra Light",
+   "Condensed Extra Light Contrast",
+   "Condensed Extra Light Italic",
+   "Condensed Extra Light Italic Contrast",
+   "Condensed Hairline",
+   "Condensed Hairline Contrast",
+   "Condensed Hairline Italic",
+   "Condensed Hairline Italic Contrast",
+   "Condensed Light",
+   "Condensed Light Contrast",
+   "Condensed Light Italic",
+   "Condensed Light Italic Contrast",
+   "Condensed Medium",
+   "Condensed Medium Contrast",
+   "Condensed Medium Italic",
+   "Condensed Medium Italic Contrast",
+   "Condensed Regular",
+   "Condensed Regular Contrast",
+   "Condensed Regular Italic",
+   "Condensed Regular Italic Contrast",
+   "Condensed Semi Bold",
+   "Condensed Semi Bold Contrast",
+   "Condensed Semi Bold Italic",
+   "Condensed Semi Bold Italic Contrast",
+   "Condensed Thin",
+   "Condensed Thin Contrast",
+   "Condensed Thin Italic",
+   "Condensed Thin Italic Contrast",
+   "Expanded Black",
+   "Expanded Black Contrast",
+   "Expanded Black Italic",
+   "Expanded Black Italic Contrast",
+   "Expanded Bold",
+   "Expanded Bold Contrast",
+   "Expanded Bold Italic",
+   "Expanded Bold Italic Contrast",
+   "Expanded Extra Black",
+   "Expanded Extra Black Contrast",
+   "Expanded Extra Black Italic",
+   "Expanded Extra Black Italic Contrast",
+   "Expanded Extra Bold",
+   "Expanded Extra Bold Contrast",
+   "Expanded Extra Bold Italic",
+   "Expanded Extra Bold Italic Contrast",
+   "Expanded Extra Light",
+   "Expanded Extra Light Contrast",
+   "Expanded Extra Light Italic",
+   "Expanded Extra Light Italic Contrast",
+   "Expanded Hairline",
+   "Expanded Hairline Contrast",
+   "Expanded Hairline Italic",
+   "Expanded Hairline Italic Contrast",
+   "Expanded Light",
+   "Expanded Light Contrast",
+   "Expanded Light Italic",
+   "Expanded Light Italic Contrast",
+   "Expanded Medium",
+   "Expanded Medium Contrast",
+   "Expanded Medium Italic",
+   "Expanded Medium Italic Contrast",
+   "Expanded Regular",
+   "Expanded Regular Contrast",
+   "Expanded Regular Italic",
+   "Expanded Regular Italic Contrast",
+   "Expanded Semi Bold",
+   "Expanded Semi Bold Contrast",
+   "Expanded Semi Bold Italic",
+   "Expanded Semi Bold Italic Contrast",
+   "Expanded Thin",
+   "Expanded Thin Contrast",
+   "Expanded Thin Italic",
+   "Expanded Thin Italic Contrast",
+   "Extra Black",
+   "Extra Black Contrast",
+   "Extra Black Italic",
+   "Extra Black Italic Contrast",
+   "Extra Bold",
+   "Extra Bold Contrast",
+   "Extra Bold Italic",
+   "Extra Bold Italic Contrast",
+   "Extra Condensed Black",
+   "Extra Condensed Black Contrast",
+   "Extra Condensed Black Italic",
+   "Extra Condensed Black Italic Contrast",
+   "Extra Condensed Bold",
+   "Extra Condensed Bold Contrast",
+   "Extra Condensed Bold Italic",
+   "Extra Condensed Bold Italic Contrast",
+   "Extra Condensed Extra Black",
+   "Extra Condensed Extra Black Contrast",
+   "Extra Condensed Extra Black Italic",
+   "Extra Condensed Extra Black Italic Contrast",
+   "Extra Condensed Extra Bold",
+   "Extra Condensed Extra Bold Contrast",
+   "Extra Condensed Extra Bold Italic",
+   "Extra Condensed Extra Bold Italic Contrast",
+   "Extra Condensed Extra Light",
+   "Extra Condensed Extra Light Contrast",
+   "Extra Condensed Extra Light Italic",
+   "Extra Condensed Extra Light Italic Contrast",
+   "Extra Condensed Hairline",
+   "Extra Condensed Hairline Contrast",
+   "Extra Condensed Hairline Italic",
+   "Extra Condensed Hairline Italic Contrast",
+   "Extra Condensed Light",
+   "Extra Condensed Light Contrast",
+   "Extra Condensed Light Italic",
+   "Extra Condensed Light Italic Contrast",
+   "Extra Condensed Medium",
+   "Extra Condensed Medium Contrast",
+   "Extra Condensed Medium Italic",
+   "Extra Condensed Medium Italic Contrast",
+   "Extra Condensed Regular",
+   "Extra Condensed Regular Contrast",
+   "Extra Condensed Regular Italic",
+   "Extra Condensed Regular Italic Contrast",
+   "Extra Condensed Semi Bold",
+   "Extra Condensed Semi Bold Contrast",
+   "Extra Condensed Semi Bold Italic",
+   "Extra Condensed Semi Bold Italic Contrast",
+   "Extra Condensed Thin",
+   "Extra Condensed Thin Contrast",
+   "Extra Condensed Thin Italic",
+   "Extra Condensed Thin Italic Contrast",
+   "Extra Light",
+   "Extra Light Contrast",
+   "Extra Light Italic",
+   "Extra Light Italic Contrast",
+   "Hairline",
+   "Hairline Contrast",
+   "Hairline Italic",
+   "Hairline Italic Contrast",
+   "Light",
+   "Light Contrast",
+   "Light Italic",
+   "Light Italic Contrast",
+   "Medium",
+   "Medium Contrast",
+   "Medium Italic",
+   "Medium Italic Contrast",
+   "Regular",
+   "Regular Contrast",
+   "Regular Italic",
+   "Regular Italic Contrast",
+   "Semi Bold",
+   "Semi Bold Contrast",
+   "Semi Bold Italic",
+   "Semi Bold Italic Contrast",
+   "Thin",
+   "Thin Contrast",
+   "Thin Italic",
+   "Thin Italic Contrast",
+   "Ultra Expanded Black",
+   "Ultra Expanded Black Contrast",
+   "Ultra Expanded Black Italic",
+   "Ultra Expanded Black Italic Contrast",
+   "Ultra Expanded Bold",
+   "Ultra Expanded Bold Contrast",
+   "Ultra Expanded Bold Italic",
+   "Ultra Expanded Bold Italic Contrast",
+   "Ultra Expanded Extra Black",
+   "Ultra Expanded Extra Black Contrast",
+   "Ultra Expanded Extra Black Italic",
+   "Ultra Expanded Extra Black Italic Contrast",
+   "Ultra Expanded Extra Bold",
+   "Ultra Expanded Extra Bold Contrast",
+   "Ultra Expanded Extra Bold Italic",
+   "Ultra Expanded Extra Bold Italic Contrast",
+   "Ultra Expanded Extra Light",
+   "Ultra Expanded Extra Light Contrast",
+   "Ultra Expanded Extra Light Italic",
+   "Ultra Expanded Extra Light Italic Contrast",
+   "Ultra Expanded Hairline",
+   "Ultra Expanded Hairline Contrast",
+   "Ultra Expanded Hairline Italic",
+   "Ultra Expanded Hairline Italic Contrast",
+   "Ultra Expanded Light",
+   "Ultra Expanded Light Contrast",
+   "Ultra Expanded Light Italic",
+   "Ultra Expanded Light Italic Contrast",
+   "Ultra Expanded Medium",
+   "Ultra Expanded Medium Contrast",
+   "Ultra Expanded Medium Italic",
+   "Ultra Expanded Medium Italic Contrast",
+   "Ultra Expanded Regular",
+   "Ultra Expanded Regular Contrast",
+   "Ultra Expanded Regular Italic",
+   "Ultra Expanded Regular Italic Contrast",
+   "Ultra Expanded Semi Bold",
+   "Ultra Expanded Semi Bold Contrast",
+   "Ultra Expanded Semi Bold Italic",
+   "Ultra Expanded Semi Bold Italic Contrast",
+   "Ultra Expanded Thin",
+   "Ultra Expanded Thin Contrast",
+   "Ultra Expanded Thin Italic",
+   "Ultra Expanded Thin Italic Contrast"
   ]
  },
  {
@@ -28077,6 +29816,20 @@
    400,
    500,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Superbold",
+   "Superbold Italic",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -28993,6 +30746,20 @@
    500,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Hairline",
+   "Hairline Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular"
   ]
  },
  {
@@ -29276,6 +31043,28 @@
    500,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Condensed",
+   "Bold Condensed Oblique",
+   "Bold Oblique",
+   "Book",
+   "Book Condensed",
+   "Book Condensed Oblique",
+   "Book Oblique",
+   "Demi",
+   "Demi Condensed",
+   "Demi Condensed Oblique",
+   "Demi Oblique",
+   "Extra Light",
+   "Extra Light Condensed",
+   "Extra Light Condensed Oblique",
+   "Extra Light Oblique",
+   "Medium",
+   "Medium Condensed",
+   "Medium Condensed Oblique",
+   "Medium Oblique"
   ]
  },
  {
@@ -29612,6 +31401,32 @@
    600,
    700,
    800
+  ],
+  "styles": [
+   "Bold",
+   "Bold Condensed",
+   "Bold Condensed Italic",
+   "Bold Italic",
+   "Condensed",
+   "Condensed Italic",
+   "Demi",
+   "Demi Condensed",
+   "Demi Condensed Italic",
+   "Demi Italic",
+   "Heavy",
+   "Heavy Condensed",
+   "Heavy Condensed Italic",
+   "Heavy Italic",
+   "Italic",
+   "Medium",
+   "Medium Condensed",
+   "Medium Condensed Italic",
+   "Medium Italic",
+   "Regular",
+   "Ultra Light",
+   "Ultra Light Condensed",
+   "Ultra Light Condensed Italic",
+   "Ultra Light Italic"
   ]
  },
  {
@@ -29883,6 +31698,27 @@
    500,
    700,
    800
+  ],
+  "styles": [
+   "Bold Condensed",
+   "Bold Condensed Oblique",
+   "Bold Oblique",
+   "Book",
+   "Book Oblique",
+   "Extra Bold",
+   "Extra Bold Condensed",
+   "Extra Bold Condensed Oblique",
+   "Extra Bold Oblique",
+   "Heavy",
+   "Heavy Oblique",
+   "Light",
+   "Light Condensed",
+   "Light Condensed Oblique",
+   "Light Oblique",
+   "Medium",
+   "Medium Condensed",
+   "Medium Condensed Oblique",
+   "Medium Oblique"
   ]
  },
  {
@@ -30068,6 +31904,20 @@
    500,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Regular Italic",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -30259,6 +32109,14 @@
    300,
    400,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Regular"
   ]
  },
  {
@@ -30693,6 +32551,24 @@
    500,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Flat",
+   "Bold Flat Italic",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -33911,6 +35787,272 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Contrast",
+   "Black Italic",
+   "Black Italic Contrast",
+   "Bold",
+   "Bold Contrast",
+   "Bold Italic",
+   "Bold Italic Contrast",
+   "Condensed Black",
+   "Condensed Black Contrast",
+   "Condensed Black Italic",
+   "Condensed Black Italic Contrast",
+   "Condensed Bold",
+   "Condensed Bold Contrast",
+   "Condensed Bold Italic",
+   "Condensed Bold Italic Contrast",
+   "Condensed Extra Black",
+   "Condensed Extra Black Contrast",
+   "Condensed Extra Black Italic",
+   "Condensed Extra Black Italic Contrast",
+   "Condensed Extra Bold",
+   "Condensed Extra Bold Contrast",
+   "Condensed Extra Bold Italic",
+   "Condensed Extra Bold Italic Contrast",
+   "Condensed Extra Light",
+   "Condensed Extra Light Contrast",
+   "Condensed Extra Light Italic",
+   "Condensed Extra Light Italic Contrast",
+   "Condensed Hairline",
+   "Condensed Hairline Contrast",
+   "Condensed Hairline Italic",
+   "Condensed Hairline Italic Contrast",
+   "Condensed Light",
+   "Condensed Light Contrast",
+   "Condensed Light Italic",
+   "Condensed Light Italic Contrast",
+   "Condensed Medium",
+   "Condensed Medium Contrast",
+   "Condensed Medium Italic",
+   "Condensed Medium Italic Contrast",
+   "Condensed Regular",
+   "Condensed Regular Contrast",
+   "Condensed Regular Italic",
+   "Condensed Regular Italic Contrast",
+   "Condensed Semi Bold",
+   "Condensed Semi Bold Contrast",
+   "Condensed Semi Bold Italic",
+   "Condensed Semi Bold Italic Contrast",
+   "Condensed Thin",
+   "Condensed Thin Contrast",
+   "Condensed Thin Italic",
+   "Condensed Thin Italic Contrast",
+   "Expanded Black",
+   "Expanded Black Contrast",
+   "Expanded Black Italic",
+   "Expanded Black Italic Contrast",
+   "Expanded Bold",
+   "Expanded Bold Contrast",
+   "Expanded Bold Italic",
+   "Expanded Bold Italic Contrast",
+   "Expanded Extra Black",
+   "Expanded Extra Black Contrast",
+   "Expanded Extra Black Italic",
+   "Expanded Extra Black Italic Contrast",
+   "Expanded Extra Bold",
+   "Expanded Extra Bold Contrast",
+   "Expanded Extra Bold Italic",
+   "Expanded Extra Bold Italic Contrast",
+   "Expanded Extra Light",
+   "Expanded Extra Light Contrast",
+   "Expanded Extra Light Italic",
+   "Expanded Extra Light Italic Contrast",
+   "Expanded Hairline",
+   "Expanded Hairline Contrast",
+   "Expanded Hairline Italic",
+   "Expanded Hairline Italic Contrast",
+   "Expanded Light",
+   "Expanded Light Contrast",
+   "Expanded Light Italic",
+   "Expanded Light Italic Contrast",
+   "Expanded Medium",
+   "Expanded Medium Contrast",
+   "Expanded Medium Italic",
+   "Expanded Medium Italic Contrast",
+   "Expanded Regular",
+   "Expanded Regular Contrast",
+   "Expanded Regular Italic",
+   "Expanded Regular Italic Contrast",
+   "Expanded Semi Bold",
+   "Expanded Semi Bold Contrast",
+   "Expanded Semi Bold Italic",
+   "Expanded Semi Bold Italic Contrast",
+   "Expanded Thin",
+   "Expanded Thin Contrast",
+   "Expanded Thin Italic",
+   "Expanded Thin Italic Contrast",
+   "Extra Black",
+   "Extra Black Contrast",
+   "Extra Black Italic",
+   "Extra Black Italic Contrast",
+   "Extra Bold",
+   "Extra Bold Contrast",
+   "Extra Bold Italic",
+   "Extra Bold Italic Contrast",
+   "Extra Condensed Black",
+   "Extra Condensed Black Contrast",
+   "Extra Condensed Black Italic",
+   "Extra Condensed Black Italic Contrast",
+   "Extra Condensed Bold",
+   "Extra Condensed Bold Contrast",
+   "Extra Condensed Bold Italic",
+   "Extra Condensed Bold Italic Contrast",
+   "Extra Condensed Extra Black",
+   "Extra Condensed Extra Black Contrast",
+   "Extra Condensed Extra Black Italic",
+   "Extra Condensed Extra Black Italic Contrast",
+   "Extra Condensed Extra Bold",
+   "Extra Condensed Extra Bold Contrast",
+   "Extra Condensed Extra Bold Italic",
+   "Extra Condensed Extra Bold Italic Contrast",
+   "Extra Condensed Extra Light",
+   "Extra Condensed Extra Light Contrast",
+   "Extra Condensed Extra Light Italic",
+   "Extra Condensed Extra Light Italic Contrast",
+   "Extra Condensed Hairline",
+   "Extra Condensed Hairline Contrast",
+   "Extra Condensed Hairline Italic",
+   "Extra Condensed Hairline Italic Contrast",
+   "Extra Condensed Light",
+   "Extra Condensed Light Contrast",
+   "Extra Condensed Light Italic",
+   "Extra Condensed Light Italic Contrast",
+   "Extra Condensed Medium",
+   "Extra Condensed Medium Contrast",
+   "Extra Condensed Medium Italic",
+   "Extra Condensed Medium Italic Contrast",
+   "Extra Condensed Regular",
+   "Extra Condensed Regular Contrast",
+   "Extra Condensed Regular Italic",
+   "Extra Condensed Regular Italic Contrast",
+   "Extra Condensed Semi Bold",
+   "Extra Condensed Semi Bold Contrast",
+   "Extra Condensed Semi Bold Italic",
+   "Extra Condensed Semi Bold Italic Contrast",
+   "Extra Condensed Thin",
+   "Extra Condensed Thin Contrast",
+   "Extra Condensed Thin Italic",
+   "Extra Condensed Thin Italic Contrast",
+   "Extra Light",
+   "Extra Light Contrast",
+   "Extra Light Italic",
+   "Extra Light Italic Contrast",
+   "Hairline",
+   "Hairline Contrast",
+   "Hairline Italic",
+   "Hairline Italic Contrast",
+   "Light",
+   "Light Contrast",
+   "Light Italic",
+   "Light Italic Contrast",
+   "Medium",
+   "Medium Contrast",
+   "Medium Italic",
+   "Medium Italic Contrast",
+   "Regular",
+   "Regular Contrast",
+   "Regular Italic",
+   "Regular Italic Contrast",
+   "Semi Bold",
+   "Semi Bold Contrast",
+   "Semi Bold Italic",
+   "Semi Bold Italic Contrast",
+   "Thin",
+   "Thin Contrast",
+   "Thin Italic",
+   "Thin Italic Contrast",
+   "Ultra Condensed Black",
+   "Ultra Condensed Black Contrast",
+   "Ultra Condensed Black Italic",
+   "Ultra Condensed Black Italic Contrast",
+   "Ultra Condensed Bold",
+   "Ultra Condensed Bold Contrast",
+   "Ultra Condensed Bold Italic",
+   "Ultra Condensed Bold Italic Contrast",
+   "Ultra Condensed Extra Black",
+   "Ultra Condensed Extra Black Contrast",
+   "Ultra Condensed Extra Black Italic",
+   "Ultra Condensed Extra Black Italic Contrast",
+   "Ultra Condensed Extra Bold",
+   "Ultra Condensed Extra Bold Contrast",
+   "Ultra Condensed Extra Bold Italic",
+   "Ultra Condensed Extra Bold Italic Contrast",
+   "Ultra Condensed Extra Light",
+   "Ultra Condensed Extra Light Contrast",
+   "Ultra Condensed Extra Light Italic",
+   "Ultra Condensed Extra Light Italic Contrast",
+   "Ultra Condensed Hairline",
+   "Ultra Condensed Hairline Contrast",
+   "Ultra Condensed Hairline Italic",
+   "Ultra Condensed Hairline Italic Contrast",
+   "Ultra Condensed Light",
+   "Ultra Condensed Light Contrast",
+   "Ultra Condensed Light Italic",
+   "Ultra Condensed Light Italic Contrast",
+   "Ultra Condensed Medium",
+   "Ultra Condensed Medium Contrast",
+   "Ultra Condensed Medium Italic",
+   "Ultra Condensed Medium Italic Contrast",
+   "Ultra Condensed Regular",
+   "Ultra Condensed Regular Contrast",
+   "Ultra Condensed Regular Italic",
+   "Ultra Condensed Regular Italic Contrast",
+   "Ultra Condensed Semi Bold",
+   "Ultra Condensed Semi Bold Contrast",
+   "Ultra Condensed Semi Bold Italic",
+   "Ultra Condensed Semi Bold Italic Contrast",
+   "Ultra Condensed Thin",
+   "Ultra Condensed Thin Contrast",
+   "Ultra Condensed Thin Italic",
+   "Ultra Condensed Thin Italic Contrast",
+   "Ultra Expanded Black",
+   "Ultra Expanded Black Contrast",
+   "Ultra Expanded Black Italic",
+   "Ultra Expanded Black Italic Contrast",
+   "Ultra Expanded Bold",
+   "Ultra Expanded Bold Contrast",
+   "Ultra Expanded Bold Italic",
+   "Ultra Expanded Bold Italic Contrast",
+   "Ultra Expanded Extra Black",
+   "Ultra Expanded Extra Black Contrast",
+   "Ultra Expanded Extra Black Italic",
+   "Ultra Expanded Extra Black Italic Contrast",
+   "Ultra Expanded Extra Bold",
+   "Ultra Expanded Extra Bold Contrast",
+   "Ultra Expanded Extra Bold Italic",
+   "Ultra Expanded Extra Bold Italic Contrast",
+   "Ultra Expanded Extra Light",
+   "Ultra Expanded Extra Light Contrast",
+   "Ultra Expanded Extra Light Italic",
+   "Ultra Expanded Extra Light Italic Contrast",
+   "Ultra Expanded Hairline",
+   "Ultra Expanded Hairline Contrast",
+   "Ultra Expanded Hairline Italic",
+   "Ultra Expanded Hairline Italic Contrast",
+   "Ultra Expanded Light",
+   "Ultra Expanded Light Contrast",
+   "Ultra Expanded Light Italic",
+   "Ultra Expanded Light Italic Contrast",
+   "Ultra Expanded Medium",
+   "Ultra Expanded Medium Contrast",
+   "Ultra Expanded Medium Italic",
+   "Ultra Expanded Medium Italic Contrast",
+   "Ultra Expanded Regular",
+   "Ultra Expanded Regular Contrast",
+   "Ultra Expanded Regular Italic",
+   "Ultra Expanded Regular Italic Contrast",
+   "Ultra Expanded Semi Bold",
+   "Ultra Expanded Semi Bold Contrast",
+   "Ultra Expanded Semi Bold Italic",
+   "Ultra Expanded Semi Bold Italic Contrast",
+   "Ultra Expanded Thin",
+   "Ultra Expanded Thin Contrast",
+   "Ultra Expanded Thin Italic",
+   "Ultra Expanded Thin Italic Contrast"
   ]
  },
  {
@@ -34131,6 +36273,22 @@
    500,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -34324,6 +36482,20 @@
    500,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Regular Italic",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -35957,6 +38129,140 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Condensed Black",
+   "Condensed Black Italic",
+   "Condensed Bold",
+   "Condensed Bold Italic",
+   "Condensed Extra Black",
+   "Condensed Extra Black Italic",
+   "Condensed Extra Bold",
+   "Condensed Extra Bold Italic",
+   "Condensed Extra Light",
+   "Condensed Extra Light Italic",
+   "Condensed Hairline",
+   "Condensed Hairline Italic",
+   "Condensed Light",
+   "Condensed Light Italic",
+   "Condensed Medium",
+   "Condensed Medium Italic",
+   "Condensed Regular",
+   "Condensed Regular Italic",
+   "Condensed Semi Bold",
+   "Condensed Semi Bold Italic",
+   "Condensed Thin",
+   "Condensed Thin Italic",
+   "Expanded Black",
+   "Expanded Black Italic",
+   "Expanded Bold",
+   "Expanded Bold Italic",
+   "Expanded Extra Black",
+   "Expanded Extra Black Italic",
+   "Expanded Extra Bold",
+   "Expanded Extra Bold Italic",
+   "Expanded Extra Light",
+   "Expanded Extra Light Italic",
+   "Expanded Hairline",
+   "Expanded Hairline Italic",
+   "Expanded Light",
+   "Expanded Light Italic",
+   "Expanded Medium",
+   "Expanded Medium Italic",
+   "Expanded Regular",
+   "Expanded Regular Italic",
+   "Expanded Semi Bold",
+   "Expanded Semi Bold Italic",
+   "Expanded Thin",
+   "Expanded Thin Italic",
+   "Extra Black",
+   "Extra Black Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Extra Condensed Black",
+   "Extra Condensed Black Italic",
+   "Extra Condensed Bold",
+   "Extra Condensed Bold Italic",
+   "Extra Condensed Extra Black",
+   "Extra Condensed Extra Black Italic",
+   "Extra Condensed Extra Bold",
+   "Extra Condensed Extra Bold Italic",
+   "Extra Condensed Extra Light",
+   "Extra Condensed Extra Light Italic",
+   "Extra Condensed Hairline",
+   "Extra Condensed Hairline Italic",
+   "Extra Condensed Light",
+   "Extra Condensed Light Italic",
+   "Extra Condensed Medium",
+   "Extra Condensed Medium Italic",
+   "Extra Condensed Regular",
+   "Extra Condensed Regular Italic",
+   "Extra Condensed Semi Bold",
+   "Extra Condensed Semi Bold Italic",
+   "Extra Condensed Thin",
+   "Extra Condensed Thin Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Hairline",
+   "Hairline Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Regular Italic",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Thin",
+   "Thin Italic",
+   "Ultra Condensed Black",
+   "Ultra Condensed Black Italic",
+   "Ultra Condensed Bold",
+   "Ultra Condensed Bold Italic",
+   "Ultra Condensed Extra Black",
+   "Ultra Condensed Extra Black Italic",
+   "Ultra Condensed Extra Bold",
+   "Ultra Condensed Extra Bold Italic",
+   "Ultra Condensed Extra Light",
+   "Ultra Condensed Extra Light Italic",
+   "Ultra Condensed Hairline",
+   "Ultra Condensed Hairline Italic",
+   "Ultra Condensed Light",
+   "Ultra Condensed Light Italic",
+   "Ultra Condensed Medium",
+   "Ultra Condensed Medium Italic",
+   "Ultra Condensed Regular",
+   "Ultra Condensed Regular Italic",
+   "Ultra Condensed Semi Bold",
+   "Ultra Condensed Semi Bold Italic",
+   "Ultra Condensed Thin",
+   "Ultra Condensed Thin Italic",
+   "Ultra Expanded Black",
+   "Ultra Expanded Black Italic",
+   "Ultra Expanded Bold",
+   "Ultra Expanded Bold Italic",
+   "Ultra Expanded Extra Black",
+   "Ultra Expanded Extra Black Italic",
+   "Ultra Expanded Extra Bold",
+   "Ultra Expanded Extra Bold Italic",
+   "Ultra Expanded Extra Light",
+   "Ultra Expanded Extra Light Italic",
+   "Ultra Expanded Hairline",
+   "Ultra Expanded Hairline Italic",
+   "Ultra Expanded Light",
+   "Ultra Expanded Light Italic",
+   "Ultra Expanded Medium",
+   "Ultra Expanded Medium Italic",
+   "Ultra Expanded Regular",
+   "Ultra Expanded Regular Italic",
+   "Ultra Expanded Semi Bold",
+   "Ultra Expanded Semi Bold Italic",
+   "Ultra Expanded Thin",
+   "Ultra Expanded Thin Italic"
   ]
  },
  {
@@ -36616,6 +38922,59 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "107 Extra Black Condensed",
+   "107 Extra Black Condensed Oblique",
+   "23 Ultra Light Extended",
+   "23 Ultra Light Extended Oblique",
+   "25 Ultra Light",
+   "26 Ultra Light Italic",
+   "27 Ultra Light Condensed",
+   "27 Ultra Light Condensed Oblique",
+   "33 Thin Extended",
+   "33 Thin Extended Oblique",
+   "35 Thin",
+   "36 Thin Italic",
+   "37 Thin Condensed",
+   "37 Thin Condensed Oblique",
+   "43 Light Extended",
+   "43 Light Extended Oblique",
+   "45 Light",
+   "46 Light Italic",
+   "47 Light Condensed",
+   "47 Light Condensed Oblique",
+   "53 Extended",
+   "53 Extended Oblique",
+   "55 Roman",
+   "56 Italic",
+   "57 Condensed",
+   "57 Condensed Oblique",
+   "63 Medium Extended",
+   "63 Medium Extended Oblique",
+   "65 Medium",
+   "66 Medium Italic",
+   "67 Medium Condensed",
+   "67 Medium Condensed Oblique",
+   "73 Bold Extended",
+   "73 Bold Extended Oblique",
+   "75 Bold",
+   "75 Bold Outline",
+   "76 Bold Italic",
+   "77 Bold Condensed",
+   "77 Bold Condensed Oblique",
+   "83 Heavy Extended",
+   "83 Heavy Extended Oblique",
+   "85 Heavy",
+   "86 Heavy Italic",
+   "87 Heavy Condensed",
+   "87 Heavy Condensed Oblique",
+   "93 Black Extended",
+   "93 Black Extended Oblique",
+   "95 Black",
+   "96 Black Italic",
+   "97 Black Condensed",
+   "97 Black Condensed Oblique"
   ]
  },
  {
@@ -36957,6 +39316,32 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Hairline",
+   "Hairline Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Skeleton",
+   "Skeleton Italic",
+   "Super",
+   "Super Italic",
+   "Thin",
+   "Thin Italic",
+   "Ultra Light",
+   "Ultra Light Italic",
+   "Ultrathin",
+   "Ultrathin Italic"
   ]
  },
  {
@@ -37226,6 +39611,26 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -37610,6 +40015,22 @@
    500,
    700,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Extra Black",
+   "Extra Black Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -37964,6 +40385,34 @@
    400,
    700,
    900
+  ],
+  "styles": [
+   "45 Light",
+   "45 Light Oblique",
+   "47 Light Condensed",
+   "47 Light Condensed Oblique",
+   "49 Light Ultra Condensed",
+   "53 Extended",
+   "53 Extended Oblique",
+   "55 Oblique",
+   "55 Roman",
+   "57 Condensed",
+   "57 Condensed Oblique",
+   "59 Ultra Condensed",
+   "63 Bold Extended",
+   "63 Bold Extended Oblique",
+   "65 Bold",
+   "65 Bold Oblique",
+   "67 Bold Condensed",
+   "67 Bold Condensed Oblique",
+   "73 Black Extended",
+   "73 Black Extended Oblique",
+   "75 Black",
+   "75 Black Oblique",
+   "85 Extra Black",
+   "85 Extra Black Oblique",
+   "93 Extra Black Extended",
+   "93 Extra Black Extended Oblique"
   ]
  },
  {
@@ -38036,6 +40485,11 @@
   "texte": "Africa",
   "graisses": [
    900
+  ],
+  "styles": [
+   "Cliff",
+   "Dryland",
+   "Rainfall"
   ]
  },
  {
@@ -38084,6 +40538,9 @@
   "texte": "Angela",
   "graisses": [
    900
+  ],
+  "styles": [
+   "Black Ultra Condensed"
   ]
  },
  {
@@ -38176,6 +40633,12 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Bold",
+   "Extra Black",
+   "Medium",
+   "Regular"
   ]
  },
  {
@@ -38353,6 +40816,19 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Bold",
+   "Extra Black",
+   "Extra Bold",
+   "Extra Light",
+   "Hairline",
+   "Light",
+   "Medium",
+   "Regular",
+   "Semi Bold",
+   "Thin"
   ]
  },
  {
@@ -38424,6 +40900,12 @@
   "graisses": [
    400,
    900
+  ],
+  "styles": [
+   "Black",
+   "Headline",
+   "Kingsize",
+   "Text"
   ]
  },
  {
@@ -38480,6 +40962,9 @@
   "texte": "Dominicale",
   "graisses": [
    600
+  ],
+  "styles": [
+   "Alpha"
   ]
  },
  {
@@ -39820,6 +42305,20 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -41450,6 +43949,140 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Condensed Black",
+   "Condensed Black Italic",
+   "Condensed Bold",
+   "Condensed Bold Italic",
+   "Condensed Extra Black",
+   "Condensed Extra Black Italic",
+   "Condensed Extra Bold",
+   "Condensed Extra Bold Italic",
+   "Condensed Extra Light",
+   "Condensed Extra Light Italic",
+   "Condensed Hairline",
+   "Condensed Hairline Italic",
+   "Condensed Light",
+   "Condensed Light Italic",
+   "Condensed Medium",
+   "Condensed Medium Italic",
+   "Condensed Regular",
+   "Condensed Regular Italic",
+   "Condensed Semi Bold",
+   "Condensed Semi Bold Italic",
+   "Condensed Thin",
+   "Condensed Thin Italic",
+   "Expanded Black",
+   "Expanded Black Italic",
+   "Expanded Bold",
+   "Expanded Bold Italic",
+   "Expanded Extra Black",
+   "Expanded Extra Black Italic",
+   "Expanded Extra Bold",
+   "Expanded Extra Bold Italic",
+   "Expanded Extra Light",
+   "Expanded Extra Light Italic",
+   "Expanded Hairline",
+   "Expanded Hairline Italic",
+   "Expanded Light",
+   "Expanded Light Italic",
+   "Expanded Medium",
+   "Expanded Medium Italic",
+   "Expanded Regular",
+   "Expanded Regular Italic",
+   "Expanded Semi Bold",
+   "Expanded Semi Bold Italic",
+   "Expanded Thin",
+   "Expanded Thin Italic",
+   "Extra Black",
+   "Extra Black Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Hairline",
+   "Hairline Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Regular Italic",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Semi Expanded Black",
+   "Semi Expanded Black Italic",
+   "Semi Expanded Bold",
+   "Semi Expanded Bold Italic",
+   "Semi Expanded Extra Black",
+   "Semi Expanded Extra Black Italic",
+   "Semi Expanded Extra Bold",
+   "Semi Expanded Extra Bold Italic",
+   "Semi Expanded Extra Light",
+   "Semi Expanded Extra Light Italic",
+   "Semi Expanded Hairline",
+   "Semi Expanded Hairline Italic",
+   "Semi Expanded Light",
+   "Semi Expanded Light Italic",
+   "Semi Expanded Medium",
+   "Semi Expanded Medium Italic",
+   "Semi Expanded Regular",
+   "Semi Expanded Regular Italic",
+   "Semi Expanded Semi Bold",
+   "Semi Expanded Semi Bold Italic",
+   "Semi Expanded Thin",
+   "Semi Expanded Thin Italic",
+   "Thin",
+   "Thin Italic",
+   "Ultra Condensed Black",
+   "Ultra Condensed Black Italic",
+   "Ultra Condensed Bold",
+   "Ultra Condensed Bold Italic",
+   "Ultra Condensed Extra Black",
+   "Ultra Condensed Extra Black Italic",
+   "Ultra Condensed Extra Bold",
+   "Ultra Condensed Extra Bold Italic",
+   "Ultra Condensed Extra Light",
+   "Ultra Condensed Extra Light Italic",
+   "Ultra Condensed Hairline",
+   "Ultra Condensed Hairline Italic",
+   "Ultra Condensed Light",
+   "Ultra Condensed Light Italic",
+   "Ultra Condensed Medium",
+   "Ultra Condensed Medium Italic",
+   "Ultra Condensed Regular",
+   "Ultra Condensed Regular Italic",
+   "Ultra Condensed Semi Bold",
+   "Ultra Condensed Semi Bold Italic",
+   "Ultra Condensed Thin",
+   "Ultra Condensed Thin Italic",
+   "Ultra Expanded Black",
+   "Ultra Expanded Black Italic",
+   "Ultra Expanded Bold",
+   "Ultra Expanded Bold Italic",
+   "Ultra Expanded Extra Black",
+   "Ultra Expanded Extra Black Italic",
+   "Ultra Expanded Extra Bold",
+   "Ultra Expanded Extra Bold Italic",
+   "Ultra Expanded Extra Light",
+   "Ultra Expanded Extra Light Italic",
+   "Ultra Expanded Hairline",
+   "Ultra Expanded Hairline Italic",
+   "Ultra Expanded Light",
+   "Ultra Expanded Light Italic",
+   "Ultra Expanded Medium",
+   "Ultra Expanded Medium Italic",
+   "Ultra Expanded Regular",
+   "Ultra Expanded Regular Italic",
+   "Ultra Expanded Semi Bold",
+   "Ultra Expanded Semi Bold Italic",
+   "Ultra Expanded Thin",
+   "Ultra Expanded Thin Italic"
   ]
  },
  {
@@ -41501,6 +44134,32 @@
   "texte": "Ruder Plakat",
   "graisses": [
    400
+  ],
+  "styles": [
+   "High 100",
+   "High 100 Low",
+   "High 500",
+   "High 500 Low",
+   "High 900",
+   "High 900 Low",
+   "Low 100",
+   "Low 100 Low",
+   "Low 500",
+   "Low 500 Low",
+   "Low 900",
+   "Low 900 Low",
+   "Reg 100",
+   "Reg 100 Low",
+   "Reg 500",
+   "Reg 500 Low",
+   "Reg 900",
+   "Reg 900 Low",
+   "Tall 100",
+   "Tall 100 Low",
+   "Tall 500",
+   "Tall 500 Low",
+   "Tall 900",
+   "Tall 900 Low"
   ]
  },
  {
@@ -43131,6 +45790,140 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Condensed Black",
+   "Condensed Black Italic",
+   "Condensed Bold",
+   "Condensed Bold Italic",
+   "Condensed Extra Black",
+   "Condensed Extra Black Italic",
+   "Condensed Extra Bold",
+   "Condensed Extra Bold Italic",
+   "Condensed Extra Light",
+   "Condensed Extra Light Italic",
+   "Condensed Hairline",
+   "Condensed Hairline Italic",
+   "Condensed Light",
+   "Condensed Light Italic",
+   "Condensed Medium",
+   "Condensed Medium Italic",
+   "Condensed Regular",
+   "Condensed Regular Italic",
+   "Condensed Semi Bold",
+   "Condensed Semi Bold Italic",
+   "Condensed Thin",
+   "Condensed Thin Italic",
+   "Expanded Black",
+   "Expanded Black Italic",
+   "Expanded Bold",
+   "Expanded Bold Italic",
+   "Expanded Extra Black",
+   "Expanded Extra Black Italic",
+   "Expanded Extra Bold",
+   "Expanded Extra Bold Italic",
+   "Expanded Extra Light",
+   "Expanded Extra Light Italic",
+   "Expanded Hairline",
+   "Expanded Hairline Italic",
+   "Expanded Light",
+   "Expanded Light Italic",
+   "Expanded Medium",
+   "Expanded Medium Italic",
+   "Expanded Regular",
+   "Expanded Regular Italic",
+   "Expanded Semi Bold",
+   "Expanded Semi Bold Italic",
+   "Expanded Thin",
+   "Expanded Thin Italic",
+   "Extra Black",
+   "Extra Black Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Hairline",
+   "Hairline Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Regular Italic",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Semi Expanded Black",
+   "Semi Expanded Black Italic",
+   "Semi Expanded Bold",
+   "Semi Expanded Bold Italic",
+   "Semi Expanded Extra Black",
+   "Semi Expanded Extra Black Italic",
+   "Semi Expanded Extra Bold",
+   "Semi Expanded Extra Bold Italic",
+   "Semi Expanded Extra Light",
+   "Semi Expanded Extra Light Italic",
+   "Semi Expanded Hairline",
+   "Semi Expanded Hairline Italic",
+   "Semi Expanded Light",
+   "Semi Expanded Light Italic",
+   "Semi Expanded Medium",
+   "Semi Expanded Medium Italic",
+   "Semi Expanded Regular",
+   "Semi Expanded Regular Italic",
+   "Semi Expanded Semi Bold",
+   "Semi Expanded Semi Bold Italic",
+   "Semi Expanded Thin",
+   "Semi Expanded Thin Italic",
+   "Thin",
+   "Thin Italic",
+   "Ultra Condensed Black",
+   "Ultra Condensed Black Italic",
+   "Ultra Condensed Bold",
+   "Ultra Condensed Bold Italic",
+   "Ultra Condensed Extra Black",
+   "Ultra Condensed Extra Black Italic",
+   "Ultra Condensed Extra Bold",
+   "Ultra Condensed Extra Bold Italic",
+   "Ultra Condensed Extra Light",
+   "Ultra Condensed Extra Light Italic",
+   "Ultra Condensed Hairline",
+   "Ultra Condensed Hairline Italic",
+   "Ultra Condensed Light",
+   "Ultra Condensed Light Italic",
+   "Ultra Condensed Medium",
+   "Ultra Condensed Medium Italic",
+   "Ultra Condensed Regular",
+   "Ultra Condensed Regular Italic",
+   "Ultra Condensed Semi Bold",
+   "Ultra Condensed Semi Bold Italic",
+   "Ultra Condensed Thin",
+   "Ultra Condensed Thin Italic",
+   "Ultra Expanded Black",
+   "Ultra Expanded Black Italic",
+   "Ultra Expanded Bold",
+   "Ultra Expanded Bold Italic",
+   "Ultra Expanded Extra Black",
+   "Ultra Expanded Extra Black Italic",
+   "Ultra Expanded Extra Bold",
+   "Ultra Expanded Extra Bold Italic",
+   "Ultra Expanded Extra Light",
+   "Ultra Expanded Extra Light Italic",
+   "Ultra Expanded Hairline",
+   "Ultra Expanded Hairline Italic",
+   "Ultra Expanded Light",
+   "Ultra Expanded Light Italic",
+   "Ultra Expanded Medium",
+   "Ultra Expanded Medium Italic",
+   "Ultra Expanded Regular",
+   "Ultra Expanded Regular Italic",
+   "Ultra Expanded Semi Bold",
+   "Ultra Expanded Semi Bold Italic",
+   "Ultra Expanded Thin",
+   "Ultra Expanded Thin Italic"
   ]
  },
  {
@@ -43887,6 +46680,35 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Condensed",
+   "Bold",
+   "Bold Italic",
+   "Book",
+   "Book Italic",
+   "Condensed Bold",
+   "Condensed Medium",
+   "Condensed Regular",
+   "Condensed Semi Bold",
+   "Demi",
+   "Demi Italic",
+   "Hairline",
+   "Hairline Compressed",
+   "Hairline Condensed",
+   "Heavy",
+   "Heavy Condensed",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Semi Bold",
+   "Thin",
+   "Thin Compressed",
+   "Thin Condensed"
   ]
  },
  {
@@ -44701,6 +47523,24 @@
    500,
    600,
    700
+  ],
+  "styles": [
+   "Bold",
+   "Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Text",
+   "Text Italic",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -45195,6 +48035,26 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Hairline",
+   "Hairline Italic",
+   "Heavy",
+   "Heavy Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Regular Italic",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -45552,6 +48412,18 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular"
   ]
  },
  {
@@ -45978,6 +48850,30 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "20 Pt Italic",
+   "20 Pt Regular",
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Extra Black",
+   "Extra Black Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Italic",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Thin",
+   "Thin Italic"
   ]
  },
  {
@@ -47063,6 +49959,73 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Caption",
+   "Caption Black",
+   "Caption Black Italic",
+   "Caption Bold",
+   "Caption Bold Italic",
+   "Caption Extra Light",
+   "Caption Extra Light Italic",
+   "Caption Italic",
+   "Caption Light",
+   "Caption Light Italic",
+   "Caption Semi Bold",
+   "Caption Semi Bold Italic",
+   "Display",
+   "Display Black",
+   "Display Black Italic",
+   "Display Bold",
+   "Display Bold Italic",
+   "Display Extra Light",
+   "Display Extra Light Italic",
+   "Display Italic",
+   "Display Light",
+   "Display Light Italic",
+   "Display Semi Bold",
+   "Display Semi Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Italic",
+   "Italic Master 0",
+   "Light",
+   "Light Italic",
+   "Medium",
+   "Medium Italic",
+   "Regular",
+   "Roman",
+   "Roman Master 0",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Sm Text",
+   "Sm Text Black",
+   "Sm Text Black Italic",
+   "Sm Text Bold",
+   "Sm Text Bold Italic",
+   "Sm Text Extra Light",
+   "Sm Text Extra Light Italic",
+   "Sm Text Italic",
+   "Sm Text Light",
+   "Sm Text Light Italic",
+   "Sm Text Semi Bold",
+   "Sm Text Semi Bold Italic",
+   "Subhead",
+   "Subhead Black",
+   "Subhead Black Italic",
+   "Subhead Bold",
+   "Subhead Bold Italic",
+   "Subhead Extra Light",
+   "Subhead Extra Light Italic",
+   "Subhead Italic",
+   "Subhead Light",
+   "Subhead Light Italic",
+   "Subhead Semi Bold",
+   "Subhead Semi Bold Italic"
   ]
  },
  {
@@ -48061,6 +51024,54 @@
    700,
    800,
    900
+  ],
+  "styles": [
+   "Black",
+   "Black Italic",
+   "Bold",
+   "Bold Italic",
+   "Extra Bold",
+   "Extra Bold Italic",
+   "Extra Light",
+   "Extra Light Italic",
+   "Light",
+   "Light Italic",
+   "Plain",
+   "Plain Italic",
+   "Semi Bold",
+   "Semi Bold Italic",
+   "Semi Light",
+   "Semi Light Italic",
+   "W 2Extra Light",
+   "W 2Extra Light Italic",
+   "W 3 Light",
+   "W 3 Light Italic",
+   "W 3Light",
+   "W 3Light Italic",
+   "W 4 Semi Light",
+   "W 4 Semi Light Italic",
+   "W 4Semi Light",
+   "W 4Semi Light Italic",
+   "W 5 Plain",
+   "W 5 Plain Italic",
+   "W 5Regular",
+   "W 5Regular Italic",
+   "W 6 Semi Bold",
+   "W 6 Semi Bold Italic",
+   "W 6Semi Bold",
+   "W 6Semi Bold Italic",
+   "W 7 Bold",
+   "W 7 Bold Italic",
+   "W 7Bold",
+   "W 7Bold Italic",
+   "W 8 Extra Bold",
+   "W 8 Extra Bold Italic",
+   "W 8Extra Bold",
+   "W 8Extra Bold Italic",
+   "W 9 Black",
+   "W 9 Black Italic",
+   "W 9Black",
+   "W 9Black Italic"
   ]
  },
  {
@@ -48140,6 +51151,12 @@
   "texte": "     •⌕①",
   "graisses": [
    400
+  ],
+  "styles": [
+   "1",
+   "2",
+   "3",
+   "4"
   ]
  },
  {
@@ -48183,6 +51200,9 @@
   "texte": "()+<=>[]",
   "graisses": [
    400
+  ],
+  "styles": [
+   "Regular"
   ]
  },
  {
@@ -48226,6 +51246,9 @@
   "texte": "  •→↔↕①②",
   "graisses": [
    500
+  ],
+  "styles": [
+   "Medium"
   ]
  }
 ]

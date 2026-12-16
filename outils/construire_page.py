@@ -39,9 +39,9 @@ SECTIONS = [
     ("support", "Support", [("support", "Support")]),
 ]
 
-ORDRE = ["é_Cla_Hst", "é_Cla_Squ", "é_Cla_Gra", "é_Cla_Env", "é_For", "é_Lic", "é_Set", "é_Fdr", "é_OT", "é_Cou", "é_Sty"]
+ORDRE = ["é_Cla_Hst", "é_Cla_Squ", "é_Cla_Gra", "é_Cla_Env", "é_For", "é_Lic", "é_Set", "é_Fdr", "é_OT", "é_Cou", "é_Sty", "é_Nom"]
 TITRES = {"é_Cla_Hst": "Classification historique", "é_Cla_Squ": "Squelette", "é_Cla_Gra": "Graisse", "é_Cla_Env": "Enveloppe",
-          "é_For": "Format", "é_Lic": "Licence", "é_Set": "Jeu de caractères", "é_Fdr": "Fonderie", "é_OT": "OpenType", "é_Cou": "Coupe", "é_Sty": "Style"}
+          "é_For": "Format", "é_Lic": "Licence", "é_Set": "Jeu de caractères", "é_Fdr": "Fonderie", "é_OT": "OpenType", "é_Cou": "Coupe", "é_Sty": "Forme", "é_Nom": "Style"}
 
 TEMPLATE = open(os.path.join(ROOT, "outils", "modele.html")).read()
 pages = "".join(section(*s) for s in SECTIONS)
