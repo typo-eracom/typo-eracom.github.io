@@ -764,7 +764,7 @@ function reconnus() {
   const pris = new Array(n.length).fill(false);
   for (const [t, w] of cands) {
     if (w.length < 3) continue;
-    const re = new RegExp("(^|[^a-z0-9])(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "s?)(?=$|[^a-z0-9])", "g");
+    const re = new RegExp("(^|[^a-z0-9])(" + w.replace(/s$/, "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "s?)(?=$|[^a-z0-9])", "g");
     let m; while ((m = re.exec(n))) { const d = m.index + m[1].length, f = d + m[2].length;
       if (pris.slice(d, f).some(Boolean)) continue; pris.fill(true, d, f); res.push({t, d, f}); }
   }
@@ -822,7 +822,7 @@ champ.onkeydown = e => {
   if (e.key === "Escape") { props.hidden = true; return; }
   if (e.key !== "Enter") return;
   if (sel >= 0) { e.preventDefault(); choisir(sel); return; }
-  const r = reconnus(); if (!r.length) return;
+  const r = reconnus(); if (!r.length) { if (choix.length) { e.preventDefault(); choisir(0); } return; }
   e.preventDefault(); r.forEach(x => etat.add(x.t)); champ.value = texteLibre().replace(/\s+/g, " ").trim(); calque(); filtrer(); };
 function toutEffacer() { etat.clear(); document.getElementById("recherche").value = ""; calque(); filtrer(); props.hidden = true; }
 // le panneau des filtres suit toujours le bas de la barre, même quand elle change de hauteur
