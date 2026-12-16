@@ -1,1 +1,1 @@
-[typo.eracom@eduvaud.ch](mailto:typo.eracom@eduvaud.ch)
+<pre><code><a href="mailto:typo.eracom@eduvaud.ch">typo.eracom@eduvaud.ch</a></code></pre>
