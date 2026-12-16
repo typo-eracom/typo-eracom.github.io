@@ -188,14 +188,17 @@ const COUPES = {100: "Thin", 200: "ExtraLight", 300: "Light", 400: "Regular", 50
 const SYNONYMES = {"é_Cla_Hst_6_Expressives": "display",
   "é_Cou_100_Thin": "hairline fin", "é_Cou_200_ExtraLight": "ultralight extra light", "é_Cou_300_Light": "léger maigre",
   "é_Cou_400_Regular": "normal book roman romain", "é_Cou_500_Medium": "médium", "é_Cou_600_SemiBold": "demibold demi gras semi bold",
-  "é_Cou_700_Bold": "gras", "é_Cou_800_ExtraBold": "ultrabold extra gras extra bold", "é_Cou_900_Black": "heavy noir ultra"};
+  "é_Cou_700_Bold": "gras", "é_Cou_800_ExtraBold": "ultrabold extra gras extra bold", "é_Cou_900_Black": "heavy noir ultra",
+  "é_Sty_Italique": "italic oblique kursiv", "é_Sty_Condensé": "condensed compressed narrow étroit", "é_Sty_Étendu": "extended expanded wide large"};
+const STYLES = [["Italique", /italic|oblique|kursiv|ita\b|-it\b|it$/i], ["Condensé", /cond|compress|narrow|\bcon\b|smcon/i], ["Étendu", /extended|expanded|wide|\bext\b/i]];
+const camel = c => c.replace(/([a-z])([A-Z])/g, "$1 $2");
 const alias = t => [groupe(t) === "é_OT" ? (OT[valeur(t)] || []).join(" ") : "", SYNONYMES[t] || ""].join(" ");
 const PARENTS = {"2": "Scriptes", "3": "Sérifs", "4": "Slab-Sérifs", "5": "Sans-Sérifs"};
 const mots = t => { const m = norm(t).split(/[\s_\/.,:()]+/).filter(Boolean); return m.length > 1 ? [...m, m.join("")] : m; };
 const parent = t => groupe(t) === "é_Cla_Hst" ? PARENTS[(t.match(/^é_Cla_Hst_(\d)\./) || [])[1]] : null;
 function index(f) {
   if (f.mots) return f.mots;
-  const txt = [f.nom, f.chemin, ...f.tags.filter(groupe).map(valeur), ...f.tags.map(alias), ...f.tags.map(parent).filter(Boolean)];
+  const txt = [f.nom, f.chemin, ...f.coupes.map(camel), ...f.tags.filter(groupe).map(valeur), ...f.tags.map(alias), ...f.tags.map(parent).filter(Boolean)];
   return f.mots = [...new Set(txt.flatMap(mots))];
 }
 function trouve(f) {
@@ -228,7 +231,7 @@ function construire() {
     const el = document.createElement("div"); el.className = "famille"; el.id = f.slug;
     const ordre = t => GROUPES.findIndex(([g]) => g === groupe(t));
     const tg = f.tags.filter(groupe).sort((a, b) => ordre(a) - ordre(b) || a.localeCompare(b, "fr", {numeric: true}));
-    const lignes = GROUPES.map(([g, titre]) => { const ts = tg.filter(t => groupe(t) === g); if (!ts.length || g === "é_Cou") return "";
+    const lignes = GROUPES.map(([g, titre]) => { const ts = tg.filter(t => groupe(t) === g); if (!ts.length || g === "é_Cou" || g === "é_Sty") return "";
       return `<span class="g">${titre}&#8239;: ${ts.map(t => `<button data-tag="${t}" title="${t}">${valeur(t)}</button>`).join(", ")}</span>`; }).join("");
     el.innerHTML = `<div class="entete"><img loading="lazy" draggable="false" src="typotheque/svg/${f.svgnom}" alt="${f.nom}"><span class="meta">${f.coupes.length} style${f.coupes.length > 1 ? "s" : ""}</span></div>
       <div class="aa">${f.aa.map(a => `<svg viewBox="${a.vb.join(" ")}" role="img" aria-label="${a.style}" data-svg="${a.svg}" data-fichier="${a.fichier}"><title>${a.style}</title><use/></svg>`).join("")}</div>
@@ -249,7 +252,7 @@ function construire() {
   const COLONNES = [
     ["Classification historique", [["é_Cla_Hst", ""]]],
     ["Classification anatomique", [["é_Cla_Squ", "Squelette"], ["é_Cla_Gra", "Graisse"], ["é_Cla_Env", "Enveloppe"]]],
-    ["Technique", [["é_For", "Format"], ["é_Cou", "Coupe"], ["é_Set", "Jeu de caractères"], ["é_OT", "OpenType"], ["é_Lic", "Licence"]]],
+    ["Technique", [["é_For", "Format"], ["é_Cou", "Coupe"], ["é_Sty", "Style"], ["é_Set", "Jeu de caractères"], ["é_OT", "OpenType"], ["é_Lic", "Licence"]]],
     ["Fonderie", [["é_Fdr", ""]]],
   ];
   for (const [titre, groupes] of COLONNES) {
@@ -378,7 +381,7 @@ function route() {
 }
 addEventListener("hashchange", route); route();
 
-fetch("typotheque/familles.json?v={{VERSION}}").then(r => r.json()).then(d => { familles = d.map((f, i) => (f.rang = i, f.tags = [...f.tags, ...(f.graisses || []).map(w => "é_Cou_" + w + "_" + COUPES[w])], f)); construire(); classer(); });
+fetch("typotheque/familles.json?v={{VERSION}}").then(r => r.json()).then(d => { familles = d.map((f, i) => (f.rang = i, f.tags = [...f.tags, ...(f.graisses || []).map(w => "é_Cou_" + w + "_" + COUPES[w]), ...STYLES.filter(([, re]) => f.coupes.some(c => re.test(c))).map(([n]) => "é_Sty_" + n)], f)); construire(); classer(); });
 document.addEventListener("dragstart", e => { if (e.target.closest && e.target.closest(".entete, .aa")) e.preventDefault(); });
 document.addEventListener("contextmenu", e => { if (e.target.closest && e.target.closest(".entete, .aa")) e.preventDefault(); });
 </script>
