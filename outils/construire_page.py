@@ -34,9 +34,9 @@ def section(sid, title, parts):
 
 SECTIONS = [
     ("installation", "Installation", [("prerequis", "Prérequis"), ("installation", "Installation"), ("previsualisation", "Prévisualisation"), ("activation", "Activation"), ("desinstallation", "Désinstallation")]),
-    ("usage", "Usage", [("terminologie", "Terminologie"), ("licenses", "Licenses"), ("formats", "Formats"), ("arborescence", "Arborescence"), ("webfonts", "Webfonts"), ("assemblage", "Assemblage"), ("tags", "Tags"), ("log", "Log")]),
+    ("usage", "Usage", [("terminologie", "Terminologie"), ("licenses", "Licenses"), ("formats", "Formats"), ("arborescence", "Arborescence"), ("webfonts", "Webfonts"), ("assemblage", "Assemblage"), ("tags", "Tags")]),
     ("charte", "Charte", [("charte", "Charte")]),
-    ("support", "Support", [("support", "Support")]),
+    ("support", "Support", [("support", "Support"), ("log", "Log")]),
 ]
 
 ORDRE = ["é_Cla_Hst", "é_Cla_Squ", "é_Cla_Gra", "é_Cla_Env", "é_For", "é_Lic", "é_Set", "é_Fdr", "é_OT", "é_Cou", "é_Sty", "é_Nom", "é_Des"]
