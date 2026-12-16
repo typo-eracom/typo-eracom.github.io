@@ -20,6 +20,7 @@ main{padding:0 24px 16px}
 #filtres{position:sticky;top:55px;z-index:5;background:#fff;margin:0 -24px;padding:12px 24px;border-bottom:1px solid #000;display:grid;grid-template-columns:minmax(max-content,1fr) minmax(200px,720px) minmax(max-content,1fr);gap:12px;align-items:center}
 #filtres .champ{position:relative;width:min(720px,100%);justify-self:center}
 #filtres input[type=search]{font:inherit;border:1px solid #000;border-radius:0;padding:4px 8px;width:100%;background:#fff;outline:none;-webkit-appearance:none;appearance:none}
+#filtres input[type=search]::placeholder{font-size:14px;color:#999}
 #filtres input[type=search]:focus{outline:none;box-shadow:none}
 #calque{position:absolute;inset:0;border:1px solid transparent;padding:4px 8px;font:inherit;white-space:pre;overflow:hidden;color:transparent;pointer-events:none}
 #propositions{position:absolute;left:0;right:0;top:100%;z-index:6;background:#fff;border:1px solid #000;border-top:0;margin:0;padding:0;list-style:none}
