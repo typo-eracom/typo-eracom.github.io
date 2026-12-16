@@ -8,7 +8,7 @@ Sur mac, les tags permettent de filtrer les fontes directement dans le Finder. I
 | **é_Cla_Env** | Classification anatomique : enveloppe | Avec / Semi / Sans (empattements) |
 | **é_For** | Format | Desktop / Web / Variable |
 | **é_Lic** | Licence | Propriétaire / Libre |
-| **é_Set** | Jeu de caractères | Basic / Standard / Extended |
+| **é_Set** | Character set | Basic / Standard / Extended |
 | **é_Fdr** | Fonderie | Nom de la fonderie, lu dans le fichier de fonte (ex. é_Fdr_DutchTypeLibrary). Pas de tag pour les fontes libres. |
 | **é_OT** | Fonctionnalités OpenType | c2sc / case / frac / liga / lnum / onum / ordn / pnum / smcp / subs / sups / tnum / zero |
 | **é_Typo** | Version de la typothèque | v4_0 |
@@ -24,7 +24,7 @@ Sur mac, les tags permettent de filtrer les fontes directement dans le Finder. I
 | **é_Cla_Gra** | Linéaire | Épaisseur du trait constante. |
 | **é_Cla_Env** | Avec / Semi / Sans | Avec, semi ou sans empattements (terminaisons). |
 
-### Jeu de caractères
+### Character set
 
 | Tag | Valeur | Description |
 | :-- | :-- | :-- |

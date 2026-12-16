@@ -232,7 +232,7 @@ body{overflow-x:clip}
 <h3>Glyphe</h3>
 <p>Un glyphe est <strong>un signe typographique</strong> (un symbole). Cela peut inclure non seulement les lettres et les chiffres, mais aussi les accents, les ligatures (comme « fi » ou « fl »), et d’autres symboles.</p>
 <h3>Script</h3>
-<p>Un scripts fait référence à <strong>un système d’écriture</strong> (une langue) que l’on peut utiliser avec une certaine police <strong>en fonction des glyphes</strong> présents au sein de celle-ci (on parle alors de son « jeu de caractères »). Par exemple, une police peut prendre en charge plusieurs scripts, comme le latin, le cyrillique, l’arabe ou le chinois.</p></article><article id="usage-licenses"><h2>Licenses</h2><p>Le type de license est toujours spécifié et précisé dans <strong>l’EULA (End User License Agreement)</strong>. C’est un contrat qui définit les conditions d’utilisation des police par l’utilisateur.rice final. Il précise ce que l’utilisateur est <strong>autorisé</strong> à faire (comme installer la police sur un nombre limité d’ordinateurs, l’utiliser pour des projets imprimés ou web) et ce qui est <strong>interdit</strong> (comme redistribuer, modifier, ou copier les polices).</p>
+<p>Un scripts fait référence à <strong>un système d’écriture</strong> (une langue) que l’on peut utiliser avec une certaine police <strong>en fonction des glyphes</strong> présents au sein de celle-ci (on parle alors de son « character set »). Par exemple, une police peut prendre en charge plusieurs scripts, comme le latin, le cyrillique, l’arabe ou le chinois.</p></article><article id="usage-licenses"><h2>Licenses</h2><p>Le type de license est toujours spécifié et précisé dans <strong>l’EULA (End User License Agreement)</strong>. C’est un contrat qui définit les conditions d’utilisation des police par l’utilisateur.rice final. Il précise ce que l’utilisateur est <strong>autorisé</strong> à faire (comme installer la police sur un nombre limité d’ordinateurs, l’utiliser pour des projets imprimés ou web) et ce qui est <strong>interdit</strong> (comme redistribuer, modifier, ou copier les polices).</p>
 <h3>Propriétaire</h3>
 <p>Une licence propriétaire est un contrat qui accorde à l’utilisateur.rice le <strong>droit d’utiliser une fonte, mais sans en posséder le code source ou les droits de modification et de redistribution</strong>. Les restrictions sont souvent strictes : l’utilisateur.rice ne peut pas copier, modifier, ni partager le produit sans autorisation explicite.</p>
 <h3>Libre</h3>
@@ -412,7 +412,7 @@ td.tabular {
 </tr>
 <tr>
 <td style="text-align: left;"><strong>é_Set</strong></td>
-<td style="text-align: left;">Jeu de caractères</td>
+<td style="text-align: left;">Character set</td>
 <td style="text-align: left;">Basic / Standard / Extended</td>
 </tr>
 <tr>
@@ -474,7 +474,7 @@ td.tabular {
 </tr>
 </tbody>
 </table>
-<h3>Jeu de caractères</h3>
+<h3>Character set</h3>
 <table>
 <thead>
 <tr>
@@ -599,7 +599,7 @@ td.tabular {
 <p><strong>Tags</strong></p>
 <ul>
 <li>Nouveau nommage : <em>é_Cla_Hst</em>, <em>é_Cla_Squ</em>, <em>é_Cla_Gra</em>, <em>é_Cla_Env</em>, avec des valeurs en mots complets.</li>
-<li>Nouveaux tags : <em>é_For</em> (format), <em>é_Fdr</em> (fonderie), <em>é_Set</em> (jeu de caractères), <em>é_OT</em> (fonctionnalités OpenType).</li>
+<li>Nouveaux tags : <em>é_For</em> (format), <em>é_Fdr</em> (fonderie), <em>é_Set</em> (character set), <em>é_OT</em> (fonctionnalités OpenType).</li>
 <li>Nouvelle valeur : <em>é_Cla_Env_Semi</em> (semi-empattements).</li>
 <li>Supprimés : <em>é_Typ</em> (revival), <em>é_Ext_Var</em> (remplacé par <em>é_For_Variable</em>).</li>
 <li>Corrigés : tag variable sur des fontes statiques, terminaisons incohérentes au sein d’une même famille.</li>
@@ -636,7 +636,7 @@ td.tabular {
 </main>
 <div id="toast" role="status"></div>
 <script>
-const GROUPES = [["é_Cla_Hst", "Classification historique"], ["é_Cla_Squ", "Squelette"], ["é_Cla_Gra", "Graisse"], ["é_Cla_Env", "Enveloppe"], ["é_For", "Format"], ["é_Lic", "Licence"], ["é_Set", "Jeu de caractères"], ["é_Fdr", "Fonderie"], ["é_OT", "OpenType"], ["é_Cou", "Coupe"], ["é_Sty", "Forme"], ["é_Nom", "Style"], ["é_Des", "Designer"]];
+const GROUPES = [["é_Cla_Hst", "Classification historique"], ["é_Cla_Squ", "Squelette"], ["é_Cla_Gra", "Graisse"], ["é_Cla_Env", "Enveloppe"], ["é_For", "Format"], ["é_Lic", "Licence"], ["é_Set", "Character set"], ["é_Fdr", "Fonderie"], ["é_OT", "OpenType"], ["é_Cou", "Style"], ["é_Sty", "Forme"], ["é_Nom", "Style"], ["é_Des", "Designer"]];
 const etat = new Set();
 let familles = [];
 const groupe = t => (GROUPES.find(([g]) => t.startsWith(g + "_")) || [null])[0];
@@ -688,11 +688,11 @@ const OT = {
   onum: ["Chiffres elzéviriens", "Oldstyle figures old style"], ordn: ["Ordinaux", "Ordinals"], pnum: ["Chiffres proportionnels", "Proportional figures"],
   smcp: ["Petites capitales", "Small capitals caps"], subs: ["Indices", "Subscript"], sups: ["Exposants", "Superscript"],
   tnum: ["Chiffres tabulaires", "Tabular figures"], zero: ["Zéro barré", "Slashed zero"]};
-const COUPES = {100: "Thin", 200: "ExtraLight", 300: "Light", 400: "Regular", 500: "Medium", 600: "SemiBold", 700: "Bold", 800: "ExtraBold", 900: "Black"};
+const COUPES = {100: "Thin", 200: "Extra Light", 300: "Light", 400: "Regular", 500: "Medium", 600: "Semi Bold", 700: "Bold", 800: "Extra Bold", 900: "Black"};
 const SYNONYMES = {"é_Cla_Hst_6_Expressives": "display",
-  "é_Cou_100_Thin": "hairline fin", "é_Cou_200_ExtraLight": "ultralight extra light", "é_Cou_300_Light": "léger maigre",
-  "é_Cou_400_Regular": "normal book roman romain", "é_Cou_500_Medium": "médium", "é_Cou_600_SemiBold": "demibold demi gras semi bold",
-  "é_Cou_700_Bold": "gras", "é_Cou_800_ExtraBold": "ultrabold extra gras extra bold", "é_Cou_900_Black": "heavy noir ultra",
+  "é_Cou_100_Thin": "hairline fin", "é_Cou_200_Extra Light": "ultralight extra light", "é_Cou_300_Light": "léger maigre",
+  "é_Cou_400_Regular": "normal book roman romain", "é_Cou_500_Medium": "médium", "é_Cou_600_Semi Bold": "demibold demi gras semi bold",
+  "é_Cou_700_Bold": "gras", "é_Cou_800_Extra Bold": "ultrabold extra gras extra bold", "é_Cou_900_Black": "heavy noir ultra",
   "é_Sty_Italique": "italic oblique kursiv", "é_Sty_Condensé": "condensed compressed narrow étroit", "é_Sty_Étendu": "extended expanded wide large"};
 const STYLES = [["Italique", /italic|oblique|kursiv|ita\b|-it\b|it$/i], ["Condensé", /cond|compress|narrow|\bcon\b|smcon/i], ["Étendu", /extended|expanded|wide|\bext\b/i]];
 const dd = s => s.replace(/(.)\1+/g, "$1"), debut = (w, q) => w.startsWith(q) || dd(w).startsWith(dd(q));
@@ -757,7 +757,7 @@ function construire() {
   const COLONNES = [
     ["Classification historique", [["é_Cla_Hst", ""]]],
     ["Classification anatomique", [["é_Cla_Squ", "Squelette"], ["é_Cla_Gra", "Graisse"], ["é_Cla_Env", "Enveloppe"]]],
-    ["Technique", [["é_For", "Format"], ["é_Cou", "Coupe"], ["é_Sty", "Forme"], ["é_Set", "Jeu de caractères"], ["é_OT", "OpenType"], ["é_Lic", "Licence"]]],
+    ["Technique", [["é_For", "Format"], ["é_Cou", "Style"], ["é_Sty", "Forme"], ["é_Set", "Character set"], ["é_OT", "OpenType"], ["é_Lic", "Licence"]]],
     ["Fonderie", [["é_Fdr", ""]]],
   ];
   for (const [titre, groupes] of COLONNES) {
@@ -824,6 +824,8 @@ function lesEntrees() {
     const ts = tags.filter(t => t.startsWith("é_Cla_Hst_" + n + "."));
     if (ts.length) entrees.push({label: "Classification historique\u202f: " + nom, mots: mots(nom), titre: [], tags: ts});
   }
+  const vus = new Set(entrees.filter(e => groupe(e.tags[0]) === "é_Cou").map(e => e.label.toLowerCase()));
+  entrees = entrees.filter(e => !(groupe(e.tags[0]) === "é_Nom" && vus.has(e.label.toLowerCase())));
   for (const e of entrees) e.n = familles.filter(f => e.tags.some(t => f.tags.includes(t))).length;
   return entrees;
 }
