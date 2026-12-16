@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typothèque eracom</title>
+<style>
+*{box-sizing:border-box}
+html{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#000;background:#fff;font-size:15px;line-height:21px}
+body{margin:0}
+a{color:#000}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #000;display:flex;align-items:baseline;gap:32px;padding:14px 24px;flex-wrap:wrap}
+header .titre{font-weight:700;text-decoration:none;margin-right:auto}
+header .titre:hover span{color:#ff6e1e}
+header nav{display:flex;gap:24px;flex-wrap:wrap}
+header nav a{text-decoration:none}
+header nav a.actif{font-style:italic}
+main{padding:0 24px 16px}
+/* Typothèque */
+#filtres{position:sticky;top:49px;z-index:5;background:#fff;margin:0 -24px;padding:12px 24px;border-bottom:1px solid #000;display:grid;grid-template-columns:minmax(max-content,1fr) minmax(200px,480px) minmax(max-content,1fr);gap:12px;align-items:center}
+#filtres .champ{position:relative;width:min(480px,100%);justify-self:center}
+#filtres input[type=search]{font:inherit;border:1px solid #000;border-radius:0;padding:4px 8px;width:100%;background:#fff;outline:none;-webkit-appearance:none;appearance:none}
+#filtres input[type=search]:focus{outline:none;box-shadow:none}
+#calque{position:absolute;inset:0;border:1px solid transparent;padding:4px 8px;font:inherit;white-space:pre;overflow:hidden;color:transparent;pointer-events:none}
+#calque span{outline:1px dashed #000;outline-offset:0;padding:0 2px;margin:0 -2px}
+#filtres .boutons{display:flex;gap:12px;white-space:nowrap}
+#filtres button{font:inherit;background:#fff;border:1px solid #000;padding:4px 10px;cursor:pointer;color:#000}
+#filtres button:hover,#filtres button[aria-expanded=true],#filtres button:active{background:#c8c8c8;color:#000}
+#compte{justify-self:end;border:1px solid #000;padding:4px 10px;white-space:nowrap}
+#actifs{display:flex;gap:12px;flex-wrap:wrap;grid-column:1/-1}
+#actifs:empty{display:none}
+#actifs button.tag{border-style:dashed}
+#panneau{position:fixed;left:0;right:0;bottom:0;top:var(--haut,120px);z-index:9;background:#fff;padding:20px 24px 40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-content:start;gap:24px 32px;overflow-y:auto;overscroll-behavior:contain}
+body.filtres-ouverts{overflow:hidden}
+#panneau[hidden]{display:none}
+#panneau h3{font-size:15px;font-weight:700;line-height:15px;margin:0 0 20px}
+#panneau h4{font-size:15px;font-weight:700;margin:0 0 4px}
+#panneau .groupe{margin-bottom:18px}
+@media (max-width:900px){#panneau{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#panneau label{display:flex;gap:6px;font-size:15px;cursor:pointer;align-items:baseline}
+#panneau label .n{margin-left:auto;font-size:15px}
+#panneau label.vide{opacity:.35}
+#panneau label{align-items:center}
+#panneau input{-webkit-appearance:none;appearance:none;flex:none;width:12px;height:12px;margin:0;border:1px solid #000;border-radius:0;background:#fff;cursor:pointer}
+#panneau input:checked{background:#000}
+.famille{border:1px solid #000;overflow-x:hidden;margin-top:16px}
+.famille[hidden]{display:none}
+#liste{max-width:1600px;margin:0 auto}
+.entete{position:relative;height:96px;padding:14px 16px 10px;display:flex;align-items:flex-start;gap:24px;border-bottom:1px solid #000}
+.entete img{height:72px;max-width:none;flex:none}
+.entete .meta{position:absolute;right:16px;bottom:16px;font-size:15px;line-height:15px;white-space:nowrap;background:#fff;padding-left:12px}
+.aa{height:44px;padding:10px 16px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;white-space:nowrap;border-bottom:1px solid #000;display:flex;align-items:flex-start;gap:9px}
+.aa svg{height:24px;width:auto;display:block;flex:none;overflow:visible;fill:#000;cursor:pointer}
+.aa:hover{background:#ff6e1e}
+.aa:hover svg{fill:#ff6e1e}
+.aa:hover svg:hover{fill:#fff}
+.entete{cursor:pointer}
+.entete:hover{background:#ff6e1e}
+.entete:hover img{filter:brightness(0) invert(1)}
+.entete:hover .meta{background:none;color:#fff}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#000;color:#fff;font-size:15px;padding:8px 14px;z-index:20;pointer-events:none;opacity:0;transition:opacity .2s}
+#toast.on{opacity:1}
+.tags{height:34px;display:flex;font-size:11px;line-height:14px;white-space:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.tags .g{padding:10px 16px;border-right:1px solid #000;flex:none}
+.tags button{font:inherit;background:none;border:0;padding:0;cursor:pointer;color:#000}
+.tags .g{cursor:pointer}
+.tags .g:hover,.tags .g.on{background:#ff6e1e;color:#fff}
+.tags .g:hover button,.tags .g.on button{color:#fff}
+/* Pages de texte */
+.page{font-size:15px;max-width:1600px;margin:0 auto;padding-top:24px}
+.page nav.sous{position:relative;display:grid;grid-template-columns:1fr 8fr 1fr;line-height:20px;padding:0 0 24px}
+.page nav.sous a{grid-column:2;justify-self:start}
+.page nav.sous a{text-decoration:none}
+.page nav.sous a:hover{font-style:italic}
+.page nav.sous{border-bottom:1px solid #000;border-image:linear-gradient(#000 0 0) 0 0 1 0 / 0 0 1px 0 / 0 100vw}
+body{overflow-x:clip}
+.page nav.sous:empty{display:none}
+.page article{width:80%;margin:0 auto;scroll-margin-top:60px;border-bottom:1px solid #000;padding:24px 0}
+.page article:last-child{border-bottom:0}
+.page h2{font-size:30px;font-weight:700;margin:0 0 24px;line-height:34px}
+.page h2 + *{margin-top:0 !important}
+.page h3{font-size:22px;line-height:30px;font-weight:700;margin:28px 0 8px}
+.page h4{font-size:15px;font-weight:700;margin:20px 0 6px}
+.page img{max-width:100%;height:auto;display:block}
+.page th:only-child img,.page td:only-child img{width:100%;max-width:100%;border:1px solid #000;margin:0 auto}
+.page thead + tbody td:only-child{padding-top:14px;font-size:15px}
+.page table:has(img){margin:32px 0}
+.page table:not(:has(img)){width:100%;margin:16px 0}
+.page table:not(:has(img)){table-layout:fixed}
+.page table:not(:has(img)) th:nth-child(1),.page table:not(:has(img)) th:nth-child(2){width:25%}
+.page pre{width:100%;margin:16px 0}
+.page table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+.page th,.page td{border-bottom:1px solid #000;padding:6px 8px 6px 0;text-align:left;vertical-align:top}
+.page td:only-child,.page th:only-child{border:0;padding:0;text-align:left}
+.page pre{border:1px solid #000;padding:12px;overflow-x:auto;font-family:Menlo,Monaco,monospace;font-size:12px;line-height:15px;box-sizing:border-box}
+.page pre code{display:block;font:inherit}
+.page code{font-family:Menlo,Monaco,monospace;font-size:12px}
+@media (max-width:700px){header{gap:12px}#filtres{top:76px;grid-template-columns:1fr}#compte{justify-self:start}.entete{height:72px}.entete .meta{display:none}}
+.entete img,.aa svg{-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
+</style>
+</head>
+<body>
+<header>
+  <a class="titre" href="#typotheque">Typothèque <span>eracom</span></a>
+  <nav><a href="#typotheque">Catalogue</a><a href="#installation">Installation</a><a href="#usage">Usage</a><a href="#charte">Charte</a><a href="#support">Support</a></nav>
+</header>
+<main>
+<section id="typotheque" class="page-typo">
+  <div id="filtres">
+    <div class="boutons">
+      <button id="bouton-filtres" aria-expanded="false" aria-controls="panneau">Filtres</button>
+      <button id="ordre" data-mode="alpha">Ordre&#8239;: alphabétique</button>
+    </div>
+    <div class="champ"><input type="search" id="recherche" placeholder="Rechercher une famille ou un filtre" aria-label="Rechercher une famille ou un filtre" autocomplete="off" spellcheck="false"><div id="calque" aria-hidden="true"></div></div>
+    <span id="compte"></span>
+    <div id="actifs"></div>
+  </div>
+  <div id="panneau" hidden></div>
+  <div id="liste"></div>
+</section>
+<section id="installation" class="page" hidden><nav class="sous"><a href="#installation-prerequis">Prérequis</a><a href="#installation-installation">Installation</a><a href="#installation-previsualisation">Prévisualisation</a><a href="#installation-activation">Activation</a><a href="#installation-desinstallation">Désinstallation</a></nav><article id="installation-prerequis"><h2>Prérequis</h2><p><strong>Assurez-vous de supprimer tous les fichiers sources issus d’une installation précédente.</strong><br>
+<strong>Pour ce faire, rechercher dans le Finder tous les fichiers portant un tag qui commence par <em>é_Typo_v</em>, les sélectionner, puis les mettre à la corbeille (voir <a href="#installation-desinstallation">Désinstallation</a>).</strong></p></article><article id="installation-installation"><h2>Installation</h2><h3>Télécharger</h3>
+<ol>
+<li>Un lien <em>onedrive</em> vers les fichiers de la typothèque est transmis à tous les étudiants en début d’année</li>
+<li>Télécharger et décompresser le dossier</li>
+<li>Placer le dossier à la racine de votre dossier Eracom</li>
+</ol>
+<h3>Créer le dossier Fonts de Adobe</h3>
+<ul>
+<li>Rendez-vous à l’emplacement suivant dans le finder</li>
+</ul>
+<pre><code>Macintosh HD &gt; Library &gt; Application Support &gt; Adobe
+</code></pre>
+<ul>
+<li>Créer dans le dossier Adobe un dossier qui s’appelle <em>Fonts</em> (avec exactement cette orthographe)</li>
+</ul>
+<pre><code>Macintosh HD &gt; Library &gt; Application Support &gt; Adobe &gt; Fonts
+</code></pre>
+<ul>
+<li>Gardez ce dossier dans vos favoris du finder (barre latérale)</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><img alt="" src="/links/Adobe_Fonts_Folder.png" /></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Dossier Fonts de Adobe</td>
+</tr>
+</tbody>
+</table></article><article id="installation-previsualisation"><h2>Prévisualisation</h2><ol>
+<li>Téléchargez <a href="https://fontgoggles.org">Font Goggles</a>.</li>
+<li>Choisir une police dans son dossier <em>Desktop</em> (fichier au format OTF)</li>
+<li>Glisser la police dans Font Goggles (vous pouvez en glisser plusieurs)</li>
+<li>Enregistrer le fichier de prévisualisation Font Goggles dans votre arborescence de projet</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><img alt="" src="/links/Font_Goggles.png" /></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Prévisualisation dans Font Goggles</td>
+</tr>
+</tbody>
+</table></article><article id="installation-activation"><h2>Activation</h2><h3>Activer dans Adobe Creative Suite</h3>
+<ol>
+<li>Une fois la de police sélectionnée dans Font Goggles</li>
+<li>Clic droit &gt; Révéler le fichier font de le Finder (Reveal font file in finder)</li>
+<li>Fichier font &gt; Clic droit &gt; Copier</li>
+<li>Dans le dossier <em>Fonts</em> de Adobe &gt; Clic droit &gt; Coller (uniquement les OTF, surtout pas plusieurs formats du même fichier fonte)</li>
+<li>La police est immédiatement disponible dans toutes les applications de la Suite Adobe</li>
+<li>Quand vous ne l’utilisez plus, supprimez-la du dossier <em>Fonts</em> de Adobe (mais garder les originaux dans le dossier typothèque jusqu’à la fin du cursus)</li>
+</ol>
+<h3>Activer dans Figma</h3>
+<p><strong>Attention : n’installer que les fontes utilisées pour un projet figma de cette manière (surtout pas l’entier de la typothèque)</strong></p>
+<p><strong>Attention : si des fontes sont installées via le <em>Livre des Polices</em>, il ne faut pas les installer à double via le dossier <em>Fonts</em> de Adobe</strong></p>
+<ol>
+<li>Une fois la / les familles de polices sélectionnées dans Font Goggles</li>
+<li>Glisser le dossier dans l’application <em>Livre des Polices</em></li>
+<li>Cliquer sur installer</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><img alt="" src="/links/Figma_Fonts.png" /></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Dossier Fonts dans le Livre des Polices</td>
+</tr>
+</tbody>
+</table></article><article id="installation-desinstallation"><h2>Désinstallation</h2><p>Chaque utilisateur.rice s’engage à supprimer tous les fichiers de fontes de la typothèque à la fin de son cursus.</p>
+<p>Tous les fichiers de la typothèque portent un tag qui commence par <em>é_Typo_v</em> (par exemple <em>é_Typo_v4_0</em>). Pour tout supprimer :</p>
+<ol>
+<li>Dans le Finder, rechercher le tag <em>é_Typo_v</em></li>
+<li>Sélectionner tous les résultats</li>
+<li>Les mettre à la corbeille, puis vider la corbeille</li>
+</ol></article></section><section id="usage" class="page" hidden><nav class="sous"><a href="#usage-terminologie">Terminologie</a><a href="#usage-licenses">Licenses</a><a href="#usage-formats">Formats</a><a href="#usage-arborescence">Arborescence</a><a href="#usage-webfonts">Webfonts</a><a href="#usage-assemblage">Assemblage</a><a href="#usage-tags">Tags</a><a href="#usage-log">Log</a></nav><article id="usage-terminologie"><h2>Terminologie</h2><table>
+<thead>
+<tr>
+<th style="text-align: center;"><img alt="" src="/links/Eracom_Typotheque_Graphics_v5_terminology.gif" /></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Terminologie</td>
+</tr>
+</tbody>
+</table>
+<h3>Typothèque</h3>
+<p>Une typothèque est une collection organisée de <strong>polices</strong>.</p>
+<h3>Police</h3>
+<p>Une police désigne un <strong>ensemble de fontes</strong> (un dossier de fontes) qui partagent une identité commune (« le même squelette »). Une police inclut toutes les variations possibles (gras, italique, etc.) d’une même <strong>famille</strong> de fontes.</p>
+<h3>Fonte</h3>
+<p>Une fonte désigne <strong>l’ensemble des glyphes</strong> (contenu dans un fichier) correspondant aux mêmes caractéristiques (de style) au sein d’une même police (on peut aussi parler d’un caractère). Par exemple, la police « Times », inclut notamment les fontes « Times Regular », « Times Bold », ou « Times Italic ».</p>
+<h3>Glyphe</h3>
+<p>Un glyphe est <strong>un signe typographique</strong> (un symbole). Cela peut inclure non seulement les lettres et les chiffres, mais aussi les accents, les ligatures (comme « fi » ou « fl »), et d’autres symboles.</p>
+<h3>Script</h3>
+<p>Un scripts fait référence à <strong>un système d’écriture</strong> (une langue) que l’on peut utiliser avec une certaine police <strong>en fonction des glyphes</strong> présents au sein de celle-ci (on parle alors de son « jeu de caractères »). Par exemple, une police peut prendre en charge plusieurs scripts, comme le latin, le cyrillique, l’arabe ou le chinois.</p></article><article id="usage-licenses"><h2>Licenses</h2><p>Le type de license est toujours spécifié et précisé dans <strong>l’EULA (End User License Agreement)</strong>. C’est un contrat qui définit les conditions d’utilisation des police par l’utilisateur.rice final. Il précise ce que l’utilisateur est <strong>autorisé</strong> à faire (comme installer la police sur un nombre limité d’ordinateurs, l’utiliser pour des projets imprimés ou web) et ce qui est <strong>interdit</strong> (comme redistribuer, modifier, ou copier les polices).</p>
+<h3>Propriétaire</h3>
+<p>Une licence propriétaire est un contrat qui accorde à l’utilisateur.rice le <strong>droit d’utiliser une fonte, mais sans en posséder le code source ou les droits de modification et de redistribution</strong>. Les restrictions sont souvent strictes : l’utilisateur.rice ne peut pas copier, modifier, ni partager le produit sans autorisation explicite.</p>
+<h3>Libre</h3>
+<p>Une licence libre (open-source) <strong>permet généralement à l’utilisateur.rice d’utiliser, copier, modifier et redistribuer une fonte, souvent de manière gratuite et sans restriction</strong>. Elle garantit l’accès au code source et la liberté de l’adapter selon les besoins. Néamoins, il est toujours nécessaire d’aller vérifier ce qui est autorisé dans le contrat de license.</p></article><article id="usage-formats"><h2>Formats</h2><table>
+<thead>
+<tr>
+<th style="text-align: center;"><img alt="" src="/links/Eracom_Typotheque_Graphics_v421.jpg" /></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Formats</td>
+</tr>
+</tbody>
+</table>
+<h3>Desktop</h3>
+<p>OTF, TTF</p>
+<p>Les polices destinées à un usage desktop sont installées localement sur l’ordinateur d’un utilisateur et utilisées dans des logiciels comme les <strong>applications de traitements de texte</strong> (Word, Pages,…) et de mise en page (InDesign, Illustrator,…).</p>
+<h3>Web</h3>
+<p>WOFF, WOFF2, EOT</p>
+<p>Les polices destinées à un usage web sont compressées pour être utilisées directement <strong>sur des sites internet</strong> grâce à des langages comme le HTML et le CSS. Elles sont hébergées sur un serveur et chargées par le navigateur des utilisateurs lorsqu’ils visitent une page web.</p>
+<h3>Variable</h3>
+<p>OTF, TTF, WOFF, WOFF2</p>
+<p>Les polices variables sont une nouvelle technologie qui permet d’inclure <strong>plusieurs styles (par ex., graisse, largeur, angle, etc.) dans un seul fichier de police</strong>. Cela permet aux designers de créer des variations infinies entre des styles définis sans avoir à installer plusieurs fichiers de police distincts. Ce format de police peut être utilisé pour de la mise en page, du développement web ou encore de l’animation vidéo.</p></article><article id="usage-arborescence"><h2>Arborescence</h2><p>Chaque famille de la typothèque contient un dossier par format, uniquement si des fichiers de ce format existent :</p>
+<pre><code>Famille
+├── Desktop    OTF, TTF statiques
+├── Web        WOFF, WOFF2, EOT
+└── Variable   fontes variables (tous formats)
+</code></pre>
+<p>Les <strong>hybrides</strong> (superfamilles) ont un niveau de plus, la sous-famille :</p>
+<pre><code>Famille &gt; Sous-famille &gt; Desktop / Web / Variable
+Fedra &gt; Fedra Sans &gt; Desktop
+</code></pre></article><article id="usage-webfonts"><h2>Webfonts</h2><p>Remplacer <em>MyFont</em> par le nom de votre fichier.</p>
+<h3>Déclarer une fonte</h3>
+<pre><code>@font-face {
+  font-family: 'MyFont';
+  src: url('MyFont.woff2') format('woff2’);
+}
+</code></pre>
+<h3>Utiliser une fonte</h3>
+<pre><code>body {
+  font-family: 'MyFont', Fallback, sans-serif;
+}
+</code></pre>
+<h3>Fonctionnalités opentype</h3>
+<pre><code>/* synthax */
+.class {
+  font-variant-ligatures: common-ligatures;
+  -moz-font-feature-settings: &quot;liga&quot;, &quot;clig&quot;;
+  -webkit-font-feature-settings: &quot;liga&quot;, &quot;clig&quot;;
+  font-feature-settings: &quot;liga&quot;, &quot;clig&quot;;
+}
+</code></pre>
+<pre><code>/* use small-cap alternate glyphs */
+.small-caps {
+  font-feature-settings: &quot;smcp&quot; on;
+}
+
+/* convert both upper and lowercase to small caps (affects punctuation also) */
+.all-small-caps {
+  font-feature-settings: &quot;c2sc&quot;, &quot;smcp&quot;;
+}
+
+/* use zeros with a slash through them to differentiate from &quot;O&quot; */
+.nice-zero {
+  font-feature-settings: &quot;zero&quot;;
+}
+
+/* enable historical forms */
+.historical {
+  font-feature-settings: &quot;hist&quot;;
+}
+
+/* disable common ligatures, usually on by default */
+.no-ligatures {
+  font-feature-settings: &quot;liga&quot; 0;
+}
+
+/* enable tabular (monospaced) figures */
+td.tabular {
+  font-feature-settings: &quot;tnum&quot;;
+}
+
+/* enable automatic fractions */
+.fractions {
+  font-feature-settings: &quot;frac&quot;;
+}
+
+/* use the second available swash character */
+.swash {
+  font-feature-settings: &quot;swsh&quot; 2;
+}
+
+/* enable stylistic set 7 */
+.fancy-style {
+  font-family: Gabriola;
+  font-feature-settings: &quot;ss07&quot;;
+}
+</code></pre>
+<h3>Fonctionnalités variable</h3>
+<pre><code>/* synthax */
+.class {
+  font-variation-settings: &quot;wght&quot; 850, &quot;wdth&quot; 100, &quot;ital&quot; 1;
+}
+</code></pre>
+<pre><code>/* adjust the weight */
+.weight {
+  font-weight: 600;
+}
+
+/* adjust the width */
+.width {
+  font-stretch: 75%;
+}
+
+/* adjust the slant */
+.slant {
+  font-style: oblique 15deg;
+}
+
+/* animate font weight on hover */
+.class:hover {
+  transition: font-weight 0.3s ease;
+  font-weight: 800;
+}
+</code></pre></article><article id="usage-assemblage"><h2>Assemblage</h2><p>L’assemblage (InDesign, website, installation sur Figma) des fontes <strong>n’est pas autorisé</strong> : chaque utilisateur.rice peut ouvrir un fichier de design en <strong>activant les polices requises dans sa propre typothèque</strong>. En revanche, le transfert d’un fichier d’<strong>export statique</strong> est possible.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><img alt="" src="/links/8_Package.gif" /></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Possibilités de transfert de fichiers</td>
+</tr>
+</tbody>
+</table></article><article id="usage-tags"><h2>Tags</h2><p>Sur mac, les tags permettent de filtrer les fontes directement dans le Finder. Ils sont posés sur <strong>chaque fichier de fonte</strong> et sur <strong>le dossier de chaque famille</strong>. Les sous-dossiers (Desktop, Web, Variable) n’ont pas de tags. Sur windows, utilisez les filtres de la page Typothèque.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Tag</th>
+<th style="text-align: left;">Titre</th>
+<th style="text-align: left;">Valeurs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>é_Cla_Hst</strong></td>
+<td style="text-align: left;">Classification historique</td>
+<td style="text-align: left;">1_Incises / 2_Scriptes (2.1_Onciales, 2.2_Fractures, 2.3_Cursives) / 3_Sérifs (3.1_Humanes, 3.2_Garaldes, 3.3_Réales, 3.4_Didones) / 4_Slab-Sérifs (4.1_Mécanes, 4.2_Monospaces) / 5_Sans-Sérifs (5.1_Grotesques, 5.2_Humanistes, 5.3_Géométriques, 5.4_Néo-Grotesques) / 6_Expressives / 7_Hybrides / 8_Non-Latines</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_Cla_Squ</strong></td>
+<td style="text-align: left;">Classification anatomique : squelette</td>
+<td style="text-align: left;">Dynamique / Statique / Géométrique</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_Cla_Gra</strong></td>
+<td style="text-align: left;">Classification anatomique : graisse</td>
+<td style="text-align: left;">Contrasté / Linéaire</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_Cla_Env</strong></td>
+<td style="text-align: left;">Classification anatomique : enveloppe</td>
+<td style="text-align: left;">Avec / Semi / Sans (empattements)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_For</strong></td>
+<td style="text-align: left;">Format</td>
+<td style="text-align: left;">Desktop / Web / Variable</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_Lic</strong></td>
+<td style="text-align: left;">Licence</td>
+<td style="text-align: left;">Propriétaire / Libre</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_Set</strong></td>
+<td style="text-align: left;">Jeu de caractères</td>
+<td style="text-align: left;">Basic / Standard / Extended</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_Fdr</strong></td>
+<td style="text-align: left;">Fonderie</td>
+<td style="text-align: left;">Nom de la fonderie, lu dans le fichier de fonte (ex. é_Fdr_DutchTypeLibrary). Pas de tag pour les fontes libres.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_OT</strong></td>
+<td style="text-align: left;">Fonctionnalités OpenType</td>
+<td style="text-align: left;">c2sc / case / frac / liga / lnum / onum / ordn / pnum / smcp / subs / sups / tnum / zero</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_Typo</strong></td>
+<td style="text-align: left;">Version de la typothèque</td>
+<td style="text-align: left;">v4_0</td>
+</tr>
+</tbody>
+</table>
+<h3>Classification anatomique</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Tag</th>
+<th style="text-align: left;">Valeur</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>é_Cla_Squ</strong></td>
+<td style="text-align: left;">Dynamique</td>
+<td style="text-align: left;">Plume à bec large, axe diagonal, extrémités ouvertes.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_Cla_Squ</strong></td>
+<td style="text-align: left;">Statique</td>
+<td style="text-align: left;">Plume à bec pointu, axe vertical, extrémités fermées.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_Cla_Squ</strong></td>
+<td style="text-align: left;">Géométrique</td>
+<td style="text-align: left;">Construction modulaire.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_Cla_Gra</strong></td>
+<td style="text-align: left;">Contrasté</td>
+<td style="text-align: left;">Pleins et déliés marqués.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_Cla_Gra</strong></td>
+<td style="text-align: left;">Linéaire</td>
+<td style="text-align: left;">Épaisseur du trait constante.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_Cla_Env</strong></td>
+<td style="text-align: left;">Avec / Semi / Sans</td>
+<td style="text-align: left;">Avec, semi ou sans empattements (terminaisons).</td>
+</tr>
+</tbody>
+</table>
+<h3>Jeu de caractères</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Tag</th>
+<th style="text-align: left;">Valeur</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>é_Set</strong></td>
+<td style="text-align: left;">Basic</td>
+<td style="text-align: left;">Latin de base et Latin-1 (langues d’Europe de l’Ouest).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_Set</strong></td>
+<td style="text-align: left;">Standard</td>
+<td style="text-align: left;">En plus, Latin étendu A (langues d’Europe centrale et de l’Est).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_Set</strong></td>
+<td style="text-align: left;">Extended</td>
+<td style="text-align: left;">En plus, vietnamien, grec ou cyrillique.</td>
+</tr>
+</tbody>
+</table>
+<h3>Fonctionnalités OpenType</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Tag</th>
+<th style="text-align: left;">Valeur</th>
+<th style="text-align: left;">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>é_OT</strong></td>
+<td style="text-align: left;">c2sc</td>
+<td style="text-align: left;">Capitales en petites capitales</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_OT</strong></td>
+<td style="text-align: left;">case</td>
+<td style="text-align: left;">Formes sensibles à la casse</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_OT</strong></td>
+<td style="text-align: left;">frac</td>
+<td style="text-align: left;">Fractions</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_OT</strong></td>
+<td style="text-align: left;">liga</td>
+<td style="text-align: left;">Ligatures standard</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_OT</strong></td>
+<td style="text-align: left;">lnum</td>
+<td style="text-align: left;">Chiffres alignés</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_OT</strong></td>
+<td style="text-align: left;">onum</td>
+<td style="text-align: left;">Chiffres elzéviriens</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_OT</strong></td>
+<td style="text-align: left;">ordn</td>
+<td style="text-align: left;">Ordinaux</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_OT</strong></td>
+<td style="text-align: left;">pnum</td>
+<td style="text-align: left;">Chiffres proportionnels</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_OT</strong></td>
+<td style="text-align: left;">smcp</td>
+<td style="text-align: left;">Petites capitales</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_OT</strong></td>
+<td style="text-align: left;">subs</td>
+<td style="text-align: left;">Indices</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_OT</strong></td>
+<td style="text-align: left;">sups</td>
+<td style="text-align: left;">Exposants</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_OT</strong></td>
+<td style="text-align: left;">tnum</td>
+<td style="text-align: left;">Chiffres tabulaires</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>é_OT</strong></td>
+<td style="text-align: left;">zero</td>
+<td style="text-align: left;">Zéro barré</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><img alt="" src="/links/7_Tags_Filter.gif" /></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Filtrer les fichiers de fontes grâce aux tags</td>
+</tr>
+</tbody>
+</table></article><article id="usage-log"><h2>Log</h2><h3>v4.0, décembre 2026</h3>
+<p><strong>Arborescence</strong></p>
+<ul>
+<li>Chaque famille contient désormais un dossier par format : Desktop, Web, Variable (uniquement si des fichiers existent).</li>
+<li>Les hybrides ont un niveau de sous-famille (ex. Fedra &gt; Fedra Sans &gt; Desktop).</li>
+<li>Dossiers renommés : Fedra SerifAB devient Fedra Serif, The AntiquaB devient TheAntiqua.</li>
+</ul>
+<p><strong>Tags</strong></p>
+<ul>
+<li>Nouveau nommage : <em>é_Cla_Hst</em>, <em>é_Cla_Squ</em>, <em>é_Cla_Gra</em>, <em>é_Cla_Env</em>, avec des valeurs en mots complets.</li>
+<li>Nouveaux tags : <em>é_For</em> (format), <em>é_Fdr</em> (fonderie), <em>é_Set</em> (jeu de caractères), <em>é_OT</em> (fonctionnalités OpenType).</li>
+<li>Nouvelle valeur : <em>é_Cla_Env_Semi</em> (semi-empattements).</li>
+<li>Supprimés : <em>é_Typ</em> (revival), <em>é_Ext_Var</em> (remplacé par <em>é_For_Variable</em>).</li>
+<li>Corrigés : tag variable sur des fontes statiques, terminaisons incohérentes au sein d’une même famille.</li>
+<li>Les tags sont posés sur les fichiers et sur le dossier de chaque famille, plus sur les sous-dossiers.</li>
+</ul>
+<p><strong>Site</strong></p>
+<ul>
+<li>Nouvelle page : tableau des familles filtrable par tags, aperçus en SVG.</li>
+<li>Chapitres classification, typologie et sources retirés.</li>
+</ul></article></section><section id="charte" class="page" hidden><nav class="sous"></nav><article id="charte-charte"><h2>Charte</h2><p>La présente charte définit <strong>les droits et les obligations</strong> des utilisateur.trice.s de la typothèque de l’Ecole Romande d’Arts et Communication (Eracom). Elle s’applique à l’ensemble des utilisateur.trice.s.</p>
+<h3>Définitions</h3>
+<ul>
+<li>Par la mention typothèque de l’Eracom, on entend <strong>toutes les fontes</strong> mises à disposition des utilisateur.trice.s. par l’Eracom.</li>
+<li>Une fonte est définie comme un ensemble de glyphes représentant les caractères d’un alphabet contenu dans <strong>un fichier digital</strong> (OTF, PS, TTF, WOFF, WOFF2, EOT, SVG, etc.). Elle possède à la fois un <strong>statut de design</strong> (œuvre) et <strong>de logiciel</strong> (programme informatique). À ce titre, les fontes sont protégées simultanément par le <strong>droit d’auteur</strong> et le <strong>droit des logiciels</strong>.</li>
+<li>Par utilisateur.trice, on entend l’ensemble des membres du personnel administratif et technique, les membres du corps enseignant, les étudiant.e.s de l’école ainsi que <strong>toute personne</strong> à qui la Direction de l’École accorde un accès à la typothèque de l’Eracom.</li>
+</ul>
+<h3>Droits</h3>
+<ul>
+<li>Chaque utilisateur.trice a le droit d’utiliser les fontes de la typothèque. Toutefois, ce droit est <strong>limité exclusivement aux projets réalisés dans le cadre académique</strong> et n’inclut donc en aucun cas des projets personnels ou des mandats externes à l’école.</li>
+</ul>
+<h3>Restrictions</h3>
+<ul>
+<li>Le <strong>stockage</strong> des fontes sur des serveurs partagés tels que les serveurs de l’école, Teams, OneDrive, Dropbox, GoogleDrive, etc. est interdit.</li>
+<li>La <strong>diffusion</strong> des fontes est interdite, même au sein de l’école : par exemple se transmettre des fontes entre élèves ou collègues via courriel, messagerie instantanée, Airdrop, WeTransfer, etc.</li>
+<li>La <strong>modification</strong> des fontes est interdite : par exemple renommer une fonte, modifier ses tracés, son character-set, ses fonctionnalités opentype, son code, ou la convertir dans un autre format.</li>
+<li>La <strong>copie</strong> des fontes est interdite : par exemple copier/coller des tracés ou une quelconque partie du logiciel.</li>
+</ul>
+<h3>Obligations</h3>
+<ul>
+<li>La <strong>suppression</strong> de toutes les fontes de la Typothèque par l’utilisateur.trice à la fin ou en cas d’interuption de son cursus est obligatoire.</li>
+</ul>
+<h3>Violation</h3>
+<p>Une violation des principes énoncés ci-dessus peut entraîner le <strong>retrait de l’accès aux ressources</strong>. En outre, les abus seront <strong>dénoncés aux autorités</strong> académiques et/ou administratives compétentes en vue de <strong>sanctions disciplinaires</strong>. Sont réservés le remboursement des frais résultant de l’utilisation abusive et de l’identification de son auteur, ainsi que l’ouverture d’éventuelles poursuites judiciaires.</p></article></section><section id="support" class="page" hidden><nav class="sous"></nav><article id="support-support"><h2>Support</h2><p><a href="mailto:typo.eracom@eduvaud.ch">typo.eracom@eduvaud.ch</a></p></article></section>
+</main>
+<div id="toast" role="status"></div>
+<script>
+const GROUPES = [["é_Cla_Hst", "Classification historique"], ["é_Cla_Squ", "Squelette"], ["é_Cla_Gra", "Graisse"], ["é_Cla_Env", "Enveloppe"], ["é_For", "Format"], ["é_Lic", "Licence"], ["é_Set", "Jeu de caractères"], ["é_Fdr", "Fonderie"], ["é_OT", "OpenType"]];
+const etat = new Set();
+let familles = [];
+const groupe = t => (GROUPES.find(([g]) => t.startsWith(g + "_")) || [null])[0];
+const valeur = t => { const v = t.slice(groupe(t).length + 1).replace(/^[0-9.]+_/, "");
+  return groupe(t) === "é_Fdr" ? v.replace(/([a-z])([A-Z])/g, "$1 $2") : v.replace(/_/g, " "); };
+
+function correspond(f, exclure) {
+  const q = texteLibre().trim().toLowerCase();
+  if (q && !f.nom.toLowerCase().includes(q)) return false;
+  for (const [g] of GROUPES) {
+    if (g === exclure) continue;
+    const sel = [...etat].filter(t => groupe(t) === g);
+    if (sel.length && !sel.some(t => f.tags.includes(t))) return false;
+  }
+  return true;
+}
+
+function filtrer() {
+  let n = 0;
+  for (const f of familles) { const ok = correspond(f); f.el.hidden = !ok; if (ok) n++; }
+  document.getElementById("compte").textContent = n + " / " + familles.length + " familles";
+  document.querySelectorAll("#panneau label").forEach(l => {
+    const t = l.dataset.tag, g = groupe(t);
+    const c = familles.filter(f => f.tags.includes(t) && correspond(f, g)).length;
+    l.querySelector(".n").textContent = c; l.classList.toggle("vide", !c);
+    l.querySelector("input").checked = etat.has(t);
+  });
+  document.querySelectorAll(".tags .g").forEach(g => g.classList.toggle("on", [...g.querySelectorAll("button")].some(b => etat.has(b.dataset.tag))));
+  const actifs = document.getElementById("actifs"); actifs.innerHTML = "";
+  for (const t of etat) {
+    const b = document.createElement("button"); b.className = "tag"; b.textContent = (GROUPES.find(([g]) => g === groupe(t)) || [,""])[1] + "\u202f: " + valeur(t) + " ×"; b.onclick = () => basculer(t); actifs.append(b);
+  }
+  if (etat.size) { const r = document.createElement("button"); r.textContent = "Tout effacer"; r.onclick = toutEffacer; actifs.prepend(r); }
+}
+// charge les SVG au moment où ils apparaissent à l'écran
+const vue = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return;
+  const s = e.target; s.querySelector("use").setAttribute("href", "typotheque/svg/" + s.dataset.svg + "#g"); vue.unobserve(s); }), {rootMargin: "400px"});
+let minuterie;
+function copier(texte) {
+  const ok = () => { const t = document.getElementById("toast"); t.textContent = "Copié\u202f: " + texte; t.classList.add("on");
+    clearTimeout(minuterie); minuterie = setTimeout(() => t.classList.remove("on"), 2200); };
+  const secours = () => { const z = document.createElement("textarea"); z.value = texte; z.style.position = "fixed"; z.style.opacity = "0";
+    document.body.append(z); z.select(); try { document.execCommand("copy"); } catch (e) {} z.remove(); ok(); };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(texte).then(ok, secours); else secours();
+}
+function basculer(t) { etat.has(t) ? etat.delete(t) : etat.add(t); filtrer(); }
+
+function construire() {
+  const liste = document.getElementById("liste");
+  const tous = {};
+  for (const f of familles) {
+    for (const t of f.tags) if (groupe(t)) (tous[groupe(t)] ||= new Set()).add(t);
+    const el = document.createElement("div"); el.className = "famille"; el.id = f.slug;
+    const ordre = t => GROUPES.findIndex(([g]) => g === groupe(t));
+    const tg = f.tags.filter(groupe).sort((a, b) => ordre(a) - ordre(b) || a.localeCompare(b, "fr", {numeric: true}));
+    const lignes = GROUPES.map(([g, titre]) => { const ts = tg.filter(t => groupe(t) === g); if (!ts.length) return "";
+      return `<span class="g">${titre}&#8239;: ${ts.map(t => `<button data-tag="${t}" title="${t}">${valeur(t)}</button>`).join(", ")}</span>`; }).join("");
+    el.innerHTML = `<div class="entete"><img loading="lazy" draggable="false" src="typotheque/svg/${f.svgnom}" alt="${f.nom}"><span class="meta">${f.coupes.length} style${f.coupes.length > 1 ? "s" : ""}</span></div>
+      <div class="aa">${f.aa.map(a => `<svg viewBox="${a.vb.join(" ")}" role="img" aria-label="${a.style}" data-svg="${a.svg}" data-fichier="${a.fichier}"><title>${a.style}</title><use/></svg>`).join("")}</div>
+      <div class="tags">${lignes}</div>`;
+    const cadre = (img, base, k) => { const [t, b] = (f.cadre || {})[k] || [0, 100];
+      const mt = Math.round(base * t / 100), h = Math.round(base * b / 100) - mt; img.style.height = h + "px"; img.style.marginTop = mt + "px"; img.style.marginBottom = (base - mt - h) + "px"; };
+    const petit = matchMedia("(max-width:700px)").matches;
+    cadre(el.querySelector(".entete img"), petit ? 48 : 72, "nom"); el.querySelectorAll(".aa svg").forEach(i => { cadre(i, 24, "aa"); const vb = i.viewBox.baseVal; i.style.width = Math.max(1, Math.round(parseFloat(i.style.height) * vb.width / vb.height)) + "px";
+      i.onclick = () => copier(i.dataset.fichier); vue.observe(i); });
+    el.querySelector(".entete").onclick = () => copier(f.nom);
+    el.querySelector(".entete").title = "Copier « " + f.nom + " »";
+    el.querySelectorAll(".tags button").forEach(b => b.onclick = e => { e.stopPropagation(); basculer(b.dataset.tag); });
+    el.querySelectorAll(".tags .g").forEach(g => g.onclick = () => { const bs = [...g.querySelectorAll("button")];
+      const tout = bs.every(b => etat.has(b.dataset.tag)); bs.forEach(b => tout ? etat.delete(b.dataset.tag) : etat.add(b.dataset.tag)); filtrer(); });
+    f.el = el; liste.append(el);
+  }
+  const panneau = document.getElementById("panneau");
+  const COLONNES = [
+    ["Classification historique", [["é_Cla_Hst", ""]]],
+    ["Classification anatomique", [["é_Cla_Squ", "Squelette"], ["é_Cla_Gra", "Graisse"], ["é_Cla_Env", "Enveloppe"]]],
+    ["Technique", [["é_For", "Format"], ["é_Set", "Jeu de caractères"], ["é_OT", "OpenType"], ["é_Lic", "Licence"]]],
+    ["Fonderie", [["é_Fdr", ""]]],
+  ];
+  for (const [titre, groupes] of COLONNES) {
+    const col = document.createElement("div"); col.className = "col"; col.innerHTML = `<h3>${titre}</h3>`;
+    for (const [g, sous] of groupes) {
+      if (!tous[g]) continue;
+      const d = document.createElement("div"); d.className = "groupe"; if (sous) d.innerHTML = `<h4>${sous}</h4>`;
+      [...tous[g]].sort((a, b) => a.localeCompare(b, "fr", {numeric: true})).forEach(t => {
+        const l = document.createElement("label"); l.dataset.tag = t;
+        l.innerHTML = `<input type="checkbox"><span>${valeur(t)}</span><span class="n"></span>`;
+        l.querySelector("input").onchange = () => basculer(t); d.append(l);
+      });
+      col.append(d);
+    }
+    panneau.append(col);
+  }
+  filtrer();
+}
+
+function classer() {
+  const mode = document.getElementById("ordre").dataset.mode;
+  const tri = mode === "alpha" ? (a, b) => a.nom.localeCompare(b.nom, "fr", {sensitivity: "base", numeric: true}) : (a, b) => a.rang - b.rang;
+  const liste = document.getElementById("liste");
+  [...familles].sort(tri).forEach(f => liste.append(f.el));
+}
+document.getElementById("ordre").onclick = e => {
+  const b = e.currentTarget, alpha = b.dataset.mode !== "alpha";
+  b.dataset.mode = alpha ? "alpha" : "dossiers";
+  b.textContent = "Ordre\u202f: " + (alpha ? "alphabétique" : "arborescence");
+  classer();
+};
+// reconnaissance des filtres dans la barre de recherche
+const sansAccent = c => c.normalize("NFD")[0].toLowerCase();
+const norm = t => [...t].map(sansAccent).join("");
+function reconnus() {
+  const v = document.getElementById("recherche").value, n = norm(v), res = [];
+  const tags = [...new Set(familles.flatMap(f => f.tags))].filter(groupe);
+  const cands = tags.map(t => [t, norm(valeur(t))]).sort((a, b) => b[1].length - a[1].length);
+  const pris = new Array(n.length).fill(false);
+  for (const [t, w] of cands) {
+    if (w.length < 3) continue;
+    const re = new RegExp("(^|[^a-z0-9])(" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "s?)(?=$|[^a-z0-9])", "g");
+    let m; while ((m = re.exec(n))) { const d = m.index + m[1].length, f = d + m[2].length;
+      if (pris.slice(d, f).some(Boolean)) continue; pris.fill(true, d, f); res.push({t, d, f}); }
+  }
+  return res.sort((a, b) => a.d - b.d);
+}
+function texteLibre() {
+  const v = document.getElementById("recherche").value; let out = "", i = 0;
+  for (const r of reconnus()) { out += v.slice(i, r.d); i = r.f; } return out + v.slice(i);
+}
+function calque() {
+  const v = document.getElementById("recherche").value, c = document.getElementById("calque"); c.innerHTML = "";
+  let i = 0; for (const r of reconnus()) { c.append(v.slice(i, r.d)); const s = document.createElement("span"); s.textContent = v.slice(r.d, r.f); c.append(s); i = r.f; }
+  c.append(v.slice(i)); c.scrollLeft = document.getElementById("recherche").scrollLeft;
+}
+const champ = document.getElementById("recherche");
+champ.oninput = () => { calque(); filtrer(); };
+champ.onscroll = calque;
+champ.onkeydown = e => { if (e.key !== "Enter") return; const r = reconnus(); if (!r.length) return;
+  e.preventDefault(); r.forEach(x => etat.add(x.t)); champ.value = texteLibre().replace(/\s+/g, " ").trim(); calque(); filtrer(); };
+function toutEffacer() { etat.clear(); document.getElementById("recherche").value = ""; calque(); filtrer(); }
+// le panneau des filtres suit toujours le bas de la barre, même quand elle change de hauteur
+const barre = document.getElementById("filtres");
+const caler = () => document.documentElement.style.setProperty("--haut", barre.getBoundingClientRect().bottom + "px");
+new ResizeObserver(caler).observe(barre); addEventListener("scroll", caler, {passive: true}); addEventListener("resize", caler);
+const bf = document.getElementById("bouton-filtres");
+function ouvrir(o) {
+  const p = document.getElementById("panneau");
+  caler();
+  p.hidden = !o; bf.setAttribute("aria-expanded", o); document.body.classList.toggle("filtres-ouverts", o);
+  bf.textContent = o ? "Fermer les filtres" : "Filtres";
+}
+bf.onclick = () => ouvrir(document.getElementById("panneau").hidden);
+addEventListener("keydown", e => { if (e.key === "Escape") ouvrir(false); });
+addEventListener("resize", () => { if (!document.getElementById("panneau").hidden) ouvrir(true); });
+
+function route() {
+  if (typeof ouvrir === "function") ouvrir(false);
+  const h = location.hash.slice(1) || "typotheque";
+  const page = h.split("-")[0];
+  document.querySelectorAll("main > section").forEach(s => s.hidden = s.id !== page);
+  document.querySelectorAll("header nav a").forEach(a => a.classList.toggle("actif", a.getAttribute("href") === "#" + page));
+  const cible = document.getElementById(h);
+  requestAnimationFrame(() => { if (cible && h !== page) cible.scrollIntoView(); else window.scrollTo(0, 0); });
+}
+addEventListener("hashchange", route); route();
+
+fetch("typotheque/familles.json").then(r => r.json()).then(d => { familles = d.map((f, i) => (f.rang = i, f)); construire(); classer(); });
+document.addEventListener("dragstart", e => { if (e.target.closest && e.target.closest(".entete, .aa")) e.preventDefault(); });
+document.addEventListener("contextmenu", e => { if (e.target.closest && e.target.closest(".entete, .aa")) e.preventDefault(); });
+</script>
+</body>
+</html>
