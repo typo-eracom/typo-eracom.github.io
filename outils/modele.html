@@ -175,12 +175,19 @@ function copier(texte) {
     document.body.append(z); z.select(); try { document.execCommand("copy"); } catch (e) {} z.remove(); ok(); };
   if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(texte).then(ok, secours); else secours();
 }
+const OT = {
+  c2sc: ["Capitales en petites capitales", "Small capitals from capitals"], case: ["Formes sensibles à la casse", "Case-sensitive forms"],
+  frac: ["Fractions", "Fractions"], liga: ["Ligatures standard", "Standard ligatures"], lnum: ["Chiffres alignés", "Lining figures"],
+  onum: ["Chiffres elzéviriens", "Oldstyle figures old style"], ordn: ["Ordinaux", "Ordinals"], pnum: ["Chiffres proportionnels", "Proportional figures"],
+  smcp: ["Petites capitales", "Small capitals caps"], subs: ["Indices", "Subscript"], sups: ["Exposants", "Superscript"],
+  tnum: ["Chiffres tabulaires", "Tabular figures"], zero: ["Zéro barré", "Slashed zero"]};
+const alias = t => groupe(t) === "é_OT" ? (OT[valeur(t)] || []).join(" ") : "";
 const PARENTS = {"2": "Scriptes", "3": "Sérifs", "4": "Slab-Sérifs", "5": "Sans-Sérifs"};
 const mots = t => { const m = norm(t).split(/[\s_\/.,:()]+/).filter(Boolean); return m.length > 1 ? [...m, m.join("")] : m; };
 const parent = t => groupe(t) === "é_Cla_Hst" ? PARENTS[(t.match(/^é_Cla_Hst_(\d)\./) || [])[1]] : null;
 function index(f) {
   if (f.mots) return f.mots;
-  const txt = [f.nom, f.chemin, ...f.tags.filter(groupe).map(valeur), ...f.tags.map(parent).filter(Boolean)];
+  const txt = [f.nom, f.chemin, ...f.tags.filter(groupe).map(valeur), ...f.tags.map(alias), ...f.tags.map(parent).filter(Boolean)];
   return f.mots = [...new Set(txt.flatMap(mots))];
 }
 function trouve(f) {
@@ -282,7 +289,7 @@ let entrees = null, choix = [], sel = -1;
 function lesEntrees() {
   if (entrees) return entrees;
   const tags = [...new Set(familles.flatMap(f => f.tags))].filter(groupe), titre = t => (GROUPES.find(([g]) => g === groupe(t)) || [,""])[1];
-  entrees = tags.map(t => ({label: titre(t) + "\u202f: " + valeur(t), mots: mots(valeur(t)), titre: mots(titre(t)), tags: [t]}));
+  entrees = tags.map(t => ({label: titre(t) + "\u202f: " + valeur(t) + (OT[valeur(t)] && groupe(t) === "é_OT" ? " (" + OT[valeur(t)][0].toLowerCase() + ")" : ""), mots: [...mots(valeur(t)), ...mots(alias(t))], titre: mots(titre(t)), tags: [t]}));
   for (const [n, nom] of Object.entries(PARENTS)) {
     const ts = tags.filter(t => t.startsWith("é_Cla_Hst_" + n + "."));
     if (ts.length) entrees.push({label: "Classification historique\u202f: " + nom, mots: mots(nom), titre: [], tags: ts});
