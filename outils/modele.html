@@ -187,7 +187,7 @@ function construire() {
       const mt = Math.round(base * t / 100), h = Math.round(base * b / 100) - mt; img.style.height = h + "px"; img.style.marginTop = mt + "px"; img.style.marginBottom = (base - mt - h) + "px"; };
     const petit = matchMedia("(max-width:700px)").matches;
     cadre(el.querySelector(".entete img"), petit ? 48 : 72, "nom"); el.querySelectorAll(".aa svg").forEach(i => { cadre(i, 24, "aa"); const vb = i.viewBox.baseVal; i.style.width = Math.max(1, Math.round(parseFloat(i.style.height) * vb.width / vb.height)) + "px";
-      i.onclick = () => copier(i.dataset.fichier); vue.observe(i); });
+      i.onclick = () => copier(i.dataset.fichier.replace(/\.[^.]+$/, "")); vue.observe(i); });
     el.querySelector(".entete").onclick = () => copier(f.nom);
     el.querySelector(".entete").title = "Copier « " + f.nom + " »";
     el.querySelectorAll(".tags button").forEach(b => b.onclick = e => { e.stopPropagation(); basculer(b.dataset.tag); });
