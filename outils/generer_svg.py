@@ -90,6 +90,23 @@ class Shaper:
             x += pos.x_advance
         return " ".join(d), x * scale
 
+MOTS = [(r"(extra|ultra)black|fat", 900), (r"(extra|ultra)bold", 800), (r"(semi|demi)bold", 600), (r"black|heavy", 900), (r"bold", 700),
+        (r"medium", 500), (r"(extra|ultra)light", 200), (r"hairline|thin", 100), (r"(semi|demi)light|light", 300), (r"book|regular|plain|roman|normal", 400)]
+def graisses(path):
+    # niveaux de graisse (100–900) : d'abord le nom du style, sinon usWeightClass ; plage de l'axe wght pour les variables
+    t = TTFont(path, lazy=True)
+    if "fvar" in t:
+        for a in t["fvar"].axes:
+            if a.axisTag == "wght":
+                return {min(900, x) for x in range(int(-(-a.minValue // 100) * 100), int(a.maxValue // 100 * 100) + 1, 100)} or {round(a.defaultValue / 100) * 100}
+    n = t["name"]; g = lambda i: (n.getDebugName(i) or "")
+    fam = g(16) or g(1); st = re.sub(r"[\s_-]", "", (g(17) or g(2)) + " " + g(4).replace(fam, "").replace(fam.replace(" ", ""), "")).lower()
+    for motif, v in MOTS:
+        if re.search(motif, st): return {v}
+    w = t["OS/2"].usWeightClass if "OS/2" in t else 400
+    if w < 10: w *= 100
+    return {min(900, max(100, round(w / 100) * 100))}
+
 def info(path):
     t = TTFont(path, lazy=True)
     n = t["name"]; os2 = t["OS/2"] if "OS/2" in t else None
@@ -164,6 +181,6 @@ for fam in families:
             f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{bx[0]:.1f} {top:.1f} {bx[2] - bx[0]:.1f} {bot - top:.1f}"><path id="g" d="{dd}"/></svg>')
         aa.append({"style": style, "svg": fn, "fichier": fichier, "vb": [round(bx[0], 1), round(top, 1), round(bx[2] - bx[0], 1), round(bot - top, 1)]})
     data.append({"nom": name, "slug": s, "svgnom": svgnom, "chemin": fam, "tags": sorted(set(t for t in ftags if not t.startswith("é_Typo")) | ot),
-                 "cadre": dict(EXT), "aa": aa, "coupes": [c["style"] for c in cuts], "regular": reg["style"], "texte": text})
+                 "cadre": dict(EXT), "aa": aa, "coupes": [c["style"] for c in cuts], "graisses": sorted(set().union(*(graisses(p) for p in files))), "regular": reg["style"], "texte": text})
     print("ok", name, len(cuts), flush=True)
 json.dump(data, open(os.path.join(OUT, "familles.json"), "w"), ensure_ascii=False, indent=1)

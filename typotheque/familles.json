@@ -325,7 +325,15 @@
    "AlverataBl-Italic"
   ],
   "regular": "Alverata",
-  "texte": "Alverata"
+  "texte": "Alverata",
+  "graisses": [
+   300,
+   400,
+   500,
+   600,
+   700,
+   900
+  ]
  },
  {
   "nom": "Herculanum",
@@ -369,7 +377,10 @@
    "HerculanumLTStd"
   ],
   "regular": "HerculanumLTStd",
-  "texte": "Herculanum"
+  "texte": "Herculanum",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Infini",
@@ -459,7 +470,11 @@
    "Infini Picto Regular"
   ],
   "regular": "Infini Regular",
-  "texte": "Infini"
+  "texte": "Infini",
+  "graisses": [
+   400,
+   700
+  ]
  },
  {
   "nom": "Lithos",
@@ -558,7 +573,14 @@
    "LithosPro-Black"
   ],
   "regular": "LithosPro-Regular",
-  "texte": "Lithos"
+  "texte": "Lithos",
+  "graisses": [
+   200,
+   300,
+   400,
+   700,
+   900
+  ]
  },
  {
   "nom": "Syntax Lapidar",
@@ -603,7 +625,10 @@
    "SyntaxLapTextLTPro-Rg"
   ],
   "regular": "SyntaxLapTextLTPro-Rg",
-  "texte": "Syntax Lapidar"
+  "texte": "Syntax Lapidar",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Trajan",
@@ -680,7 +705,11 @@
    "TrajanPro-Bold"
   ],
   "regular": "TrajanPro-Regular",
-  "texte": "Trajan"
+  "texte": "Trajan",
+  "graisses": [
+   400,
+   700
+  ]
  },
  {
   "nom": "Humanistika",
@@ -738,7 +767,10 @@
    "Linotype Humanistika Com"
   ],
   "regular": "HumanistikaPro",
-  "texte": "Humanistika"
+  "texte": "Humanistika",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Omnia",
@@ -782,7 +814,10 @@
    "OmniaLTStd"
   ],
   "regular": "OmniaLTStd",
-  "texte": "Omnia"
+  "texte": "Omnia",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Pfeffer Mediaeval",
@@ -825,7 +860,10 @@
    "PfefferMediaeval"
   ],
   "regular": "PfefferMediaeval",
-  "texte": "Pfeffer Mediaeval"
+  "texte": "Pfeffer Mediaeval",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Pompeijana",
@@ -869,7 +907,10 @@
    "PompeijanaLTStd-Roman"
   ],
   "regular": "PompeijanaLTStd-Roman",
-  "texte": "Pompeijana"
+  "texte": "Pompeijana",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Alte Schwabacher D",
@@ -916,7 +957,10 @@
    "AlteSchD"
   ],
   "regular": "AlteSchD",
-  "texte": "Alte Schwabacher D"
+  "texte": "Alte Schwabacher D",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Goudy Text",
@@ -961,7 +1005,10 @@
    "GoudyTextMTStd"
   ],
   "regular": "GoudyTextMTStd",
-  "texte": "Goudy Text"
+  "texte": "Goudy Text",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Pfeffer Simpelgotisch",
@@ -1027,7 +1074,12 @@
    "PfefferSimpelgotisch-Bold"
   ],
   "regular": "PfefferSimpelgotisch",
-  "texte": "Pfeffer Simpelgotisch"
+  "texte": "Pfeffer Simpelgotisch",
+  "graisses": [
+   400,
+   600,
+   700
+  ]
  },
  {
   "nom": "Walbaum Fraktur",
@@ -1074,7 +1126,10 @@
    "WalbaumFra"
   ],
   "regular": "WalbaumFra",
-  "texte": "Walbaum Fraktur"
+  "texte": "Walbaum Fraktur",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Weiss Rundgotisch D",
@@ -1119,7 +1174,10 @@
    "WeissRunD"
   ],
   "regular": "WeissRunD",
-  "texte": "Weiss Rundgotisch D"
+  "texte": "Weiss Rundgotisch D",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Caflisch Script",
@@ -1206,7 +1264,13 @@
    "CaflischScriptPro-Bold"
   ],
   "regular": "CaflischScriptPro-Regular",
-  "texte": "Caflisch Script"
+  "texte": "Caflisch Script",
+  "graisses": [
+   300,
+   400,
+   600,
+   700
+  ]
  },
  {
   "nom": "English 111",
@@ -1283,7 +1347,10 @@
    "English157 BT"
   ],
   "regular": "English157 BT",
-  "texte": "English 111"
+  "texte": "English 111",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Millionaire",
@@ -1359,7 +1426,10 @@
    "Millionaire Italic"
   ],
   "regular": "Millionaire Roman",
-  "texte": "Millionaire"
+  "texte": "Millionaire",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Monaako",
@@ -1406,7 +1476,10 @@
    "Monaako Script"
   ],
   "regular": "Monaako Script",
-  "texte": "Monaako"
+  "texte": "Monaako",
+  "graisses": [
+   700
+  ]
  },
  {
   "nom": "Snell Roundhand",
@@ -1475,7 +1548,12 @@
    "SnellRoundhandLTStd-BlkScr"
   ],
   "regular": "SnellRoundhandLTStd-Scr",
-  "texte": "Snell Roundhand"
+  "texte": "Snell Roundhand",
+  "graisses": [
+   400,
+   700,
+   900
+  ]
  },
  {
   "nom": "Zapfino Extra",
@@ -1536,7 +1614,10 @@
    "ZapfinoForteLTPro"
   ],
   "regular": "ZapfinoForteLTPro",
-  "texte": "Zapfino Extra"
+  "texte": "Zapfino Extra",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Arno",
@@ -1965,7 +2046,13 @@
    "ArnoPro-BoldItalicSubhead"
   ],
   "regular": "ArnoPro-Regular",
-  "texte": "Arno"
+  "texte": "Arno",
+  "graisses": [
+   300,
+   400,
+   600,
+   700
+  ]
  },
  {
   "nom": "Centaur",
@@ -2055,7 +2142,11 @@
    "CentaurMTStd-BoldItalic"
   ],
   "regular": "CentaurMTStd-Regular",
-  "texte": "Centaur"
+  "texte": "Centaur",
+  "graisses": [
+   400,
+   700
+  ]
  },
  {
   "nom": "Jenson",
@@ -2484,7 +2575,13 @@
    "AJensonPro-BoldItSubh"
   ],
   "regular": "AJensonPro-Regular",
-  "texte": "Jenson"
+  "texte": "Jenson",
+  "graisses": [
+   300,
+   400,
+   600,
+   700
+  ]
  },
  {
   "nom": "Lutetia Nova",
@@ -2546,7 +2643,10 @@
    "LutetiaNova-Italic"
   ],
   "regular": "LutetiaNova-Regular",
-  "texte": "Lutetia Nova"
+  "texte": "Lutetia Nova",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Atacama",
@@ -4746,7 +4846,18 @@
    "AtacamaItalic-UltExpBlack"
   ],
   "regular": "Atacama-Regular",
-  "texte": "Atacama"
+  "texte": "Atacama",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Cochin",
@@ -4830,7 +4941,11 @@
    "CochinLTStd-BoldItalic"
   ],
   "regular": "CochinLTStd",
-  "texte": "Cochin"
+  "texte": "Cochin",
+  "graisses": [
+   400,
+   700
+  ]
  },
  {
   "nom": "Estuary",
@@ -4969,7 +5084,13 @@
    "DTLEstuaryTPRO-BlackItalic"
   ],
   "regular": "DTLEstuaryTPRO-Regular",
-  "texte": "Estuary"
+  "texte": "Estuary",
+  "graisses": [
+   400,
+   500,
+   700,
+   900
+  ]
  },
  {
   "nom": "Fedra Serif",
@@ -5303,7 +5424,13 @@
    "FedraSerifBStdBoldItalic"
   ],
   "regular": "FedraSerifAStdBook",
-  "texte": "Fedra Serif"
+  "texte": "Fedra Serif",
+  "graisses": [
+   400,
+   500,
+   600,
+   700
+  ]
  },
  {
   "nom": "Garamond Premier",
@@ -5756,7 +5883,14 @@
    "GaramondPremrPro-BdItSubh"
   ],
   "regular": "GaramondPremrPro",
-  "texte": "Garamond Premier"
+  "texte": "Garamond Premier",
+  "graisses": [
+   300,
+   400,
+   500,
+   600,
+   700
+  ]
  },
  {
   "nom": "Heldane",
@@ -5942,7 +6076,12 @@
    "Heldane Text Bold Italic"
   ],
   "regular": "Heldane Text",
-  "texte": "Heldane"
+  "texte": "Heldane",
+  "graisses": [
+   400,
+   500,
+   700
+  ]
  },
  {
   "nom": "JJannon",
@@ -6180,7 +6319,13 @@
    "JJannon Extrabold Italic"
   ],
   "regular": "JJannon",
-  "texte": "JJannon"
+  "texte": "JJannon",
+  "graisses": [
+   300,
+   400,
+   700,
+   800
+  ]
  },
  {
   "nom": "Lapture",
@@ -6511,7 +6656,12 @@
    "LaptureSubhead-BoldItalic"
   ],
   "regular": "Lapture-Regular",
-  "texte": "Lapture"
+  "texte": "Lapture",
+  "graisses": [
+   400,
+   600,
+   700
+  ]
  },
  {
   "nom": "Minion",
@@ -7323,7 +7473,13 @@
    "MinionPro-BoldItSubh"
   ],
   "regular": "MinionPro-Regular",
-  "texte": "Minion"
+  "texte": "Minion",
+  "graisses": [
+   400,
+   500,
+   600,
+   700
+  ]
  },
  {
   "nom": "Newsreader",
@@ -7865,7 +8021,16 @@
    "Newsreader Text ExBd It"
   ],
   "regular": "Newsreader Text Rg",
-  "texte": "Newsreader"
+  "texte": "Newsreader",
+  "graisses": [
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800
+  ]
  },
  {
   "nom": "Palatino",
@@ -8025,7 +8190,14 @@
    "PalatinoLTStd-BlackItalic"
   ],
   "regular": "PalatinoLTStd-Roman",
-  "texte": "Palatino"
+  "texte": "Palatino",
+  "graisses": [
+   300,
+   400,
+   500,
+   700,
+   900
+  ]
  },
  {
   "nom": "Practice",
@@ -8215,7 +8387,14 @@
    "Practice Black Italic"
   ],
   "regular": "Practice Regular",
-  "texte": "Practice"
+  "texte": "Practice",
+  "graisses": [
+   400,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "TheAntiqua",
@@ -8427,7 +8606,15 @@
    "TheAntiquaB-W9BlackItalic"
   ],
   "regular": "TheAntiquaB-W5Plain",
-  "texte": "TheAntiqua"
+  "texte": "TheAntiqua",
+  "graisses": [
+   300,
+   400,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Tiina",
@@ -8592,7 +8779,14 @@
    "TiinaPro-BoldItalic"
   ],
   "regular": "TiinaPro-Normal",
-  "texte": "Tiina"
+  "texte": "Tiina",
+  "graisses": [
+   300,
+   400,
+   500,
+   600,
+   700
+  ]
  },
  {
   "nom": "Arnhem",
@@ -8877,7 +9071,14 @@
    "Arnhem-BlackItalic"
   ],
   "regular": "Arnhem-Normal",
-  "texte": "Arnhem"
+  "texte": "Arnhem",
+  "graisses": [
+   300,
+   400,
+   600,
+   700,
+   900
+  ]
  },
  {
   "nom": "Atlantique Miami",
@@ -9042,7 +9243,15 @@
    "Atlantique Miami Bold Italic"
   ],
   "regular": "Atlantique Miami Regular",
-  "texte": "Atlantique Miami"
+  "texte": "Atlantique Miami",
+  "graisses": [
+   100,
+   300,
+   400,
+   500,
+   600,
+   700
+  ]
  },
  {
   "nom": "Bradford",
@@ -9421,7 +9630,15 @@
    "Bradford LL TT Black Italic"
   ],
   "regular": "Bradford LL",
-  "texte": "Bradford"
+  "texte": "Bradford",
+  "graisses": [
+   300,
+   400,
+   500,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Caslon 224",
@@ -9553,7 +9770,13 @@
    "Caslon224Std-BlackItalic"
   ],
   "regular": "Caslon224Std-Book",
-  "texte": "Caslon 224"
+  "texte": "Caslon 224",
+  "graisses": [
+   400,
+   500,
+   700,
+   900
+  ]
  },
  {
   "nom": "Charter",
@@ -9668,7 +9891,12 @@
    "CharterITCStd-BlackItalic"
   ],
   "regular": "CharterITCStd-Regular",
-  "texte": "Charter"
+  "texte": "Charter",
+  "graisses": [
+   400,
+   700,
+   900
+  ]
  },
  {
   "nom": "Custodia",
@@ -9856,7 +10084,12 @@
    "Custodia TT Bold Italic"
   ],
   "regular": "Custodia Normal",
-  "texte": "Custodia"
+  "texte": "Custodia",
+  "graisses": [
+   400,
+   600,
+   700
+  ]
  },
  {
   "nom": "Fleischmann",
@@ -10195,7 +10428,12 @@
    "DTLFleischmannTOTCaps-BoldItalic"
   ],
   "regular": "DTLFleischmannDOT-Regular",
-  "texte": "Fleischmann"
+  "texte": "Fleischmann",
+  "graisses": [
+   400,
+   500,
+   700
+  ]
  },
  {
   "nom": "Gradot",
@@ -10297,7 +10535,13 @@
    "Gradot ExtraBold"
   ],
   "regular": "Gradot regular",
-  "texte": "Gradot"
+  "texte": "Gradot",
+  "graisses": [
+   400,
+   500,
+   700,
+   800
+  ]
  },
  {
   "nom": "Ibarra Real Nova",
@@ -10409,7 +10653,13 @@
    "Ibarra Real Nova Bold Italic"
   ],
   "regular": "Ibarra Real Nova Regular",
-  "texte": "Ibarra Real Nova"
+  "texte": "Ibarra Real Nova",
+  "graisses": [
+   400,
+   500,
+   600,
+   700
+  ]
  },
  {
   "nom": "Literata",
@@ -11031,7 +11281,17 @@
    "Literata TT Display Black Italic"
   ],
   "regular": "Literata TT Text Regular",
-  "texte": "Literata"
+  "texte": "Literata",
+  "graisses": [
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Media77",
@@ -11170,7 +11430,13 @@
    "Media77 Bold Italic"
   ],
   "regular": "Media77",
-  "texte": "Media77"
+  "texte": "Media77",
+  "graisses": [
+   300,
+   400,
+   500,
+   700
+  ]
  },
  {
   "nom": "New Baskerville",
@@ -11306,7 +11572,13 @@
    "NewBaskervilleStd-BlackItalic"
   ],
   "regular": "NewBaskervilleStd-Roman",
-  "texte": "New Baskerville"
+  "texte": "New Baskerville",
+  "graisses": [
+   400,
+   600,
+   700,
+   900
+  ]
  },
  {
   "nom": "Publico Text",
@@ -11417,7 +11689,12 @@
    "PublicoText-BoldItalic"
   ],
   "regular": "PublicoText-Roman",
-  "texte": "Publico Text"
+  "texte": "Publico Text",
+  "graisses": [
+   400,
+   600,
+   700
+  ]
  },
  {
   "nom": "Spectral",
@@ -11629,7 +11906,16 @@
    "Spectral ExtraBold Italic"
   ],
   "regular": "Spectral",
-  "texte": "Spectral"
+  "texte": "Spectral",
+  "graisses": [
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800
+  ]
  },
  {
   "nom": "Times New Roman",
@@ -11749,7 +12035,11 @@
    "TimesNewRomanMTStd-BoldIt"
   ],
   "regular": "TimesNewRomanMTStd",
-  "texte": "Times New Roman"
+  "texte": "Times New Roman",
+  "graisses": [
+   400,
+   700
+  ]
  },
  {
   "nom": "Agatha",
@@ -12004,7 +12294,18 @@
    "Agatha-BlackContrast"
   ],
   "regular": "Agatha-Regular",
-  "texte": "Agatha"
+  "texte": "Agatha",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Amazonia",
@@ -13124,7 +13425,18 @@
    "Amazonia-UltraExpandedBlack"
   ],
   "regular": "Amazonia-Regular",
-  "texte": "Amazonia"
+  "texte": "Amazonia",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Bodoni",
@@ -13244,7 +13556,11 @@
    "BodoniStd-BoldItalic"
   ],
   "regular": "BodoniStd",
-  "texte": "Bodoni"
+  "texte": "Bodoni",
+  "graisses": [
+   400,
+   700
+  ]
  },
  {
   "nom": "Didot",
@@ -13348,7 +13664,11 @@
    "DidotLTStd-Bold"
   ],
   "regular": "DidotLTStd-Roman",
-  "texte": "Didot"
+  "texte": "Didot",
+  "graisses": [
+   400,
+   700
+  ]
  },
  {
   "nom": "Didot Elder",
@@ -13476,7 +13796,11 @@
    "Didot Elder Bold Italic"
   ],
   "regular": "Didot Elder Regular",
-  "texte": "Didot Elder"
+  "texte": "Didot Elder",
+  "graisses": [
+   400,
+   700
+  ]
  },
  {
   "nom": "Didot Modern",
@@ -13638,7 +13962,14 @@
    "NN Didot Modern Black Italic"
   ],
   "regular": "NN Didot Modern Regular",
-  "texte": "Didot Modern"
+  "texte": "Didot Modern",
+  "graisses": [
+   300,
+   400,
+   500,
+   700,
+   900
+  ]
  },
  {
   "nom": "Parmigiano Serif",
@@ -14259,7 +14590,15 @@
    "ParmigianoTextStd-BlkIta"
   ],
   "regular": "ParmigianoTextStdReg",
-  "texte": "Parmigiano Serif"
+  "texte": "Parmigiano Serif",
+  "graisses": [
+   100,
+   300,
+   400,
+   500,
+   700,
+   900
+  ]
  },
  {
   "nom": "Walbaum",
@@ -14392,7 +14731,11 @@
    "WalbaumPro-BoldItalic"
   ],
   "regular": "WalbaumPro-Roman",
-  "texte": "Walbaum"
+  "texte": "Walbaum",
+  "graisses": [
+   400,
+   700
+  ]
  },
  {
   "nom": "Chaparral",
@@ -14820,7 +15163,13 @@
    "ChaparralPro-BoldItSubh"
   ],
   "regular": "ChaparralPro-Regular",
-  "texte": "Chaparral"
+  "texte": "Chaparral",
+  "graisses": [
+   300,
+   400,
+   600,
+   700
+  ]
  },
  {
   "nom": "Clarendon Graphic",
@@ -15105,7 +15454,17 @@
    "ClarendonGraphic-BlackIta"
   ],
   "regular": "ClarendonGraphic-Regular",
-  "texte": "Clarendon Graphic"
+  "texte": "Clarendon Graphic",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   900
+  ]
  },
  {
   "nom": "Egyptienne F",
@@ -15189,7 +15548,12 @@
    "EgyptienneFLTStd-Black"
   ],
   "regular": "EgyptienneFLTStd-Roman",
-  "texte": "Egyptienne F"
+  "texte": "Egyptienne F",
+  "graisses": [
+   400,
+   700,
+   900
+  ]
  },
  {
   "nom": "Glypha",
@@ -15345,7 +15709,14 @@
    "GlyphaLTStd-BlackOblique"
   ],
   "regular": "GlyphaLTStd",
-  "texte": "Glypha"
+  "texte": "Glypha",
+  "graisses": [
+   100,
+   300,
+   400,
+   700,
+   900
+  ]
  },
  {
   "nom": "November Slab",
@@ -15607,7 +15978,17 @@
    "November Slab Std Blk Ita"
   ],
   "regular": "November Slab Std Reg",
-  "texte": "November Slab"
+  "texte": "November Slab",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Serifa",
@@ -15715,7 +16096,13 @@
    "SerifaStd-Black"
   ],
   "regular": "SerifaStd-Roman",
-  "texte": "Serifa"
+  "texte": "Serifa",
+  "graisses": [
+   300,
+   400,
+   700,
+   900
+  ]
  },
  {
   "nom": "The Serif",
@@ -15953,7 +16340,16 @@
    "TheSerif Black Italic"
   ],
   "regular": "TheSerif Plain",
-  "texte": "The Serif"
+  "texte": "The Serif",
+  "graisses": [
+   200,
+   300,
+   400,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Aloha",
@@ -16046,7 +16442,18 @@
    "Aloha-Black"
   ],
   "regular": "Aloha-Regular",
-  "texte": "Aloha"
+  "texte": "Aloha",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Alpaga",
@@ -16606,7 +17013,18 @@
    "Alpaga-UltExpExtBlk"
   ],
   "regular": "Alpaga-Regular",
-  "texte": "Alpaga"
+  "texte": "Alpaga",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Courier",
@@ -16687,7 +17105,11 @@
    "CourierStd-BoldOblique"
   ],
   "regular": "CourierStd",
-  "texte": "Courier"
+  "texte": "Courier",
+  "graisses": [
+   500,
+   700
+  ]
  },
  {
   "nom": "Fedra Mono",
@@ -16841,7 +17263,13 @@
    "FedraMonoStd-BoldItalic"
   ],
   "regular": "FedraMonoStd-Book",
-  "texte": "Fedra Mono"
+  "texte": "Fedra Mono",
+  "graisses": [
+   300,
+   400,
+   500,
+   700
+  ]
  },
  {
   "nom": "OCR F",
@@ -16907,7 +17335,12 @@
    "OCRF-Bold"
   ],
   "regular": "OCRF-Light",
-  "texte": "OCR F"
+  "texte": "OCR F",
+  "graisses": [
+   300,
+   400,
+   700
+  ]
  },
  {
   "nom": "Space Mono",
@@ -16992,7 +17425,11 @@
    "Space Mono Bold Italic"
   ],
   "regular": "Space Mono Regular",
-  "texte": "Space Mono"
+  "texte": "Space Mono",
+  "graisses": [
+   400,
+   700
+  ]
  },
  {
   "nom": "The Mix Mono",
@@ -17225,7 +17662,16 @@
    "TheMixMono W9Black Italic"
   ],
   "regular": "TheMixMono W5Regular",
-  "texte": "The Mix Mono"
+  "texte": "The Mix Mono",
+  "graisses": [
+   200,
+   300,
+   400,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Akzidenz Grotesk Next",
@@ -17421,7 +17867,16 @@
    "AkzidGrtskNext-BlackIt"
   ],
   "regular": "AkzidGrtskNext-Regular",
-  "texte": "Akzidenz Grotesk Next"
+  "texte": "Akzidenz Grotesk Next",
+  "graisses": [
+   200,
+   300,
+   400,
+   500,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Cooper Hewitt",
@@ -17625,7 +18080,16 @@
    "CooperHewitt-HeavyItalic"
   ],
   "regular": "CooperHewitt-Book",
-  "texte": "Cooper Hewitt"
+  "texte": "Cooper Hewitt",
+  "graisses": [
+   100,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800
+  ]
  },
  {
   "nom": "Crystal",
@@ -19247,7 +19711,18 @@
    "Crystal-UltExpExtBlkIta"
   ],
   "regular": "Crystal-Regular",
-  "texte": "Crystal"
+  "texte": "Crystal",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Founders Grotesk",
@@ -19525,7 +20000,14 @@
    "Founders Grotesk Text Bold Italic"
   ],
   "regular": "Founders Grotesk",
-  "texte": "Founders Grotesk"
+  "texte": "Founders Grotesk",
+  "graisses": [
+   300,
+   400,
+   500,
+   600,
+   700
+  ]
  },
  {
   "nom": "Franklin Gothic",
@@ -19693,7 +20175,10 @@
    "FranklinGothicMediumC-Italic"
   ],
   "regular": "FranklinGothicStd-Roman",
-  "texte": "Franklin Gothic"
+  "texte": "Franklin Gothic",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Ludwig",
@@ -20553,7 +21038,15 @@
    "Ludwig TT ExtraBlack Italic"
   ],
   "regular": "Ludwig Normal",
-  "texte": "Ludwig"
+  "texte": "Ludwig",
+  "graisses": [
+   100,
+   300,
+   400,
+   600,
+   700,
+   900
+  ]
  },
  {
   "nom": "Allegra",
@@ -20765,7 +21258,15 @@
    "NN Allegra STD Black Italic"
   ],
   "regular": "NN Allegra STD Regular",
-  "texte": "Allegra"
+  "texte": "Allegra",
+  "graisses": [
+   300,
+   400,
+   500,
+   600,
+   700,
+   900
+  ]
  },
  {
   "nom": "Balance",
@@ -20903,7 +21404,13 @@
    "BalancePro-BlackIta"
   ],
   "regular": "BalancePro",
-  "texte": "Balance"
+  "texte": "Balance",
+  "graisses": [
+   300,
+   400,
+   700,
+   900
+  ]
  },
  {
   "nom": "Breeze Sans",
@@ -21064,7 +21571,14 @@
    "BreezeSans Bold"
   ],
   "regular": "BreezeSans",
-  "texte": "Breeze Sans"
+  "texte": "Breeze Sans",
+  "graisses": [
+   100,
+   300,
+   400,
+   500,
+   700
+  ]
  },
  {
   "nom": "Fedra Sans",
@@ -21398,7 +21912,16 @@
    "FedraSansDisStdBlack"
   ],
   "regular": "Fedra Sans Std Book",
-  "texte": "Fedra Sans"
+  "texte": "Fedra Sans",
+  "graisses": [
+   100,
+   300,
+   400,
+   500,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Fira",
@@ -22247,7 +22770,18 @@
    "Fira Sans Ultra Italic"
   ],
   "regular": "Fira Sans",
-  "texte": "Fira"
+  "texte": "Fira",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Frutiger",
@@ -22512,7 +23046,13 @@
    "FrutigerLTPro-ExtraBlkCnIta"
   ],
   "regular": "FrutigerLTPro-Roman",
-  "texte": "Frutiger"
+  "texte": "Frutiger",
+  "graisses": [
+   300,
+   400,
+   700,
+   900
+  ]
  },
  {
   "nom": "Gill Sans",
@@ -22843,7 +23383,14 @@
    "GillSansMTPro-UltraBoldCond"
   ],
   "regular": "GillSansMTStd-Book",
-  "texte": "Gill Sans"
+  "texte": "Gill Sans",
+  "graisses": [
+   300,
+   400,
+   500,
+   700,
+   800
+  ]
  },
  {
   "nom": "Johnston",
@@ -22956,7 +23503,12 @@
    "JohnstonITCStd-BoldItalic"
   ],
   "regular": "JohnstonITCStd-Light",
-  "texte": "Johnston"
+  "texte": "Johnston",
+  "graisses": [
+   300,
+   500,
+   700
+  ]
  },
  {
   "nom": "Moderne",
@@ -23332,7 +23884,14 @@
    "Moderne LL TT Fat Italic"
   ],
   "regular": "Moderne LL",
-  "texte": "Moderne"
+  "texte": "Moderne",
+  "graisses": [
+   300,
+   400,
+   500,
+   700,
+   900
+  ]
  },
  {
   "nom": "NovemberL",
@@ -23595,7 +24154,18 @@
    "November L Black Italic"
   ],
   "regular": "November L Regular",
-  "texte": "NovemberL"
+  "texte": "NovemberL",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Open Sans",
@@ -23877,7 +24447,15 @@
    "Open Sans ExtraBold Italic"
   ],
   "regular": "Open Sans Regular",
-  "texte": "Open Sans"
+  "texte": "Open Sans",
+  "graisses": [
+   300,
+   400,
+   500,
+   600,
+   700,
+   800
+  ]
  },
  {
   "nom": "Ping",
@@ -24355,7 +24933,18 @@
    "Ping Round LCG Black Italic"
   ],
   "regular": "Ping L Regular",
-  "texte": "Ping"
+  "texte": "Ping",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "The Sans",
@@ -24593,7 +25182,16 @@
    "TheSans Black Italic"
   ],
   "regular": "TheSans Plain",
-  "texte": "The Sans"
+  "texte": "The Sans",
+  "graisses": [
+   200,
+   300,
+   400,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Alaska",
@@ -27273,7 +27871,18 @@
    "Alaska-UltExpExtBlkIta"
   ],
   "regular": "Alaska-Regular",
-  "texte": "Alaska"
+  "texte": "Alaska",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Apax",
@@ -27461,7 +28070,14 @@
    "Apax Superbold Italic"
   ],
   "regular": "Apax Regular",
-  "texte": "Apax"
+  "texte": "Apax",
+  "graisses": [
+   100,
+   300,
+   400,
+   500,
+   700
+  ]
  },
  {
   "nom": "Artex",
@@ -28369,7 +28985,15 @@
    "Artex Extended Black Italic"
   ],
   "regular": "Artex Regular",
-  "texte": "Artex"
+  "texte": "Artex",
+  "graisses": [
+   100,
+   300,
+   400,
+   500,
+   700,
+   900
+  ]
  },
  {
   "nom": "Avant Garde Gothic",
@@ -28645,7 +29269,14 @@
    "ITCAvantGardeStd-BoldObl"
   ],
   "regular": "ITCAvantGardeStd-Bk",
-  "texte": "Avant Garde Gothic"
+  "texte": "Avant Garde Gothic",
+  "graisses": [
+   200,
+   400,
+   500,
+   600,
+   700
+  ]
  },
  {
   "nom": "Avenir Next",
@@ -28973,7 +29604,15 @@
    "AvenirNextLTPro-HeavyIt"
   ],
   "regular": "AvenirNextLTPro-Regular",
-  "texte": "Avenir Next"
+  "texte": "Avenir Next",
+  "graisses": [
+   200,
+   400,
+   500,
+   600,
+   700,
+   800
+  ]
  },
  {
   "nom": "Futura",
@@ -29237,7 +29876,14 @@
    "FuturaStd-ExtraBoldOblique"
   ],
   "regular": "FuturaStd-Book",
-  "texte": "Futura"
+  "texte": "Futura",
+  "graisses": [
+   300,
+   400,
+   500,
+   700,
+   800
+  ]
  },
  {
   "nom": "Geograph",
@@ -29414,7 +30060,15 @@
    "Geograph Black Italic"
   ],
   "regular": "Geograph",
-  "texte": "Geograph"
+  "texte": "Geograph",
+  "graisses": [
+   100,
+   300,
+   400,
+   500,
+   700,
+   900
+  ]
  },
  {
   "nom": "Hermes",
@@ -29600,7 +30254,12 @@
    "Hermes Bold Italic"
   ],
   "regular": "Hermes Regular",
-  "texte": "Hermes"
+  "texte": "Hermes",
+  "graisses": [
+   300,
+   400,
+   700
+  ]
  },
  {
   "nom": "Supreme",
@@ -30026,7 +30685,15 @@
    "Supreme LL TT Black Italic"
   ],
   "regular": "Supreme LL",
-  "texte": "Supreme"
+  "texte": "Supreme",
+  "graisses": [
+   100,
+   300,
+   400,
+   500,
+   700,
+   900
+  ]
  },
  {
   "nom": "Antarctica",
@@ -33233,7 +33900,18 @@
    "Antarctica-UltExpExtBlkIta"
   ],
   "regular": "Antarctica-Regular",
-  "texte": "Antarctica"
+  "texte": "Antarctica",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Antique Legacy",
@@ -33445,7 +34123,15 @@
    "AntiqueLegacy-BoldItalic"
   ],
   "regular": "AntiqueLegacy-Regular",
-  "texte": "Antique Legacy"
+  "texte": "Antique Legacy",
+  "graisses": [
+   100,
+   300,
+   400,
+   500,
+   600,
+   700
+  ]
  },
  {
   "nom": "Atlas Grotesk",
@@ -33630,7 +34316,15 @@
    "AtlasGrotesk-BlackItalic"
   ],
   "regular": "AtlasGrotesk-Regular",
-  "texte": "Atlas Grotesk"
+  "texte": "Atlas Grotesk",
+  "graisses": [
+   100,
+   300,
+   400,
+   500,
+   700,
+   900
+  ]
  },
  {
   "nom": "Baikal",
@@ -35252,7 +35946,18 @@
    "Baikal-UltExpExtBlkIta"
   ],
   "regular": "Baikal-Regular",
-  "texte": "Baikal"
+  "texte": "Baikal",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Helvetica Neue",
@@ -35901,7 +36606,17 @@
    "HelveticaNeueLTPro-BlkExO"
   ],
   "regular": "HelveticaNeueLTPro-Roman",
-  "texte": "Helvetica Neue"
+  "texte": "Helvetica Neue",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Plain",
@@ -36232,7 +36947,17 @@
    "Plain Super Italic"
   ],
   "regular": "Plain",
-  "texte": "Plain"
+  "texte": "Plain",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Public Sans",
@@ -36490,7 +37215,18 @@
    "Public Sans Black Italic"
   ],
   "regular": "Public Sans Regular",
-  "texte": "Public Sans"
+  "texte": "Public Sans",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Unica77",
@@ -36866,7 +37602,15 @@
    "Unica 77 LL TT ExtraBlack Italic"
   ],
   "regular": "Unica 77 LL",
-  "texte": "Unica77"
+  "texte": "Unica77",
+  "graisses": [
+   100,
+   300,
+   400,
+   500,
+   700,
+   900
+  ]
  },
  {
   "nom": "Univers",
@@ -37214,7 +37958,13 @@
    "UniversLTStd-XBlackExObl"
   ],
   "regular": "UniversLTStd",
-  "texte": "Univers"
+  "texte": "Univers",
+  "graisses": [
+   300,
+   400,
+   700,
+   900
+  ]
  },
  {
   "nom": "Africa",
@@ -37283,7 +38033,10 @@
    "Africa-Rainfall"
   ],
   "regular": "Africa-Cliff",
-  "texte": "Africa"
+  "texte": "Africa",
+  "graisses": [
+   900
+  ]
  },
  {
   "nom": "Angela",
@@ -37328,7 +38081,10 @@
    "Angela-BlackUltraCondensed"
   ],
   "regular": "Angela-BlackUltraCondensed",
-  "texte": "Angela"
+  "texte": "Angela",
+  "graisses": [
+   900
+  ]
  },
  {
   "nom": "Armada",
@@ -37412,7 +38168,15 @@
    "Armada-ExtraBlack"
   ],
   "regular": "Armada-Regular",
-  "texte": "Armada"
+  "texte": "Armada",
+  "graisses": [
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Azaka",
@@ -37578,7 +38342,18 @@
    "Azaka-ExtraBlack"
   ],
   "regular": "Azaka-Regular",
-  "texte": "Azaka"
+  "texte": "Azaka",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Azteca",
@@ -37645,7 +38420,11 @@
    "Azteca-Text"
   ],
   "regular": "Azteca-Text",
-  "texte": "Azteca"
+  "texte": "Azteca",
+  "graisses": [
+   400,
+   900
+  ]
  },
  {
   "nom": "Dominicale",
@@ -37698,7 +38477,10 @@
    "Dominicale Alpha"
   ],
   "regular": "Dominicale Alpha",
-  "texte": "Dominicale"
+  "texte": "Dominicale",
+  "graisses": [
+   600
+  ]
  },
  {
   "nom": "Fraunces",
@@ -39027,7 +39809,18 @@
    "Fraunces 9pt SuperSoft Black Italic"
   ],
   "regular": "Fraunces 9pt Regular",
-  "texte": "Fraunces"
+  "texte": "Fraunces",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Oddity",
@@ -40646,7 +41439,18 @@
    "Oddity-UltExpExtBlkIta"
   ],
   "regular": "Oddity-Regular",
-  "texte": "Oddity"
+  "texte": "Oddity",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Ruder Plakat",
@@ -40694,7 +41498,10 @@
    "Ruder Plakat LL VIP Reg 500"
   ],
   "regular": "Ruder Plakat LL VIP Reg 500",
-  "texte": "Ruder Plakat"
+  "texte": "Ruder Plakat",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Stardust",
@@ -42313,7 +43120,18 @@
    "Stardust-UltExpExtBlkIta"
   ],
   "regular": "Stardust-Regular",
-  "texte": "Stardust"
+  "texte": "Stardust",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Fedra",
@@ -43059,7 +43877,17 @@
    "FedraSerifBStdBoldItalic"
   ],
   "regular": "Fedra Sans Std Book",
-  "texte": "Fedra"
+  "texte": "Fedra",
+  "graisses": [
+   100,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "IBM Plex",
@@ -43864,7 +44692,16 @@
    "IBM Plex Serif Bold Italic"
   ],
   "regular": "IBM Plex Sans",
-  "texte": "IBM Plex"
+  "texte": "IBM Plex",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700
+  ]
  },
  {
   "nom": "November",
@@ -44347,7 +45184,18 @@
    "November L Black Italic"
   ],
   "regular": "November L Regular",
-  "texte": "November"
+  "texte": "November",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Red Hat",
@@ -44695,7 +45543,16 @@
    "Red Hat Text Bold Italic"
   ],
   "regular": "Red Hat Text Regular",
-  "texte": "Red Hat"
+  "texte": "Red Hat",
+  "graisses": [
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Roboto",
@@ -45110,7 +45967,18 @@
    "Roboto Slab Black"
   ],
   "regular": "Roboto",
-  "texte": "Roboto"
+  "texte": "Roboto",
+  "graisses": [
+   100,
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Source",
@@ -46185,7 +47053,17 @@
    "Source Serif 4 Subhead Black Italic"
   ],
   "regular": "Source Sans 3",
-  "texte": "Source"
+  "texte": "Source",
+  "graisses": [
+   200,
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "Thesis",
@@ -47174,7 +48052,16 @@
    "TheSerif Black Italic"
   ],
   "regular": "TheMix Plain",
-  "texte": "Thesis"
+  "texte": "Thesis",
+  "graisses": [
+   200,
+   300,
+   400,
+   600,
+   700,
+   800,
+   900
+  ]
  },
  {
   "nom": "European Pi",
@@ -47250,7 +48137,10 @@
    "EuropeanPiStd-4"
   ],
   "regular": "EuropeanPiStd-1",
-  "texte": "     •⌕①"
+  "texte": "     •⌕①",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Mathematical Pi",
@@ -47290,7 +48180,10 @@
    "MathematicalPiLTStd"
   ],
   "regular": "MathematicalPiLTStd",
-  "texte": "()+<=>[]"
+  "texte": "()+<=>[]",
+  "graisses": [
+   400
+  ]
  },
  {
   "nom": "Zapf Dingbats",
@@ -47330,6 +48223,9 @@
    "ZapfDingbatsStd"
   ],
   "regular": "ZapfDingbatsStd",
-  "texte": "  •→↔↕①②"
+  "texte": "  •→↔↕①②",
+  "graisses": [
+   500
+  ]
  }
 ]

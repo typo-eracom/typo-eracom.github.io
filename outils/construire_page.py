@@ -39,14 +39,15 @@ SECTIONS = [
     ("support", "Support", [("support", "Support")]),
 ]
 
-ORDRE = ["é_Cla_Hst", "é_Cla_Squ", "é_Cla_Gra", "é_Cla_Env", "é_For", "é_Lic", "é_Set", "é_Fdr", "é_OT"]
+ORDRE = ["é_Cla_Hst", "é_Cla_Squ", "é_Cla_Gra", "é_Cla_Env", "é_For", "é_Lic", "é_Set", "é_Fdr", "é_OT", "é_Cou"]
 TITRES = {"é_Cla_Hst": "Classification historique", "é_Cla_Squ": "Squelette", "é_Cla_Gra": "Graisse", "é_Cla_Env": "Enveloppe",
-          "é_For": "Format", "é_Lic": "Licence", "é_Set": "Jeu de caractères", "é_Fdr": "Fonderie", "é_OT": "OpenType"}
+          "é_For": "Format", "é_Lic": "Licence", "é_Set": "Jeu de caractères", "é_Fdr": "Fonderie", "é_OT": "OpenType", "é_Cou": "Coupe"}
 
 TEMPLATE = open(os.path.join(ROOT, "outils", "modele.html")).read()
 pages = "".join(section(*s) for s in SECTIONS)
 menu = "".join(f'<a href="#{sid}">{t}</a>' for sid, t, _ in SECTIONS)
 out = (TEMPLATE.replace("{{MENU}}", menu).replace("{{PAGES}}", pages)
-       .replace("{{GROUPES}}", json.dumps([[g, TITRES[g]] for g in ORDRE], ensure_ascii=False)))
+       .replace("{{GROUPES}}", json.dumps([[g, TITRES[g]] for g in ORDRE], ensure_ascii=False))
+       .replace("{{VERSION}}", __import__("hashlib").sha1(open(os.path.join(ROOT, "typotheque", "familles.json"), "rb").read()).hexdigest()[:8]))
 open(os.path.join(ROOT, "index.html"), "w").write(out)
 print("index.html :", len(out), "octets")
