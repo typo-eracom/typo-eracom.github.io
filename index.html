@@ -28,7 +28,7 @@ main{padding:0 24px 16px}
 #propositions li{display:flex;gap:12px;padding:4px 8px;cursor:pointer}
 #propositions li .n{margin-left:auto}
 #propositions li:hover,#propositions li.sel{background:#c8c8c8}
-#calque span{background-image:linear-gradient(#000,#000),linear-gradient(#000,#000),linear-gradient(#000,#000),linear-gradient(#000,#000),linear-gradient(#000,#000),linear-gradient(#000,#000),linear-gradient(#000,#000),linear-gradient(#000,#000),linear-gradient(90deg,#000 6px,transparent 6px),linear-gradient(90deg,#000 6px,transparent 6px),linear-gradient(#000 6px,transparent 6px),linear-gradient(#000 6px,transparent 6px);background-size:6px 1px,6px 1px,6px 1px,6px 1px,1px 6px,1px 6px,1px 6px,1px 6px,9px 1px,9px 1px,1px 9px,1px 9px;background-position:0 0,100% 0,0 100%,100% 100%,0 0,100% 0,0 100%,100% 100%,calc(50% + 1.5px) 0,calc(50% + 1.5px) 100%,0 calc(50% + 1.5px),100% calc(50% + 1.5px);background-repeat:no-repeat,no-repeat,no-repeat,no-repeat,no-repeat,no-repeat,no-repeat,no-repeat,repeat-x,repeat-x,repeat-y,repeat-y;padding:0 2px;margin:0 -2px}
+#calque span{background-repeat:no-repeat;background-size:100% 100%;padding:0 2px;margin:0 -2px}
 #filtres .boutons{display:flex;gap:12px;white-space:nowrap}
 #filtres button{font:inherit;background:#fff;border:1px solid #000;padding:4px 10px;cursor:pointer;color:#000}
 #filtres button:hover,#filtres button:active{background-color:#c8c8c8;color:#000}
@@ -36,7 +36,7 @@ main{padding:0 24px 16px}
 #compte{justify-self:end;border:1px solid #000;padding:4px 10px;white-space:nowrap}
 #actifs{display:flex;gap:12px;flex-wrap:wrap;grid-column:1/-1}
 #actifs:empty{display:none}
-#actifs button.tag{border-color:transparent;background-image:linear-gradient(#000,#000),linear-gradient(#000,#000),linear-gradient(#000,#000),linear-gradient(#000,#000),linear-gradient(#000,#000),linear-gradient(#000,#000),linear-gradient(#000,#000),linear-gradient(#000,#000),linear-gradient(90deg,#000 6px,transparent 6px),linear-gradient(90deg,#000 6px,transparent 6px),linear-gradient(#000 6px,transparent 6px),linear-gradient(#000 6px,transparent 6px);background-size:6px 1px,6px 1px,6px 1px,6px 1px,1px 6px,1px 6px,1px 6px,1px 6px,9px 1px,9px 1px,1px 9px,1px 9px;background-position:0 0,100% 0,0 100%,100% 100%,0 0,100% 0,0 100%,100% 100%,calc(50% + 1.5px) 0,calc(50% + 1.5px) 100%,0 calc(50% + 1.5px),100% calc(50% + 1.5px);background-repeat:no-repeat,no-repeat,no-repeat,no-repeat,no-repeat,no-repeat,no-repeat,no-repeat,repeat-x,repeat-x,repeat-y,repeat-y;background-origin:border-box}
+#actifs button.tag{border-color:transparent;background-repeat:no-repeat;background-size:100% 100%;background-origin:border-box;background-clip:border-box}
 #panneau{position:fixed;left:0;right:0;bottom:0;top:var(--haut,120px);z-index:9;background:#fff;padding:20px 24px 40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-content:start;gap:24px 32px;overflow-y:auto;overscroll-behavior:contain}
 body.filtres-ouverts{overflow:hidden}
 #panneau[hidden]{display:none}
@@ -668,6 +668,7 @@ function filtrer() {
     const b = document.createElement("button"); b.className = "tag"; b.textContent = (GROUPES.find(([g]) => g === groupe(t)) || [,""])[1] + "\u202f: " + valeur(t) + " ×"; b.onclick = () => basculer(t); actifs.append(b);
   }
   if (etat.size) { const r = document.createElement("button"); r.textContent = "Tout effacer"; r.onclick = toutEffacer; actifs.prepend(r); }
+  actifs.querySelectorAll("button.tag").forEach(pointilles);
 }
 // charge les SVG au moment où ils apparaissent à l'écran
 const vue = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return;
@@ -701,6 +702,20 @@ function trouve(f) {
   const m = index(f);
   return v.split(/\s+/).every(q => m.some(w => w.startsWith(q)));
 }
+// pointillés « à la Illustrator » : un tiret plié dans chaque angle, blancs répartis sur chaque côté
+const TIRET = 6, BLANC = 3;
+function pointilles(el) {
+  const r = el.getBoundingClientRect(), w = Math.round(r.width), h = Math.round(r.height); if (!w || !h) return;
+  const d = TIRET, a = d / 2, rects = [];
+  const cote = (L, seg) => { const M = L - d, k = Math.max(0, Math.round((M - BLANC) / (d + BLANC))), g = (M - k * d) / (k + 1);
+    seg(0, a); for (let i = 0; i < k; i++) seg(a + g + i * (d + g), d); seg(L - a, a); };
+  cote(w, (x, l) => rects.push([x, 0, l, 1], [x, h - 1, l, 1]));
+  cote(h, (y, l) => rects.push([0, y, 1, l], [w - 1, y, 1, l]));
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" shape-rendering="crispEdges">${rects.map(([x, y, rw, rh]) => `<rect x="${x.toFixed(2)}" y="${y.toFixed(2)}" width="${rw.toFixed(2)}" height="${rh.toFixed(2)}"/>`).join("")}</svg>`;
+  el.style.backgroundImage = `url("data:image/svg+xml,${encodeURIComponent(svg)}")`;
+}
+const toutPointiller = () => document.querySelectorAll("#actifs button.tag, #calque span").forEach(pointilles);
+addEventListener("resize", toutPointiller);
 function basculer(t) { etat.has(t) ? etat.delete(t) : etat.add(t); filtrer(); }
 
 function construire() {
@@ -787,7 +802,7 @@ function texteLibre() {
 function calque() {
   const v = document.getElementById("recherche").value, c = document.getElementById("calque"); c.innerHTML = "";
   let i = 0; for (const r of reconnus()) { c.append(v.slice(i, r.d)); const s = document.createElement("span"); s.textContent = v.slice(r.d, r.f); c.append(s); i = r.f; }
-  c.append(v.slice(i)); c.scrollLeft = document.getElementById("recherche").scrollLeft;
+  c.append(v.slice(i)); c.scrollLeft = document.getElementById("recherche").scrollLeft; c.querySelectorAll("span").forEach(pointilles);
 }
 const champ = document.getElementById("recherche"), props = document.getElementById("propositions");
 let entrees = null, choix = [], sel = -1;
