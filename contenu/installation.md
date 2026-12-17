@@ -51,9 +51,9 @@ Macintosh HD > Library > Application Support > Adobe > Fonts
 ### Activer dans Adobe Creative Suite
 
 1. Une fois la de police sélectionnée dans Font Goggles
-2. Clic droit > Révéler le fichier font de le Finder (Reveal font file in finder)
-3. Fichier font > Clic droit > Copier
-4. Dans le dossier `Fonts` de Adobe > Clic droit > Coller (uniquement les `OTF`, surtout pas plusieurs formats du même fichier fonte)
+2. `Clic droit` > `Révéler le fichier font de le Finder` (`Reveal font file in finder`)
+3. `Fichier font` > `Clic droit` > `Copier`
+4. Dans le dossier `Fonts` de Adobe > `Clic droit` > `Coller` (uniquement les `OTF`, surtout pas plusieurs formats du même fichier fonte)
 5. La police est immédiatement disponible dans toutes les applications de la Suite Adobe
 6. Quand vous ne l’utilisez plus, supprimez-la du dossier `Fonts` de Adobe (mais garder les originaux dans le dossier typothèque jusqu'à la fin du cursus)
 
