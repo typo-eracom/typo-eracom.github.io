@@ -100,6 +100,10 @@ body{overflow-x:clip}
 .page article ol{counter-reset:n}
 .page article li{position:relative;padding-left:1.2em}
 .page article ol > li{padding-left:32px;counter-increment:n}
+/* Charte : points numérotés 1.1, 1.2… au tab des listes numérotées */
+.page article ul.num-sec > li{padding-left:32px}
+.page article ul.num-sec > li::before{display:none}
+.page article ul.num-sec .n{position:absolute;left:0;top:0}
 .page article ul > li::before{content:"";position:absolute;left:0;top:10px;width:8px;height:8px;border-radius:50%;background:#000}
 #support-journal ul > li::before{top:8px;width:6px;height:6px}
 /* chiffre centré : la boîte est rognée à la hauteur des capitales (text-box), puis 6 px au-dessus et en dessous dans un cercle de 22 px */

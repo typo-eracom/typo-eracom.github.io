@@ -66,6 +66,14 @@ def section(sid):
     morceaux = re.split(r"<h2>(.*?)</h2>", md(sid))
     intro, paires = morceaux[0].strip(), list(zip(morceaux[1::2], morceaux[2::2]))
     ents = [(f"{sid}-{slug(x)}", x) for x, _ in paires]
+    if sid == "charte":
+        # Charte : les points de chaque partie sont numérotés 1.1, 1.2… (le sommaire reste 1, 2, 3)
+        def sous(i, c):
+            n = iter(range(1, 999))
+            c = re.sub(r"<ul>", '<ul class="num-sec">', c)
+            return re.sub(r'(<ul class="num-sec">\s*(?:<li>.*?</li>\s*)+</ul>)',
+                          lambda m: re.sub(r"<li>", lambda _: f'<li><span class="n">{i}.{next(n)}</span>', m[1]), c, flags=re.S)
+        paires = [(x, sous(i, c)) for i, (x, c) in enumerate(paires, 1)]
     nav = "".join(f'<a href="#{a}">{i}. {x}</a>' for i, (a, x) in enumerate(ents, 1)) if len(ents) > 1 else ""
     body = (f'<article id="{sid}-intro">{notes(intro)}</article>' if intro else "") + "".join(
         f'<article id="{a}"><h2><span class="num">{i}.</span>{x}</h2>{notes(c)}</article>' for i, ((a, x), (_, c)) in enumerate(zip(ents, paires), 1))
