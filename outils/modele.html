@@ -156,7 +156,9 @@ body{overflow-x:clip}
 .page pre a{color:inherit;text-decoration:none}
 .page pre a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .page pre code{display:block;font:inherit}
-.page code{font-family:Menlo,Monaco,monospace;font-size:16px}
+.page code{font-family:Menlo,Monaco,monospace;font-size:14px}
+/* code en ligne (`texte` dans le .md) : mono sur fond gris clair, comme les blocs code */
+.page :not(pre) > code{background:#f0f0f0;padding:1px 4px}
 @media (max-width:700px){header{gap:12px}#filtres{top:88px;grid-template-columns:1fr}#compte{justify-self:start}.entete{height:72px}.entete .meta{display:none}}
 .entete img,.aa svg{-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
 </style>
