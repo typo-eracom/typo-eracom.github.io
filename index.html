@@ -94,6 +94,13 @@ body{overflow-x:clip}
 .page article > :last-child,.page article > :last-child > li:last-child,.page article > :last-child > li:last-child > :last-child{margin-bottom:0}
 .page article:last-child{border-bottom:0}
 .page h3[id]{scroll-margin-top:84px}
+/* listes : puce ou numéro au bord gauche de la colonne, espace puce–texte doublé */
+.page article ul,.page article ol{list-style:none;padding-left:0}
+.page article ol{counter-reset:n}
+.page article li{position:relative;padding-left:1.2em}
+.page article ol > li{padding-left:1.7em;counter-increment:n}
+.page article ul > li::before{content:"•";position:absolute;left:0}
+.page article ol > li::before{content:counter(n) ".";position:absolute;left:0}
 /* dans le texte courant, la mise en évidence se fait en italique, pas en gras */
 .page article strong,.page article b{font-weight:400;font-style:italic}
 /* Journal : tout le contenu en petite taille (14/18), sauf le titre */
