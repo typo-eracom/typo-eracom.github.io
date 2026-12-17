@@ -106,6 +106,8 @@ body{overflow-x:clip}
 /* dans le texte courant, la mise en évidence se fait en italique, pas en gras */
 .page article strong,.page article b{font-weight:400;font-style:italic}
 #support-log p > strong:only-child{font-style:normal}
+/* pas de légende sous les images */
+.page table:has(img) tbody{display:none}
 /* notes dans la colonne de droite, petite taille, collantes le long de leur sous-partie */
 .avec-notes{position:relative}
 .avec-notes > .notes{position:absolute;top:0;bottom:0;left:calc(100% + 24px);width:min(300px,calc((100vw - 980px) / 2 - 48px))}
