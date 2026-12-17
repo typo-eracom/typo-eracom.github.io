@@ -1,0 +1,11 @@
+#!/bin/sh
+# Sécurité : n'envoie jamais la branche locale refonte-2026 (son historique contient d'anciens fichiers
+# qu'on ne doit pas publier). Seule main part sur GitHub.
+while read local_ref local_sha remote_ref remote_sha; do
+  case "$local_ref" in
+    refs/heads/refonte-2026*)
+      echo "✗ Refusé : la branche refonte-2026 ne doit jamais être publiée. Travaille sur main."
+      exit 1;;
+  esac
+done
+exit 0

@@ -1,0 +1,28 @@
+#!/bin/sh
+# Régénère index.html quand un texte (contenu/*.md) ou la mise en page (outils/modele.html,
+# outils/construire_page.py) fait partie du commit, et l'ajoute au commit.
+# Installé par : git config core.hooksPath outils/hooks
+set -e
+cd "$(git rev-parse --show-toplevel)"
+
+if ! git diff --cached --name-only | grep -qE '^(contenu/.*\.md|outils/modele\.html|outils/construire_page\.py)$'; then
+  exit 0
+fi
+
+VENV="outils/.venv"
+if [ ! -x "$VENV/bin/python" ]; then
+  echo "→ Première fois : installation de Python + markdown dans $VENV…"
+  PY=""
+  for p in /opt/homebrew/bin/python3 /usr/local/bin/python3 python3 /usr/bin/python3; do
+    if command -v "$p" >/dev/null 2>&1; then PY="$p"; break; fi
+  done
+  [ -n "$PY" ] || { echo "✗ Python 3 introuvable."; exit 1; }
+  "$PY" -m venv "$VENV"
+  if ! "$VENV/bin/python" -m pip install -q --disable-pip-version-check "markdown>=3.5"; then
+    rm -rf "$VENV"; echo "✗ Installation de markdown impossible (connexion internet ?)."; exit 1
+  fi
+fi
+
+echo "→ Régénération de index.html…"
+"$VENV/bin/python" -I outils/construire_page.py
+git add index.html
