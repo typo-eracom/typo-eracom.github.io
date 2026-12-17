@@ -34,7 +34,10 @@ main{padding:0 24px 16px}
 #filtres button:hover,#filtres button:active{background-color:#ff6e1e;color:#000}
 #filtres button[aria-expanded=true]{background:#ff6e1e;color:#000;border-color:#000}
 #compte{justify-self:end;box-sizing:border-box;height:38px;font-size:14px;line-height:18px;display:flex;align-items:center;border:1px solid #000;padding:0 9px;white-space:nowrap}
-#actifs{display:flex;gap:12px;flex-wrap:wrap;grid-column:1/-1}
+/* filtres actifs : une seule ligne qui défile, sans jamais élargir la barre (contain:inline-size) */
+#actifs{display:flex;gap:12px;flex-wrap:nowrap;grid-column:1/-1;min-width:0;contain:inline-size;overflow-x:auto;scrollbar-width:none}
+#actifs::-webkit-scrollbar{display:none}
+#actifs > *{flex:none}
 #actifs:empty{display:none}
 #actifs button.tag{border-color:transparent;background-repeat:no-repeat;background-size:100% 100%;background-origin:border-box;background-clip:border-box}
 #panneau{position:fixed;left:0;right:0;bottom:0;top:var(--haut,120px);z-index:9;background:#fff;padding:20px 24px 40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-content:start;gap:24px 32px;overflow-y:auto;overscroll-behavior:contain}
