@@ -3,7 +3,7 @@
 Assurez-vous de supprimer tous les fichiers sources issus d’une installation précédente. Pour ce faire, rechercher dans le Finder tous les fichiers portant un tag qui commence par *é_Typo_v*, les sélectionner, puis les mettre à la corbeille et vider la corbeille.
 
 :::
-Voir [Désinstallation](#installation-desinstallation)
+Voir [processus de désinstallation](#installation-desinstallation).
 :::
 
 ## Télécgargement
