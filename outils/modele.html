@@ -104,9 +104,10 @@ body{overflow-x:clip}
 /* dans le texte courant, la mise en évidence se fait en italique, pas en gras */
 .page article strong,.page article b{font-weight:400;font-style:italic}
 #support-log p > strong:only-child{font-style:normal}
+/* texte courant : aucun espace avant ou après les paragraphes, intertitres et listes, juste un retour à la ligne */
+.page article p,.page article h3,.page article h4,.page article ul,.page article ol{margin-top:0;margin-bottom:0}
 /* Journal : tout le contenu en petite taille (14/18), sauf le titre */
 #support-log > :not(h2),#support-log > :not(h2) *{font-size:14px;line-height:18px}
-#support-log h3{margin:18px 0 4px}
 .page h2{font-size:31px;font-weight:700;margin:0 0 28px;line-height:36px}
 .page h2 + *{margin-top:0 !important}
 .page h3{font-size:20px;line-height:27px;font-weight:700;margin:27px 0 8px}
