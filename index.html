@@ -159,6 +159,8 @@ body{overflow-x:clip}
 .page code{font-family:Menlo,Monaco,monospace;font-size:14px}
 /* code en ligne (`texte` dans le .md) : mono sur fond gris clair, comme les blocs code */
 .page :not(pre) > code{background:#ffe2d2;padding:1px 4px}
+/* dans le texte en petite taille (notes, tableaux, journal) : mono à 12 px, même rapport que 14 px dans le texte courant de 17 px */
+.page .note code,.page table:not(:has(img)) code,#support-journal code{font-size:12px}
 @media (max-width:700px){header{gap:12px}#filtres{top:88px;grid-template-columns:1fr}#compte{justify-self:start}.entete{height:72px}.entete .meta{display:none}}
 .entete img,.aa svg{-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
 </style>
