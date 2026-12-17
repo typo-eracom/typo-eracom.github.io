@@ -1,7 +1,7 @@
 ## Prérequis
 
-**Assurez-vous de supprimer tous les fichiers sources issus d’une installation précédente. Pour ce faire, rechercher dans le Finder tous les fichiers portant un tag qui commence par *é_Typo_v*, les sélectionner, puis les mettre à la corbeille (voir [Désinstallation](#installation-desinstallation)).**
-
+Assurez-vous de supprimer tous les fichiers sources issus d’une installation précédente. Pour ce faire, rechercher dans le Finder tous les fichiers portant un tag qui commence par *é_Typo_v*, les sélectionner, puis les mettre à la corbeille.
+> voir [Désinstallation](#installation-desinstallation)
 
 ## Installation
 
@@ -59,9 +59,9 @@ Macintosh HD > Library > Application Support > Adobe > Fonts
 
 ### Activer dans Figma
 
-**Attention: n'installer que les fontes utilisées pour un projet figma de cette manière (surtout pas l'entier de la typothèque)**
+> Attention: n'installer que les fontes utilisées pour un projet figma de cette manière (surtout pas l'entier de la typothèque)
 
-**Attention: si des fontes sont installées via le *Livre des Polices*, il ne faut pas les installer à double via le dossier *Fonts* de Adobe**
+> Attention: si des fontes sont installées via le *Livre des Polices*, il ne faut pas les installer à double via le dossier *Fonts* de Adobe
 
 1. Une fois la / les familles de polices sélectionnées dans Font Goggles
 2. Glisser le dossier dans l'application *Livre des Polices*
