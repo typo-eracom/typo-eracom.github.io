@@ -103,6 +103,7 @@ body{overflow-x:clip}
 .page article ol > li::before{content:counter(n) ".";position:absolute;left:0}
 /* dans le texte courant, la mise en évidence se fait en italique, pas en gras */
 .page article strong,.page article b{font-weight:400;font-style:italic}
+#support-log p > strong:only-child{font-style:normal}
 /* Journal : tout le contenu en petite taille (14/18), sauf le titre */
 #support-log > :not(h2),#support-log > :not(h2) *{font-size:14px;line-height:18px}
 #support-log h3{margin:18px 0 4px}
