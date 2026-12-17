@@ -13,7 +13,7 @@ header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid 
 header .titre{font-weight:700;text-decoration:none;margin-right:auto}
 header .titre:hover span{color:#ff6e1e}
 header nav{display:flex;gap:24px;flex-wrap:wrap}
-header nav a{text-decoration:none}
+header nav a{text-decoration:none;font-size:17px}
 header nav a.actif{font-style:italic}
 main{padding:0 24px 16px}
 /* Typothèque */
@@ -79,7 +79,7 @@ body.filtres-ouverts{overflow:hidden}
 .tags .g:hover button,.tags .g.on button{color:#000}
 /* Pages de texte */
 /* colonne de texte de 980 px ; sommaire numéroté dans la marge de gauche, petite taille (14/18 comme les tags), qui reste visible */
-.page{font-size:20px;padding-top:0;display:grid;grid-template-columns:1fr min(980px,100%) 1fr;column-gap:24px;align-items:start}
+.page{font-size:17px;line-height:23px;padding-top:0;display:grid;grid-template-columns:1fr min(980px,100%) 1fr;column-gap:24px;align-items:start}
 .page[hidden]{display:none}
 .page nav.sous{grid-column:1;grid-row:1/span 50;position:sticky;top:var(--haut-entete,57px);display:flex;flex-direction:column;align-items:flex-start;font-size:14px;line-height:18px;padding:28px 0}
 .page nav.sous a{text-decoration:none}
@@ -99,10 +99,10 @@ body{overflow-x:clip}
 .page article ol{counter-reset:n}
 .page article li{position:relative;padding-left:1.2em}
 .page article ol > li{padding-left:39px;counter-increment:n}
-.page article ul > li::before{content:"";position:absolute;left:0;top:12px;width:8px;height:8px;border-radius:50%;background:#000}
+.page article ul > li::before{content:"";position:absolute;left:0;top:10px;width:8px;height:8px;border-radius:50%;background:#000}
 #support-log ul > li::before{top:8px;width:6px;height:6px}
 /* chiffre centré : la boîte est rognée à la hauteur des capitales (text-box), puis 6 px au-dessus et en dessous dans un cercle de 22 px */
-.page article ol > li::before{content:counter(n);position:absolute;left:0;top:3px;box-sizing:border-box;width:22px;height:22px;padding-top:6px;border-radius:50%;background:#000;color:#fff;font-size:14px;line-height:10px;text-box:trim-both cap alphabetic;text-align:center;font-variant-numeric:tabular-nums;font-style:normal;font-weight:400}
+.page article ol > li::before{content:counter(n);position:absolute;left:0;top:1px;box-sizing:border-box;width:22px;height:22px;padding-top:6px;border-radius:50%;background:#000;color:#fff;font-size:14px;line-height:10px;text-box:trim-both cap alphabetic;text-align:center;font-variant-numeric:tabular-nums;font-style:normal;font-weight:400}
 /* dans le texte courant, la mise en évidence se fait en italique, pas en gras */
 .page article strong,.page article b{font-weight:400;font-style:italic}
 #support-log p > strong:only-child{font-style:normal}
@@ -114,19 +114,19 @@ body{overflow-x:clip}
 .avec-notes .pile{position:sticky;top:85px;display:flex;flex-direction:column;gap:18px}
 .note{font-size:14px;line-height:18px}
 .note *{font-size:inherit;line-height:inherit}
-@media (max-width:1400px){.avec-notes > .notes{position:static;width:auto;margin-bottom:27px}.avec-notes .pile{position:static}}
+@media (max-width:1400px){.avec-notes > .notes{position:static;width:auto;margin-bottom:23px}.avec-notes .pile{position:static}}
 /* texte courant : aucun espace avant ou après les paragraphes, intertitres et listes, juste un retour à la ligne */
 .page article p,.page article h3,.page article h4,.page article ul,.page article ol{margin-top:0;margin-bottom:0}
 /* une ligne vide (= un interlignage) après chaque paragraphe ou liste, rien avant ; pas après un intertitre */
-.page article > p,.page article > ul,.page article > ol{margin-bottom:27px}
+.page article > p,.page article > ul,.page article > ol{margin-bottom:23px}
 #support-log > p,#support-log > ul,#support-log > ol{margin-bottom:18px}
 .page article > :last-child{margin-bottom:0}
 /* Journal : tout le contenu en petite taille (14/18), sauf le titre */
 #support-log > :not(h2),#support-log > :not(h2) *{font-size:14px;line-height:18px}
-.page h2{font-size:31px;font-weight:700;margin:0 0 28px;line-height:36px}
+.page h2{font-size:26px;font-weight:700;margin:0 0 28px;line-height:31px}
 .page h2 + *{margin-top:0 !important}
-.page h3{font-size:20px;line-height:27px;font-weight:700;margin:27px 0 8px}
-.page h4{font-size:20px;font-weight:700;margin:20px 0 6px}
+.page h3{font-size:17px;line-height:23px;font-weight:700;margin:23px 0 8px}
+.page h4{font-size:17px;line-height:23px;font-weight:700;margin:23px 0 6px}
 .page img{max-width:100%;height:auto;display:block}
 .page th:only-child img,.page td:only-child img{width:100%;max-width:100%;border:0;margin:0 auto}
 .page thead + tbody td:only-child{padding-top:14px;font-size:14px;line-height:18px}
@@ -136,7 +136,7 @@ body{overflow-x:clip}
 .page table:not(:has(img)),.page table:not(:has(img)) *{font-size:14px;line-height:18px}
 .page table:not(:has(img)) th:nth-child(1),.page table:not(:has(img)) th:nth-child(2){width:25%}
 .page pre{width:100%;margin:16px 0}
-.page table{border-collapse:collapse;width:100%;margin:12px 0;font-size:20px}
+.page table{border-collapse:collapse;width:100%;margin:12px 0;font-size:17px}
 .page th,.page td{border-bottom:1px solid #000;padding:6px 8px 6px 0;text-align:left;vertical-align:top}
 .page td:only-child,.page th:only-child{border:0;padding:0;text-align:left}
 .page pre{border:0;background:#f0f0f0;padding:18px;overflow-x:auto;font-family:Menlo,Monaco,monospace;font-size:16px;line-height:20px;box-sizing:border-box}
