@@ -104,6 +104,13 @@ body{overflow-x:clip}
 /* dans le texte courant, la mise en évidence se fait en italique, pas en gras */
 .page article strong,.page article b{font-weight:400;font-style:italic}
 #support-log p > strong:only-child{font-style:normal}
+/* notes dans la colonne de droite, petite taille, collantes le long de leur sous-partie */
+.avec-notes{position:relative}
+.avec-notes > .notes{position:absolute;top:0;bottom:0;left:calc(100% + 24px);width:min(300px,calc((100vw - 980px) / 2 - 48px))}
+.avec-notes .pile{position:sticky;top:85px;display:flex;flex-direction:column;gap:12px}
+.note{font-size:14px;line-height:18px;border:1px solid #000;padding:9px}
+.note *{font-size:inherit;line-height:inherit}
+@media (max-width:1400px){.avec-notes > .notes{position:static;width:auto;margin-bottom:27px}.avec-notes .pile{position:static}}
 /* texte courant : aucun espace avant ou après les paragraphes, intertitres et listes, juste un retour à la ligne */
 .page article p,.page article h3,.page article h4,.page article ul,.page article ol{margin-top:0;margin-bottom:0}
 /* une ligne vide (= un interlignage) après chaque paragraphe ou liste, rien avant ; pas après un intertitre */
@@ -214,9 +221,7 @@ body{overflow-x:clip}
 <li>La police est immédiatement disponible dans toutes les applications de la Suite Adobe</li>
 <li>Quand vous ne l’utilisez plus, supprimez-la du dossier <em>Fonts</em> de Adobe (mais garder les originaux dans le dossier typothèque jusqu’à la fin du cursus)</li>
 </ol>
-<h3>Activer dans Figma</h3>
-<p><strong>Attention : n’installer que les fontes utilisées pour un projet figma de cette manière (surtout pas l’entier de la typothèque)</strong></p>
-<p><strong>Attention : si des fontes sont installées via le <em>Livre des Polices</em>, il ne faut pas les installer à double via le dossier <em>Fonts</em> de Adobe</strong></p>
+<h3>Activer dans Figma</h3><div class="avec-notes"><aside class="notes"><div class="pile"><div class="note">Attention : n’installer que les fontes utilisées pour un projet figma de cette manière (surtout pas l’entier de la typothèque)</div><div class="note">Attention : si des fontes sont installées via le <em>Livre des Polices</em>, il ne faut pas les installer à double via le dossier <em>Fonts</em> de Adobe</div></div></aside>
 <ol>
 <li>Une fois la / les familles de polices sélectionnées dans Font Goggles</li>
 <li>Glisser le dossier dans l’application <em>Livre des Polices</em></li>
@@ -233,7 +238,7 @@ body{overflow-x:clip}
 <td style="text-align: center;">Dossier Fonts dans le Livre des Polices</td>
 </tr>
 </tbody>
-</table></article><article id="installation-desinstallation"><h2>5. Désinstallation</h2><p>Chaque utilisateur.rice s’engage à supprimer tous les fichiers de fontes de la typothèque à la fin de son cursus.</p>
+</table></div></article><article id="installation-desinstallation"><h2>5. Désinstallation</h2><p>Chaque utilisateur.rice s’engage à supprimer tous les fichiers de fontes de la typothèque à la fin de son cursus.</p>
 <p>Tous les fichiers de la typothèque portent un tag qui commence par <em>é_Typo_v</em> (par exemple <em>é_Typo_v4_0</em>). Pour tout supprimer :</p>
 <ol>
 <li>Dans le Finder, rechercher le tag <em>é_Typo_v</em></li>

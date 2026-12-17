@@ -23,9 +23,23 @@ def microtypo(h):
     parts = re.split(r"(<pre>.*?</pre>|<code>.*?</code>|<[^>]+>|&#?\w+;)", h, flags=re.S)
     return "".join(x if x.startswith(("<", "&")) and x.endswith((">", ";")) else texte(x) for x in parts)
 
+def notes(h):
+    """Les paragraphes « Attention… » en gras deviennent des notes dans la colonne de droite,
+    qui restent visibles (sticky) le long de leur sous-partie (du ### jusqu'au ### suivant)."""
+    morceaux = re.split(r"(<h3>.*?</h3>)", h)
+    out = []
+    for m in morceaux:
+        ns = re.findall(r"<p><strong>(Attention.*?)</strong></p>\s*", m, flags=re.S)
+        if ns and not m.startswith("<h3>"):
+            reste = re.sub(r"<p><strong>Attention.*?</strong></p>\s*", "", m, flags=re.S)
+            aside = "".join(f'<div class="note">{n}</div>' for n in ns)
+            m = f'<div class="avec-notes"><aside class="notes"><div class="pile">{aside}</div></aside>{reste}</div>'
+        out.append(m)
+    return "".join(out)
+
 def md(name):
     MD.reset()
-    return microtypo(MD.convert(open(os.path.join(ROOT, "contenu", name + ".md")).read()))
+    return notes(microtypo(MD.convert(open(os.path.join(ROOT, "contenu", name + ".md")).read())))
 
 def slug(t):
     t = re.sub(r"<[^>]+>", "", t).lower()
