@@ -278,7 +278,7 @@ body{overflow-x:clip}
 <li>Dans le Finder, rechercher le tag <code>é_Typo_v4_0</code></li>
 <li>Sélectionner tous les résultats</li>
 <li>Les mettre à la corbeille, puis vider la corbeille</li>
-</ol></div></article></section><section id="usage" class="page" hidden><nav class="sous"><a href="#usage-terminologie">1. Terminologie</a><a href="#usage-licenses">2. Licenses</a><a href="#usage-formats">3. Formats</a><a href="#usage-arborescence">4. Arborescence</a><a href="#usage-webfonts">5. Webfonts</a><a href="#usage-assemblage">6. Assemblage</a><a href="#usage-tags">7. Tags</a></nav><article id="usage-terminologie"><h2><span class="num">1.</span>Terminologie</h2>
+</ol></div></article></section><section id="usage" class="page" hidden><nav class="sous"><a href="#usage-terminologie">1. Terminologie</a><a href="#usage-licenses">2. Licenses</a><a href="#usage-formats">3. Formats</a><a href="#usage-webfonts">4. Webfonts</a><a href="#usage-assemblage">5. Assemblage</a><a href="#usage-tags">6. Tags</a></nav><article id="usage-terminologie"><h2><span class="num">1.</span>Terminologie</h2>
 <table>
 <thead>
 <tr>
@@ -320,16 +320,16 @@ body{overflow-x:clip}
 </tr>
 </tbody>
 </table>
-<h3 class="aere">Desktop</h3>
+<h3>Desktop</h3>
 <p><code>OTF</code>, <code>TTF</code></p>
 <p>Les polices destinées à un usage desktop sont installées localement sur l’ordinateur d’un utilisateur et utilisées dans des logiciels comme les <strong>applications de traitements de texte</strong> (Word, Pages,…) et de mise en page (InDesign, Illustrator,…).</p>
-<h3 class="aere">Web</h3>
+<h3>Web</h3>
 <p><code>WOFF</code>, <code>WOFF2</code>, <code>EOT</code></p>
 <p>Les polices destinées à un usage web sont compressées pour être utilisées directement <strong>sur des sites internet</strong> grâce à des langages comme le HTML et le CSS. Elles sont hébergées sur un serveur et chargées par le navigateur des utilisateurs lorsqu’ils visitent une page web.</p>
-<h3 class="aere">Variable</h3>
+<h3>Variable</h3>
 <p><code>OTF</code>, <code>TTF</code>, <code>WOFF</code>, <code>WOFF2</code></p>
 <p>Les polices variables sont une nouvelle technologie qui permet d’inclure <strong>plusieurs styles (par ex., graisse, largeur, angle, etc.) dans un seul fichier de police</strong>. Cela permet aux designers de créer des variations infinies entre des styles définis sans avoir à installer plusieurs fichiers de police distincts. Ce format de police peut être utilisé pour de la mise en page, du développement web ou encore de l’animation vidéo.</p>
-</article><article id="usage-arborescence"><h2><span class="num">4.</span>Arborescence</h2>
+<h3 class="aere">Arborescence</h3>
 <p>Chaque famille de la typothèque contient un dossier par format, uniquement si des fichiers de ce format existent :</p>
 <pre><code>Famille
 ├── Desktop    OTF, TTF statiques
@@ -340,7 +340,7 @@ body{overflow-x:clip}
 <pre><code>Famille &gt; Sous-famille &gt; Desktop / Web / Variable
 Fedra &gt; Fedra Sans &gt; Desktop
 </code></pre>
-</article><article id="usage-webfonts"><h2><span class="num">5.</span>Webfonts</h2>
+</article><article id="usage-webfonts"><h2><span class="num">4.</span>Webfonts</h2>
 <p>Remplacer <code>MyFont</code> par le nom de votre fichier.</p>
 <h3 class="aere">Déclarer une fonte</h3>
 <pre><code>@font-face {
@@ -435,7 +435,7 @@ td.tabular {
   font-weight: 800;
 }
 </code></pre>
-</article><article id="usage-assemblage"><h2><span class="num">6.</span>Assemblage</h2>
+</article><article id="usage-assemblage"><h2><span class="num">5.</span>Assemblage</h2>
 <p>L’assemblage (InDesign, website, installation sur Figma) des fontes <strong>n’est pas autorisé</strong> : chaque utilisateur.rice peut ouvrir un fichier de design en <strong>activant les polices requises dans sa propre typothèque</strong>. En revanche, le transfert d’un fichier d’<strong>export statique</strong> est possible.</p>
 <table>
 <thead>
@@ -449,7 +449,7 @@ td.tabular {
 </tr>
 </tbody>
 </table>
-</article><article id="usage-tags"><h2><span class="num">7.</span>Tags</h2>
+</article><article id="usage-tags"><h2><span class="num">6.</span>Tags</h2>
 <p>Sur mac, les tags permettent de filtrer les fontes directement dans le Finder. Ils sont posés sur <strong>chaque fichier de fonte</strong> et sur <strong>le dossier de chaque famille</strong>. Les sous-dossiers (<code>Desktop</code>, <code>Web</code>, <code>Variable</code>) n’ont pas de tags. Sur windows, utilisez les filtres de la page Typothèque.</p>
 <table>
 <thead>
