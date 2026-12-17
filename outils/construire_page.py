@@ -27,9 +27,24 @@ def md(name):
     MD.reset()
     return microtypo(MD.convert(open(os.path.join(ROOT, "contenu", name + ".md")).read()))
 
+def slug(t):
+    t = re.sub(r"<[^>]+>", "", t).lower()
+    t = "".join(c for c in __import__("unicodedata").normalize("NFD", t) if not __import__("unicodedata").combining(c))
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
+
 def section(sid, title, parts):
-    nav = "".join(f'<a href="#{sid}-{p}">{t}</a>' for p, t in parts) if len(parts) > 1 else ""
-    body = "".join(f'<article id="{sid}-{p}"><h2>{t}</h2>{md(p)}</article>' for p, t in parts)
+    """Sommaire numéroté dans la marge de gauche. Plusieurs parties : une entrée par partie (titre h2 numéroté).
+    Une seule partie (Charte) : une entrée par titre h3 de la partie, numérotés eux aussi."""
+    if len(parts) > 1:
+        nav = "".join(f'<a href="#{sid}-{p}">{i}. {t}</a>' for i, (p, t) in enumerate(parts, 1))
+        body = "".join(f'<article id="{sid}-{p}"><h2>{i}. {t}</h2>{md(p)}</article>' for i, (p, t) in enumerate(parts, 1))
+    else:
+        (p, t), = parts; html_ = md(p); ents = []
+        def num(m):
+            ents.append((f"{sid}-{slug(m[1])}", m[1])); return f'<h3 id="{ents[-1][0]}">{len(ents)}. {m[1]}</h3>'
+        html_ = re.sub(r"<h3>(.*?)</h3>", num, html_)
+        nav = "".join(f'<a href="#{a}">{i}. {x}</a>' for i, (a, x) in enumerate(ents, 1)) if len(ents) > 1 else ""
+        body = f'<article id="{sid}-{p}"><h2>{t}</h2>{html_}</article>'
     return f'<section id="{sid}" class="page" hidden><nav class="sous">{nav}</nav>{body}</section>'
 
 SECTIONS = [
