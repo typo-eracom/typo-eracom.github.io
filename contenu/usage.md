@@ -22,7 +22,7 @@ Un scripts fait référence à **un système d’écriture** (une langue) que l�
 ## Licenses
 
 ::: Engagement
-Chaque utilisateur.rice s’engage à s'informer sur les conditions spécifiques de license propoe à chaque police qu'il.elle utilise.
+Chaque utilisateur.rice s’engage à s'informer sur les conditions spécifiques de license propres à chaque police qu'il.elle utilise.
 :::
 
 Le type de license est toujours spécifié et précisé dans **l’EULA (End User License Agreement)**. C’est un contrat qui définit les conditions d’utilisation des police par l’utilisateur.rice final. Il précise ce que l’utilisateur est **autorisé** à faire (comme installer la police sur un nombre limité d’ordinateurs, l’utiliser pour des projets imprimés ou web) et ce qui est **interdit** (comme redistribuer, modifier, ou copier les polices).
