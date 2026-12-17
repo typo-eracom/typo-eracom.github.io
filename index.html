@@ -14,7 +14,7 @@ header .titre{font-weight:700;text-decoration:none;margin-right:auto}
 header .titre:hover span{color:#ff6e1e}
 header nav{display:flex;gap:24px;flex-wrap:wrap}
 header nav a{text-decoration:none;font-size:17px}
-header nav a.actif{font-style:italic}
+header nav a.actif{font-weight:700}
 main{padding:0 24px 16px}
 /* Typothèque */
 #filtres{position:sticky;top:55px;z-index:5;background:#fff;margin:0 -24px;padding:12px 24px;border-bottom:1px solid #000;display:grid;grid-template-columns:minmax(max-content,1fr) minmax(200px,720px) minmax(max-content,1fr);gap:12px;align-items:center}
@@ -84,7 +84,7 @@ body.filtres-ouverts{overflow:hidden}
 .page[hidden]{display:none}
 .page nav.sous{grid-column:1;grid-row:1/span 50;position:sticky;top:var(--haut-entete,57px);display:flex;flex-direction:column;align-items:flex-start;font-size:14px;line-height:18px;padding:28px 0}
 .page nav.sous a{text-decoration:none}
-.page nav.sous a:hover,.page nav.sous a.actif{font-style:italic}
+.page nav.sous a:hover,.page nav.sous a.actif{font-weight:700}
 .page article{grid-column:2}
 @media (max-width:1200px){.page{display:block}.page[hidden]{display:none}.page nav.sous{position:static;width:min(784px,100%);margin:0 auto;padding:28px 0;border-bottom:1px solid #000}}
 body{overflow-x:clip}
