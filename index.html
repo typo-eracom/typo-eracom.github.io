@@ -786,7 +786,7 @@ function classer() {
 document.getElementById("ordre").onclick = e => {
   const b = e.currentTarget, alpha = b.dataset.mode !== "alpha";
   b.dataset.mode = alpha ? "alpha" : "dossiers";
-  b.textContent = "Ordre\u202f: " + (alpha ? "alphabétique" : "arborescence");
+  b.textContent = "Ordre\u202f: " + (alpha ? "alphabétique" : "historique");
   classer();
 };
 // reconnaissance des filtres dans la barre de recherche
