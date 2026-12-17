@@ -53,7 +53,7 @@ def section(sid, title, parts):
     Une seule partie (Charte) : une entrée par titre h3 de la partie, numérotés eux aussi."""
     if len(parts) > 1:
         nav = "".join(f'<a href="#{sid}-{p}">{i}. {t}</a>' for i, (p, t) in enumerate(parts, 1))
-        body = "".join(f'<article id="{sid}-{p}"><h2>{i}. {t}</h2>{md(p)}</article>' for i, (p, t) in enumerate(parts, 1))
+        body = "".join(f'<article id="{sid}-{p}"><h2><span class="num">{i}.</span>{t}</h2>{md(p)}</article>' for i, (p, t) in enumerate(parts, 1))
     else:
         # une seule partie (Charte) : chaque ### devient un titre de premier niveau, comme les parties des autres pages
         (p, t), = parts; morceaux = re.split(r"<h3>(.*?)</h3>", md(p))
@@ -61,7 +61,7 @@ def section(sid, title, parts):
         ents = [(f"{sid}-{slug(x)}", x) for x, _ in paires]
         nav = "".join(f'<a href="#{a}">{i}. {x}</a>' for i, (a, x) in enumerate(ents, 1)) if len(ents) > 1 else ""
         body = (f'<article id="{sid}-{p}">{intro}</article>' if intro else "") + "".join(
-            f'<article id="{a}"><h2>{i}. {x}</h2>{c}</article>' for i, ((a, x), (_, c)) in enumerate(zip(ents, paires), 1))
+            f'<article id="{a}"><h2><span class="num">{i}.</span>{x}</h2>{c}</article>' for i, ((a, x), (_, c)) in enumerate(zip(ents, paires), 1))
     return f'<section id="{sid}" class="page" hidden><nav class="sous">{nav}</nav>{body}</section>'
 
 SECTIONS = [

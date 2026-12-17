@@ -124,6 +124,8 @@ body{overflow-x:clip}
 /* Journal : tout le contenu en petite taille (14/18), sauf le titre */
 #support-log > :not(h2),#support-log > :not(h2) *{font-size:14px;line-height:18px}
 .page h2{font-size:26px;font-weight:700;margin:0 0 28px;line-height:31px}
+/* numéro du titre dans une colonne de 39 px : le titre démarre au même tab que le texte des listes numérotées */
+.page h2 .num{display:inline-block;width:39px}
 .page h2 + *{margin-top:0 !important}
 .page h3{font-size:17px;line-height:23px;font-weight:700;margin:23px 0 8px}
 .page h4{font-size:17px;line-height:23px;font-weight:700;margin:23px 0 6px}
