@@ -107,8 +107,8 @@ body{overflow-x:clip}
 /* notes dans la colonne de droite, petite taille, collantes le long de leur sous-partie */
 .avec-notes{position:relative}
 .avec-notes > .notes{position:absolute;top:0;bottom:0;left:calc(100% + 24px);width:min(300px,calc((100vw - 980px) / 2 - 48px))}
-.avec-notes .pile{position:sticky;top:85px;display:flex;flex-direction:column;gap:12px}
-.note{font-size:14px;line-height:18px;border:1px solid #000;padding:9px}
+.avec-notes .pile{position:sticky;top:85px;display:flex;flex-direction:column;gap:18px}
+.note{font-size:14px;line-height:18px}
 .note *{font-size:inherit;line-height:inherit}
 @media (max-width:1400px){.avec-notes > .notes{position:static;width:auto;margin-bottom:27px}.avec-notes .pile{position:static}}
 /* texte courant : aucun espace avant ou après les paragraphes, intertitres et listes, juste un retour à la ligne */
