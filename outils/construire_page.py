@@ -4,7 +4,7 @@ import os, re, json, html
 import markdown
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MD = markdown.Markdown(extensions=["tables", "fenced_code", "sane_lists"])
+MD = markdown.Markdown(extensions=["tables", "fenced_code", "sane_lists", "attr_list"])
 
 FINE = "\u202f"  # espace fine insécable
 
@@ -36,9 +36,9 @@ def notes(h):
     """Les notes d'une partie (blocs ::: … :::) vont dans la colonne de droite, et y restent visibles (sticky)
     le long de leur sous-partie (du ### jusqu'au ### suivant)."""
     out = []
-    for m in re.split(r"(<h3>.*?</h3>)", h):
+    for m in re.split(r"(<h3[^>]*>.*?</h3>)", h):
         ns = NOTE_HTML.findall(m)
-        if ns and not m.startswith("<h3>"):
+        if ns and not m.startswith("<h3"):
             m = f'<div class="avec-notes"><aside class="notes"><div class="pile">{"".join(ns)}</div></aside>{NOTE_HTML.sub("", m)}</div>'
         out.append(m)
     return "".join(out)
@@ -46,6 +46,8 @@ def notes(h):
 def md(name):
     MD.reset()
     src = NOTE_SRC.sub(note, open(os.path.join(ROOT, "contenu", name + ".md")).read())
+    # une ligne vide sous un intertitre ### dans le .md = une ligne vide sous l'intertitre sur le site
+    src = re.sub(r"(?m)^(#{3,6} [^\n{]+?)[ \t]*\n(?=[ \t]*\n)", r"\1 {: .aere}\n", src)
     return microtypo(MD.convert(src))
 
 def slug(t):
