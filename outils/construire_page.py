@@ -48,7 +48,10 @@ def md(name):
     src = NOTE_SRC.sub(note, open(os.path.join(ROOT, "contenu", name + ".md")).read())
     # une ligne vide sous un intertitre ### dans le .md = une ligne vide sous l'intertitre sur le site
     src = re.sub(r"(?m)^(#{3,6} [^\n{]+?)[ \t]*\n(?=[ \t]*\n)", r"\1 {: .aere}\n", src)
-    return microtypo(MD.convert(src))
+    h = MD.convert(src)
+    # liste numérotée qui reprend après un bloc (code, image…) : 2., 3.… gardent leur vrai numéro
+    h = re.sub(r'<ol start="(\d+)">', lambda m: f'<ol start="{m[1]}" style="counter-reset:n {int(m[1]) - 1}">', h)
+    return microtypo(h)
 
 def slug(t):
     t = re.sub(r"<[^>]+>", "", t).lower()
