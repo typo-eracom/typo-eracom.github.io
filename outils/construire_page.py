@@ -23,25 +23,30 @@ def microtypo(h):
     parts = re.split(r"(<pre>.*?</pre>|<code>.*?</code>|<[^>]+>|&#?\w+;)", h, flags=re.S)
     return "".join(x if x.startswith(("<", "&")) and x.endswith((">", ";")) else texte(x) for x in parts)
 
+NOTE_SRC = re.compile(r"^:::[ \t]*(.*?)[ \t]*\n(.*?)\n:::[ \t]*$", re.M | re.S)
+NOTE_HTML = re.compile(r'<div class="note">.*?</div>\s*', re.S)
+
+def note(m):
+    """::: Titre (facultatif)  /  contenu markdown  /  :::  →  note pour la colonne de droite."""
+    titre, corps = m.group(1), m.group(2)
+    t = f'<span class="titre">{markdown.markdown(titre)[3:-4]}</span>' if titre else ""
+    return f'\n\n<div class="note">{t}{markdown.markdown(corps, extensions=["sane_lists"])}</div>\n\n'
+
 def notes(h):
-    """Les paragraphes « Attention… » en gras et les citations (> …) deviennent des notes dans la colonne de droite,
-    qui restent visibles (sticky) le long de leur sous-partie (du ### jusqu'au ### suivant)."""
-    morceaux = re.split(r"(<h3>.*?</h3>)", h)
+    """Les notes d'une partie (blocs ::: … :::) vont dans la colonne de droite, et y restent visibles (sticky)
+    le long de leur sous-partie (du ### jusqu'au ### suivant)."""
     out = []
-    for m in morceaux:
-        # notes : paragraphes « Attention… » en gras, ou citations markdown (> texte)
-        NOTE = r"<p><strong>(Attention.*?)</strong></p>\s*|<blockquote>\s*<p>(.*?)</p>\s*</blockquote>\s*"
-        ns = [a or b for a, b in re.findall(NOTE, m, flags=re.S)]
+    for m in re.split(r"(<h3>.*?</h3>)", h):
+        ns = NOTE_HTML.findall(m)
         if ns and not m.startswith("<h3>"):
-            reste = re.sub(NOTE, "", m, flags=re.S)
-            aside = "".join(f'<div class="note">{n}</div>' for n in ns)
-            m = f'<div class="avec-notes"><aside class="notes"><div class="pile">{aside}</div></aside>{reste}</div>'
+            m = f'<div class="avec-notes"><aside class="notes"><div class="pile">{"".join(ns)}</div></aside>{NOTE_HTML.sub("", m)}</div>'
         out.append(m)
     return "".join(out)
 
 def md(name):
     MD.reset()
-    return microtypo(MD.convert(open(os.path.join(ROOT, "contenu", name + ".md")).read()))
+    src = NOTE_SRC.sub(note, open(os.path.join(ROOT, "contenu", name + ".md")).read())
+    return microtypo(MD.convert(src))
 
 def slug(t):
     t = re.sub(r"<[^>]+>", "", t).lower()
