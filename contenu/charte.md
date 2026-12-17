@@ -23,4 +23,4 @@ La présente charte définit **les droits et les obligations** des utilisateur.t
 
 ## Violation
 
-Une violation des principes énoncés ci-dessus peut entraîner le **retrait de l’accès aux ressources**. En outre, les abus seront **dénoncés aux autorités** académiques et/ou administratives compétentes en vue de **sanctions disciplinaires**. Sont réservés le remboursement des frais résultant de l’utilisation abusive et de l’identification de son auteur, ainsi que l’ouverture d’éventuelles poursuites judiciaires.
+- Une violation des principes énoncés ci-dessus peut entraîner le **retrait de l’accès aux ressources**. En outre, les abus seront **dénoncés aux autorités** académiques et/ou administratives compétentes en vue de **sanctions disciplinaires**. Sont réservés le remboursement des frais résultant de l’utilisation abusive et de l’identification de son auteur, ainsi que l’ouverture d’éventuelles poursuites judiciaires.
