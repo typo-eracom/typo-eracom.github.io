@@ -83,7 +83,7 @@ body.filtres-ouverts{overflow:hidden}
 .page[hidden]{display:none}
 .page nav.sous{grid-column:1;grid-row:1/span 50;position:sticky;top:var(--haut-entete,57px);display:flex;flex-direction:column;align-items:flex-start;font-size:14px;line-height:18px;padding:28px 0}
 .page nav.sous a{text-decoration:none}
-.page nav.sous a:hover{font-style:italic}
+.page nav.sous a:hover,.page nav.sous a.actif{font-style:italic}
 .page article{grid-column:2}
 @media (max-width:1400px){.page{display:block}.page[hidden]{display:none}.page nav.sous{position:static;width:min(980px,100%);margin:0 auto;padding:0 0 24px;border-bottom:1px solid #000}}
 body{overflow-x:clip}
@@ -903,6 +903,17 @@ function route() {
   requestAnimationFrame(() => { if (cible && h !== page) cible.scrollIntoView(); else window.scrollTo(0, 0); });
 }
 addEventListener("hashchange", route); route();
+// sommaire : le titre de la partie en cours de lecture passe en italique
+function suivre() {
+  const page = document.querySelector("main > section.page:not([hidden])"); if (!page) return;
+  const liens = [...page.querySelectorAll("nav.sous a")], haut = document.querySelector("header").getBoundingClientRect().bottom + 80;
+  let actif = null;
+  for (const a of liens) { const c = document.getElementById(a.getAttribute("href").slice(1)); if (c && c.getBoundingClientRect().top <= haut) actif = a; }
+  if (!actif && liens.length) actif = liens[0];
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2 && liens.length) actif = liens[liens.length - 1];
+  liens.forEach(a => a.classList.toggle("actif", a === actif));
+}
+addEventListener("scroll", suivre, {passive: true}); addEventListener("hashchange", () => requestAnimationFrame(suivre)); requestAnimationFrame(suivre);
 
 fetch("typotheque/familles.json?v=44d0ba1f").then(r => r.json()).then(d => { familles = d.map((f, i) => (f.rang = i, f.tags = [...f.tags, ...(f.graisses || []).map(w => "é_Cou_" + w + "_" + COUPES[w]), ...STYLES.filter(([, re]) => f.coupes.some(c => re.test(c))).map(([n]) => "é_Sty_" + n), ...(f.styles || []).map(s => "é_Nom_" + s), ...(f.designers || []).map(s => "é_Des_" + s)], f)); construire(); classer(); });
 document.addEventListener("dragstart", e => { if (e.target.closest && e.target.closest(".entete, .aa")) e.preventDefault(); });
