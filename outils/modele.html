@@ -99,8 +99,10 @@ body{overflow-x:clip}
 .page article ol{counter-reset:n}
 .page article li{position:relative;padding-left:1.2em}
 .page article ol > li{padding-left:39px;counter-increment:n}
-.page article ul > li::before{content:"•";position:absolute;left:0}
-.page article ol > li::before{content:counter(n);position:absolute;left:0;top:3px;width:22px;height:22px;border-radius:50%;background:#000;color:#fff;font-size:14px;line-height:20px;text-align:center;font-style:normal;font-weight:400}
+.page article ul > li::before{content:"";position:absolute;left:0;top:12px;width:8px;height:8px;border-radius:50%;background:#000}
+#support-log ul > li::before{top:8px;width:6px;height:6px}
+/* chiffre centré : la boîte est rognée à la hauteur des capitales (text-box), puis 6 px au-dessus et en dessous dans un cercle de 22 px */
+.page article ol > li::before{content:counter(n);position:absolute;left:0;top:3px;box-sizing:border-box;width:22px;height:22px;padding-top:6px;border-radius:50%;background:#000;color:#fff;font-size:14px;line-height:10px;text-box:trim-both cap alphabetic;text-align:center;font-variant-numeric:tabular-nums;font-style:normal;font-weight:400}
 /* dans le texte courant, la mise en évidence se fait en italique, pas en gras */
 .page article strong,.page article b{font-weight:400;font-style:italic}
 #support-log p > strong:only-child{font-style:normal}
