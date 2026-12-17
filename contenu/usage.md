@@ -29,6 +29,10 @@ Une licence propriétaire est un contrat qui accorde à l’utilisateur.rice le 
 ### Libre
 Une licence libre (open-source) **permet généralement à l’utilisateur.rice d’utiliser, copier, modifier et redistribuer une fonte, souvent de manière gratuite et sans restriction**. Elle garantit l’accès au code source et la liberté de l’adapter selon les besoins. Néamoins, il est toujours nécessaire d’aller vérifier ce qui est autorisé dans le contrat de license.
 
+::: Engagement
+Chaque utilisateur.rice s’engage à s'informer sur les conditions spécifiques de license propoe à chaque police qu'il.elle utilise.
+:::
+
 
 ## Formats
 
