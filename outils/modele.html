@@ -136,6 +136,8 @@ body{overflow-x:clip}
 .page table:has(img){margin:32px 0}
 .page table:not(:has(img)){width:100%;margin:16px 0}
 .page table:not(:has(img)){table-layout:fixed}
+.page table:not(:has(img)) tr:first-child > th,.page table:not(:has(img)) tr:first-child > td{border-top:1px solid #000}
+.page table:not(:has(img)) thead + tbody tr:first-child > td{border-top:0}
 .page table:not(:has(img)),.page table:not(:has(img)) *{font-size:14px;line-height:18px}
 .page table:not(:has(img)) th:nth-child(1),.page table:not(:has(img)) th:nth-child(2){width:25%}
 .page pre{width:100%;margin:16px 0}
