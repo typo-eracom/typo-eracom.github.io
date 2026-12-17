@@ -3,7 +3,7 @@ La présente charte définit **les droits et les obligations** des utilisateur.t
 ## Définitions
 
 - Par la mention typothèque de l’Eracom, on entend **toutes les fontes** mises à disposition des utilisateur.trice.s. par l’Eracom.
-- Une fonte est définie comme un ensemble de glyphes représentant les caractères d’un alphabet contenu dans **un fichier digital** (OTF, PS, TTF, WOFF, WOFF2, EOT, SVG, etc.). Elle possède à la fois un **statut de design** (œuvre) et **de logiciel** (programme informatique). À ce titre, les fontes sont protégées simultanément par le **droit d’auteur** et le **droit des logiciels**.
+- Une fonte est définie comme un ensemble de glyphes représentant les caractères d’un alphabet contenu dans **un fichier digital** (`OTF`, `PS`, `TTF`, `WOFF`, `WOFF2`, `EOT`, `SVG`, etc.). Elle possède à la fois un **statut de design** (œuvre) et **de logiciel** (programme informatique). À ce titre, les fontes sont protégées simultanément par le **droit d’auteur** et le **droit des logiciels**.
 - Par utilisateur.trice, on entend l’ensemble des membres du personnel administratif et technique, les membres du corps enseignant, les étudiant.e.s de l’école ainsi que **toute personne** à qui la Direction de l’École accorde un accès à la typothèque de l’Eracom.
 
 ## Droits

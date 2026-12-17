@@ -1,6 +1,6 @@
 ## Prérequis
 
-Assurez-vous de supprimer tous les fichiers sources issus d’une installation précédente. Pour ce faire, rechercher dans le Finder tous les fichiers portant un tag qui commence par *é_Typo_v*, les sélectionner, puis les mettre à la corbeille et vider la corbeille.
+Assurez-vous de supprimer tous les fichiers sources issus d’une installation précédente. Pour ce faire, rechercher dans le Finder tous les fichiers portant un tag qui commence par `é_Typo_v`, les sélectionner, puis les mettre à la corbeille et vider la corbeille.
 
 ::: Marche à suivre
 Voir [processus de désinstallation](#installation-desinstallation).
@@ -21,7 +21,7 @@ Voir [processus de désinstallation](#installation-desinstallation).
 Macintosh HD > Library > Application Support > Adobe
 ```
 
-2. Créer dans le dossier Adobe un dossier qui s'appelle *Fonts* (avec exactement cette orthographe)
+2. Créer dans le dossier Adobe un dossier qui s'appelle `Fonts` (avec exactement cette orthographe)
 
 ```
 Macintosh HD > Library > Application Support > Adobe > Fonts
@@ -37,7 +37,7 @@ Macintosh HD > Library > Application Support > Adobe > Fonts
 ## Prévisualisation
 
 1. Téléchargez [Font Goggles](https://fontgoggles.org).
-2. Choisir une police dans son dossier _Desktop_ (fichier au format OTF)
+2. Choisir une police dans son dossier `Desktop` (fichier au format `OTF`)
 3. Glisser la police dans Font Goggles (vous pouvez en glisser plusieurs)
 4. Enregistrer le fichier de prévisualisation Font Goggles dans votre arborescence de projet
 
@@ -53,9 +53,9 @@ Macintosh HD > Library > Application Support > Adobe > Fonts
 1. Une fois la de police sélectionnée dans Font Goggles
 2. Clic droit > Révéler le fichier font de le Finder (Reveal font file in finder)
 3. Fichier font > Clic droit > Copier
-4. Dans le dossier _Fonts_ de Adobe > Clic droit > Coller (uniquement les OTF, surtout pas plusieurs formats du même fichier fonte)
+4. Dans le dossier `Fonts` de Adobe > Clic droit > Coller (uniquement les `OTF`, surtout pas plusieurs formats du même fichier fonte)
 5. La police est immédiatement disponible dans toutes les applications de la Suite Adobe
-6. Quand vous ne l’utilisez plus, supprimez-la du dossier _Fonts_ de Adobe (mais garder les originaux dans le dossier typothèque jusqu'à la fin du cursus)
+6. Quand vous ne l’utilisez plus, supprimez-la du dossier `Fonts` de Adobe (mais garder les originaux dans le dossier typothèque jusqu'à la fin du cursus)
 
 
 ### Activer dans Figma
@@ -65,7 +65,7 @@ N'installer que les fontes utilisées pour un projet Figma de cette manière (su
 :::
 
 ::: Attention
-Si des fontes sont installées via le *Livre des Polices*, il ne faut pas les installer à double via le dossier *Fonts* de Adobe.
+Si des fontes sont installées via le *Livre des Polices*, il ne faut pas les installer à double via le dossier `Fonts` de Adobe.
 :::
 
 1. Une fois la / les familles de polices sélectionnées dans Font Goggles
@@ -83,8 +83,8 @@ Si des fontes sont installées via le *Livre des Polices*, il ne faut pas les in
 Chaque utilisateur.rice s’engage à supprimer tous les fichiers de fontes de la typothèque à la fin de son cursus.
 :::
 
-Tous les fichiers de la typothèque portent un tag qui commence par *é_Typo_v* (par exemple *é_Typo_v4_0*). Pour tout supprimer :
+Tous les fichiers de la typothèque portent un tag qui commence par `é_Typo_v` (par exemple `é_Typo_v4_0`). Pour tout supprimer :
 
-1. Dans le Finder, rechercher le tag *é_Typo_v4_0*
+1. Dans le Finder, rechercher le tag `é_Typo_v4_0`
 2. Sélectionner tous les résultats
 3. Les mettre à la corbeille, puis vider la corbeille
