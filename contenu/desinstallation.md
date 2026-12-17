@@ -1,4 +1,4 @@
-Chaque utilisateur.rice s’engage à supprimer tous les fichiers de fontes de la typothèque à la fin de son cursus.
+> Chaque utilisateur.rice s’engage à supprimer tous les fichiers de fontes de la typothèque à la fin de son cursus.
 
 Tous les fichiers de la typothèque portent un tag qui commence par *é_Typo_v* (par exemple *é_Typo_v4_0*). Pour tout supprimer :
 

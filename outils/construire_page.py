@@ -24,14 +24,16 @@ def microtypo(h):
     return "".join(x if x.startswith(("<", "&")) and x.endswith((">", ";")) else texte(x) for x in parts)
 
 def notes(h):
-    """Les paragraphes « Attention… » en gras deviennent des notes dans la colonne de droite,
+    """Les paragraphes « Attention… » en gras et les citations (> …) deviennent des notes dans la colonne de droite,
     qui restent visibles (sticky) le long de leur sous-partie (du ### jusqu'au ### suivant)."""
     morceaux = re.split(r"(<h3>.*?</h3>)", h)
     out = []
     for m in morceaux:
-        ns = re.findall(r"<p><strong>(Attention.*?)</strong></p>\s*", m, flags=re.S)
+        # notes : paragraphes « Attention… » en gras, ou citations markdown (> texte)
+        NOTE = r"<p><strong>(Attention.*?)</strong></p>\s*|<blockquote>\s*<p>(.*?)</p>\s*</blockquote>\s*"
+        ns = [a or b for a, b in re.findall(NOTE, m, flags=re.S)]
         if ns and not m.startswith("<h3>"):
-            reste = re.sub(r"<p><strong>Attention.*?</strong></p>\s*", "", m, flags=re.S)
+            reste = re.sub(NOTE, "", m, flags=re.S)
             aside = "".join(f'<div class="note">{n}</div>' for n in ns)
             m = f'<div class="avec-notes"><aside class="notes"><div class="pile">{aside}</div></aside>{reste}</div>'
         out.append(m)
