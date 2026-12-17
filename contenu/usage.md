@@ -21,6 +21,10 @@ Un scripts fait référence à **un système d’écriture** (une langue) que l�
 
 ## Licenses
 
+::: Engagement
+Chaque utilisateur.rice s’engage à s'informer sur les conditions spécifiques de license propoe à chaque police qu'il.elle utilise.
+:::
+
 Le type de license est toujours spécifié et précisé dans **l’EULA (End User License Agreement)**. C’est un contrat qui définit les conditions d’utilisation des police par l’utilisateur.rice final. Il précise ce que l’utilisateur est **autorisé** à faire (comme installer la police sur un nombre limité d’ordinateurs, l’utiliser pour des projets imprimés ou web) et ce qui est **interdit** (comme redistribuer, modifier, ou copier les polices).
 
 ### Propriétaire
@@ -28,10 +32,6 @@ Une licence propriétaire est un contrat qui accorde à l’utilisateur.rice le 
 
 ### Libre
 Une licence libre (open-source) **permet généralement à l’utilisateur.rice d’utiliser, copier, modifier et redistribuer une fonte, souvent de manière gratuite et sans restriction**. Elle garantit l’accès au code source et la liberté de l’adapter selon les besoins. Néamoins, il est toujours nécessaire d’aller vérifier ce qui est autorisé dans le contrat de license.
-
-::: Engagement
-Chaque utilisateur.rice s’engage à s'informer sur les conditions spécifiques de license propoe à chaque police qu'il.elle utilise.
-:::
 
 
 ## Formats
