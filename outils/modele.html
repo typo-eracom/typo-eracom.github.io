@@ -94,6 +94,8 @@ body{overflow-x:clip}
 .page article > :last-child,.page article > :last-child > li:last-child,.page article > :last-child > li:last-child > :last-child{margin-bottom:0}
 .page article:last-child{border-bottom:0}
 .page h3[id]{scroll-margin-top:84px}
+/* dans le texte courant, la mise en évidence se fait en italique, pas en gras */
+.page article strong,.page article b{font-weight:400;font-style:italic}
 /* Journal : tout le contenu en petite taille (14/18), sauf le titre */
 #support-log > :not(h2),#support-log > :not(h2) *{font-size:14px;line-height:18px}
 #support-log h3{margin:18px 0 4px}
