@@ -2,7 +2,7 @@
 
 Avant de commencer, assurez-vous de supprimer tous les fichiers sources issus d’une installation précédente. Pour ce faire, rechercher dans le Finder tous les fichiers portant un tag qui commence par `é_Typo_v`, les sélectionner, puis les mettre à la corbeille et vider la corbeille.
 
-::: Marche à suivre
+::: Nettoyer avant d'installer
 Voir [processus de désinstallation](#installation-desinstallation).
 :::
 
