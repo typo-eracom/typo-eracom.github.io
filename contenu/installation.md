@@ -50,8 +50,12 @@ Macintosh HD > Library > Application Support > Adobe > Fonts
 
 ### Activer dans Adobe Creative Suite
 
-::: Attention
-Il est important de copier les fichiers dans le dossier `Fonts` plutôt que de les déplacer pour préserver l'intégrité de la typothèque.
+::: Dupliquer pas déplacer
+Il est important de dupliquer les fichiers dans le dossier `Fonts` plutôt que de les déplacer pour préserver l'intégrité de la typothèque.
+:::
+
+::: Activer seulement les polices pertinentes
+Seuls les fichiers utiles à un projet doivent être dupliqués dans le dossier `Fonts`. En ne faut en aucun cas déplacer l'entièreté de la typothèque dans le dossier `Fonts`.
 :::
 
 1. Une fois la de police sélectionnée dans Font Goggles
@@ -64,12 +68,16 @@ Il est important de copier les fichiers dans le dossier `Fonts` plutôt que de l
 
 ### Activer dans Figma
 
-::: Attention
-Seules les fontes utilisées pour un projet Figma doivent être installés de cette manière (surtout pas l'entier de la typothèque).
+::: L'exception et non la règle
+Le livre des polices s'utilise uniquement dans le cas ou des polices doivent être utilisées dans Figma. Pour toutes les applications adobe, il faut utiliser le dossier `Fonts`.
 :::
 
-::: Attention
+::: Pas d'installation à double
 Si des fontes sont installées via le *Livre des Polices*, il ne faut pas les installer à double via le dossier `Fonts` de Adobe.
+:::
+
+::: Pas d'installation en ligne
+Les polices installées dans le livre des polices sont accessibles dans l'application desktop et non dans la version web. Les polices de la typothèque ne doivent en aucun être être installées en ligne sur Figma, que ce soit pour un usage individuel ou partagé dans le cadre d'un projet collaboratif. Chaque utilisateur installe la police locallement sur sa machine.
 :::
 
 1. Une fois la / les familles de polices sélectionnées dans Font Goggles
