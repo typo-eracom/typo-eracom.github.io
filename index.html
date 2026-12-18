@@ -121,6 +121,10 @@ body{overflow-x:clip}
 .note *{font-size:inherit;line-height:inherit}
 .note .titre{display:block;font-weight:700}
 .page h3.aere,.page h4.aere{margin-bottom:23px}
+/* intertitre juste après un tableau ou un bloc code : même espace au-dessus qu'en dessous */
+.page article table + h3,.page article pre + h3,.page article table + h4,.page article pre + h4{margin-top:23px}
+/* paragraphe suivi directement d'une liste dans le .md (sans ligne vide) : pas d'espace entre les deux */
+.page article p.serre{margin-bottom:0}
 .note p{margin:0}
 .note p + p{margin-top:18px}
 /* citation markdown (> texte) : simple retrait au tab des listes */
@@ -712,20 +716,26 @@ td.tabular {
 </code></pre>
 </article><article id="support-journal"><h2><span class="num">2.</span>Journal</h2>
 <h3 class="aere">v4.0, décembre 2026</h3>
-<p><strong>Arborescence</strong>
-- Chaque famille contient désormais un dossier par format : Desktop, Web, Variable (uniquement si des fichiers existent).
-- Les hybrides ont un niveau de sous-famille (ex. Fedra &gt; Fedra Sans &gt; Desktop).
-- Dossiers renommés : Fedra SerifAB devient Fedra Serif, The AntiquaB devient TheAntiqua.</p>
-<p><strong>Tags</strong>
-- Nouveau nommage : <code>é_Cla_Hst</code>, <code>é_Cla_Squ</code>, <code>é_Cla_Gra</code>, <code>é_Cla_Env</code>, avec des valeurs en mots complets.
-- Nouveaux tags : <code>é_For</code> (format), <code>é_Fdr</code> (fonderie), <code>é_Set</code> (character set), <code>é_OT</code> (fonctionnalités OpenType).
-- Nouvelle valeur : <code>é_Cla_Env_Semi</code> (semi-empattements).
-- Supprimés : <code>é_Typ</code> (revival), <code>é_Ext_Var</code> (remplacé par <code>é_For_Variable</code>).
-- Corrigés : tag variable sur des fontes statiques, terminaisons incohérentes au sein d’une même famille.
-- Les tags sont posés sur les fichiers et sur le dossier de chaque famille, plus sur les sous-dossiers.</p>
-<p><strong>Site</strong>
-- Nouvelle page : tableau des familles filtrable par tags, aperçus en <code>SVG</code>.
-- Chapitres classification, typologie et sources retirés.</p></article></section>
+<p class="serre"><strong>Arborescence</strong></p>
+<ul>
+<li>Chaque famille contient désormais un dossier par format : Desktop, Web, Variable (uniquement si des fichiers existent).</li>
+<li>Les hybrides ont un niveau de sous-famille (ex. Fedra &gt; Fedra Sans &gt; Desktop).</li>
+<li>Dossiers renommés : Fedra SerifAB devient Fedra Serif, The AntiquaB devient TheAntiqua.</li>
+</ul>
+<p class="serre"><strong>Tags</strong></p>
+<ul>
+<li>Nouveau nommage : <code>é_Cla_Hst</code>, <code>é_Cla_Squ</code>, <code>é_Cla_Gra</code>, <code>é_Cla_Env</code>, avec des valeurs en mots complets.</li>
+<li>Nouveaux tags : <code>é_For</code> (format), <code>é_Fdr</code> (fonderie), <code>é_Set</code> (character set), <code>é_OT</code> (fonctionnalités OpenType).</li>
+<li>Nouvelle valeur : <code>é_Cla_Env_Semi</code> (semi-empattements).</li>
+<li>Supprimés : <code>é_Typ</code> (revival), <code>é_Ext_Var</code> (remplacé par <code>é_For_Variable</code>).</li>
+<li>Corrigés : tag variable sur des fontes statiques, terminaisons incohérentes au sein d’une même famille.</li>
+<li>Les tags sont posés sur les fichiers et sur le dossier de chaque famille, plus sur les sous-dossiers.</li>
+</ul>
+<p class="serre"><strong>Site</strong></p>
+<ul>
+<li>Nouvelle page : tableau des familles filtrable par tags, aperçus en <code>SVG</code>.</li>
+<li>Chapitres classification, typologie et sources retirés.</li>
+</ul></article></section>
 </main>
 <div id="toast" role="status"></div>
 <script>

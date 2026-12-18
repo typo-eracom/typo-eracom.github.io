@@ -46,6 +46,10 @@ def notes(h):
 def md(name):
     MD.reset()
     src = NOTE_SRC.sub(note, open(os.path.join(ROOT, "contenu", name + ".md")).read())
+    # liste écrite juste sous une ligne de texte (sans ligne vide) : markdown ne la reconnaît pas ;
+    # on insère la ligne vide nécessaire et on marque le paragraphe pour qu'il reste collé à la liste
+    src = "".join(p if p.startswith("```") else re.sub(r"(?m)^(?![-*+] |\d+\. )([^\s|>#:][^\n]*)\n(?=[-*+] |\d+\. )", r"\1\n{: .serre}\n\n", p)
+                  for p in re.split(r"(```.*?```)", src, flags=re.S))
     # une ligne vide sous un intertitre ### dans le .md = une ligne vide sous l'intertitre sur le site
     src = re.sub(r"(?m)^(#{3,6} [^\n{]+?)[ \t]*\n(?=[ \t]*\n)", r"\1 {: .aere}\n", src)
     h = MD.convert(src)
