@@ -131,7 +131,9 @@ body{overflow-x:clip}
 .note .titre{display:block;font-weight:700}
 .page h3.aere,.page h4.aere{margin-bottom:23px}
 /* intertitre juste après un tableau ou un bloc code : même espace au-dessus qu'en dessous */
-.page article table + h3,.page article pre + h3,.page article table + h4,.page article pre + h4{margin-top:23px}
+/* intertitre entre deux filets (après un tableau ou un bloc code) : rogné à la hauteur des capitales, 28 px au-dessus et en dessous */
+.page article :is(table,pre) + :is(h3,h4),.page article :is(table,pre) + :is(h3,h4).aere{margin:28px 0}
+@supports (text-box: trim-both cap alphabetic){.page article :is(table,pre) + :is(h3,h4){text-box:trim-both cap alphabetic}}
 /* paragraphe suivi directement d'une liste dans le .md (sans ligne vide) : pas d'espace entre les deux */
 .page article p.serre{margin-bottom:0}
 .note p{margin:0}
