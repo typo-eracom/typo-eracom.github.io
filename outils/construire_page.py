@@ -55,6 +55,8 @@ def md(name):
     h = MD.convert(src)
     # liste numérotée qui reprend après un bloc (code, image…) : 2., 3.… gardent leur vrai numéro
     h = re.sub(r'<ol start="(\d+)">', lambda m: f'<ol start="{m[1]}" style="counter-reset:n {int(m[1]) - 1}">', h)
+    # liens externes (Télécharger, Font Goggles…) : ouverts dans un nouvel onglet ; les ancres internes (#…) restent dans la page
+    h = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" target="_blank" rel="noopener"', h)
     return microtypo(h)
 
 def slug(t):
