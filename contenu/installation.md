@@ -50,6 +50,10 @@ Macintosh HD > Library > Application Support > Adobe > Fonts
 
 ### Activer dans Adobe Creative Suite
 
+::: Attention
+Il est important de copier les fichiers dans le dossier `Fonts` plutôt que de les déplacer pour préserver l'intégrité de la typothèque.
+:::
+
 1. Une fois la de police sélectionnée dans Font Goggles
 2. `Clic droit` > `Révéler le fichier font de le Finder` (`Reveal font file in finder`)
 3. `Fichier font` > `Clic droit` > `Copier`
@@ -61,7 +65,7 @@ Macintosh HD > Library > Application Support > Adobe > Fonts
 ### Activer dans Figma
 
 ::: Attention
-N'installer que les fontes utilisées pour un projet Figma de cette manière (surtout pas l'entier de la typothèque).
+Seules les fontes utilisées pour un projet Figma doivent être installés de cette manière (surtout pas l'entier de la typothèque).
 :::
 
 ::: Attention
