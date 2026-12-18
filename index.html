@@ -76,6 +76,15 @@ body.filtres-ouverts{overflow:hidden}
 .tags .g{box-sizing:border-box;height:39px;padding:10px;border-right:1px solid #000;border-bottom:1px solid #000;flex:none}
 .tags button{font:inherit;background:none;border:0;padding:0;cursor:pointer;color:#000}
 .tags .g{cursor:pointer}
+/* texte centré sur la hauteur des capitales dans toutes les boîtes (tags, barre de filtres, suggestions) :
+   la boîte de texte est rognée de la hauteur de capitale à la ligne de base, puis centrée */
+@supports (text-box: trim-both cap alphabetic){
+  .tags .g{padding:14px 10px 0;text-box:trim-both cap alphabetic}
+  #filtres button{text-box:trim-both cap alphabetic}
+  #compte{display:block;padding-top:13px;text-box:trim-both cap alphabetic}
+  #propositions li{align-items:center;padding-top:0;padding-bottom:0}
+  #propositions li > *{text-box:trim-both cap alphabetic}
+}
 .tags .g:hover,.tags .g.on{background:#ff6e1e;color:#000}
 .tags .g:hover button,.tags .g.on button{color:#000}
 /* Pages de texte */
